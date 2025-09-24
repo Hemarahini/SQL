@@ -1,0 +1,2001 @@
+order_id,customer_id,order_date,product_id,category,product_name,quantity,price_per_unit,discount,payment_method,region,delivery_days
+1,1081,31/01/2025,8079,Electronics,Smartphone,5,130,4.19,Credit Card,North,10
+2,1054,10/07/2024,8079,Electronics,Smartphone,2,117.13,15.16,Credit Card,South,12
+3,1083,06/06/2024,2779,Toys,Board Game,4,230.11,8.35,Credit Card,South,12
+4,1054,11/03/2025,6267,Home,Microwave,3,115.5,22.9,Credit Card,North,7
+5,1012,11/09/2024,6267,Home,Microwave,10,139.62,1.3,Gift Card,North,7
+6,1010,31/08/2024,2687,Toys,Puzzle,10,443.87,10.85,PayPal,North,1
+7,1084,22/08/2024,6978,Clothing,Jacket,2,429.11,25.99,Gift Card,East,8
+8,1081,21/07/2024,877,Home,Blender,6,184.08,20.11,Credit Card,South,9
+9,1093,10/03/2025,1003,Clothing,Jeans,8,195.93,29.69,PayPal,East,14
+10,1098,06/07/2024,2181,Electronics,Laptop,1,404.47,12.03,Credit Card,South,10
+11,1091,14/02/2025,877,Home,Blender,8,203.86,27.44,Gift Card,South,5
+12,1017,11/03/2025,6978,Clothing,Jacket,10,219.93,17.51,Debit Card,South,3
+13,1065,09/05/2025,5981,Books,Novel,1,431.94,4.59,PayPal,West,10
+14,1008,25/12/2024,1570,Books,Textbook,10,498.1,15.87,Credit Card,North,11
+15,1068,30/06/2024,6267,Home,Microwave,2,153.82,4.74,Credit Card,East,9
+16,1097,12/01/2025,6702,Clothing,T-shirt,5,422.42,15.23,PayPal,South,6
+17,1097,07/11/2024,6702,Clothing,T-shirt,10,168.84,0.58,Debit Card,East,4
+18,1007,09/06/2024,6702,Clothing,T-shirt,2,368.63,24.48,PayPal,South,11
+19,1060,08/06/2024,1715,Toys,Doll,5,268.56,18.2,PayPal,South,12
+20,1039,03/07/2024,8406,Books,Comics,8,450.81,13.54,PayPal,South,2
+21,1043,20/08/2024,2181,Electronics,Laptop,10,117.91,2.13,Credit Card,South,2
+22,1004,26/08/2024,7322,Home,Toaster,9,126.62,20.07,PayPal,South,12
+23,1073,10/12/2024,2779,Toys,Board Game,4,394.46,24.22,PayPal,North,2
+24,1084,16/01/2025,8406,Books,Comics,7,211.44,25.92,Credit Card,North,1
+25,1051,07/06/2024,7322,Home,Toaster,4,103.88,16.09,PayPal,West,3
+26,1035,31/12/2024,6930,Books,Biography,2,227.13,25.84,Credit Card,North,11
+27,1069,13/08/2024,8079,Electronics,Smartphone,4,91.49,14.57,PayPal,West,1
+28,1021,02/03/2025,5981,Books,Novel,7,139.95,23.52,Gift Card,East,7
+29,1089,04/02/2025,2779,Toys,Board Game,3,103.05,6.53,Credit Card,North,12
+30,1040,24/02/2025,8079,Electronics,Smartphone,10,243.63,27.58,PayPal,North,9
+31,1010,25/12/2024,6702,Clothing,T-shirt,10,43.3,25.85,Gift Card,North,10
+32,1031,06/11/2024,4324,Toys,Action Figure,10,50.17,19.72,Debit Card,East,4
+33,1085,21/08/2024,877,Home,Blender,5,203.94,20.15,Debit Card,West,6
+34,1096,18/11/2024,8079,Electronics,Smartphone,8,314.37,16.89,Credit Card,North,9
+35,1027,11/01/2025,2687,Toys,Puzzle,3,467.3,26.43,PayPal,East,5
+36,1020,13/09/2024,8406,Books,Comics,10,492.09,24.21,Credit Card,East,11
+37,1013,07/04/2025,6978,Clothing,Jacket,2,445.96,22.27,PayPal,East,5
+38,1077,30/04/2025,6978,Clothing,Jacket,4,346.87,25.59,Gift Card,East,14
+39,1006,30/05/2024,1605,Electronics,Camera,5,31.6,10.01,PayPal,East,3
+40,1094,18/03/2025,1570,Books,Textbook,9,14.74,2.26,PayPal,North,14
+41,1047,05/04/2025,1715,Toys,Doll,7,72.45,9.25,Credit Card,East,4
+42,1087,29/07/2024,6702,Clothing,T-shirt,6,392.26,26.52,Gift Card,South,4
+43,1020,23/02/2025,4050,Clothing,Sneakers,1,97.89,27.73,Gift Card,South,5
+44,1020,08/11/2024,1605,Electronics,Camera,1,430.71,6.67,Gift Card,East,5
+45,1029,07/10/2024,6702,Clothing,T-shirt,4,205.25,8.36,Credit Card,East,6
+46,1082,12/09/2024,2779,Toys,Board Game,9,172.26,0.83,Debit Card,South,10
+47,1033,27/07/2024,8079,Electronics,Smartphone,10,222.94,21.86,Debit Card,West,10
+48,1065,19/08/2024,1605,Electronics,Camera,10,103.14,1.33,Gift Card,North,9
+49,1068,20/03/2025,6978,Clothing,Jacket,7,44.29,19.93,Debit Card,East,11
+50,1015,05/10/2024,6267,Home,Microwave,7,169.83,20.92,PayPal,South,7
+51,1085,06/07/2024,6930,Books,Biography,10,288.86,12.18,Credit Card,East,5
+52,1026,03/07/2024,8406,Books,Comics,8,226.48,20.27,Gift Card,South,11
+53,1010,22/10/2024,6267,Home,Microwave,2,411.03,22.53,Debit Card,South,13
+54,1025,04/07/2024,6702,Clothing,T-shirt,1,129.97,14.25,Credit Card,West,7
+55,1080,14/10/2024,1715,Toys,Doll,7,252.24,7.32,Credit Card,North,13
+56,1054,22/04/2025,1003,Clothing,Jeans,9,237.63,16.72,Credit Card,West,3
+57,1059,08/10/2024,2687,Toys,Puzzle,8,310.2,21.58,Gift Card,West,3
+58,1095,17/01/2025,1570,Books,Textbook,5,378.37,25.2,Debit Card,West,11
+59,1030,07/09/2024,5568,Home,Vacuum Cleaner,2,359.64,7.03,Debit Card,East,9
+60,1010,06/04/2025,1003,Clothing,Jeans,4,197.69,4.58,PayPal,North,7
+61,1052,13/06/2024,5568,Home,Vacuum Cleaner,7,40.51,24.99,Gift Card,North,14
+62,1097,07/03/2025,2779,Toys,Board Game,8,12.89,10.55,Gift Card,West,9
+63,1095,22/11/2024,1715,Toys,Doll,8,117.52,13.08,Credit Card,West,6
+64,1085,22/12/2024,6930,Books,Biography,8,460.58,29.42,Credit Card,West,10
+65,1072,15/07/2024,8079,Electronics,Smartphone,7,76.49,13.85,Credit Card,East,7
+66,1041,21/05/2025,4050,Clothing,Sneakers,6,175.38,26.39,Debit Card,West,5
+67,1010,22/10/2024,5981,Books,Novel,9,35.52,28.56,PayPal,North,13
+68,1083,27/06/2024,8079,Electronics,Smartphone,4,107.69,0.61,PayPal,South,3
+69,1060,28/12/2024,2181,Electronics,Laptop,8,352.74,23.01,PayPal,North,13
+70,1020,18/09/2024,7322,Home,Toaster,10,22.58,9.36,Gift Card,West,12
+71,1025,15/04/2025,2181,Electronics,Laptop,2,351.62,9.05,Credit Card,North,6
+72,1068,27/01/2025,8406,Books,Comics,2,257.92,10.24,Gift Card,West,2
+73,1055,23/01/2025,5568,Home,Vacuum Cleaner,3,223.39,22.01,Debit Card,West,8
+74,1055,06/05/2025,2687,Toys,Puzzle,6,427.34,24.92,Credit Card,East,8
+75,1031,27/04/2025,1570,Books,Textbook,6,24.06,25.53,PayPal,West,4
+76,1045,15/10/2024,6267,Home,Microwave,5,441.36,21.04,Debit Card,North,9
+77,1024,07/01/2025,2181,Electronics,Laptop,7,249.4,22.74,Gift Card,West,8
+78,1002,10/08/2024,8281,Electronics,Headphones,4,208.16,7.3,Debit Card,West,9
+79,1067,25/02/2025,5568,Home,Vacuum Cleaner,9,172.09,21.09,Debit Card,East,5
+80,1029,24/06/2024,2181,Electronics,Laptop,6,68.58,16.08,PayPal,South,4
+81,1094,14/06/2024,8406,Books,Comics,10,488.54,15.74,Debit Card,North,14
+82,1024,08/02/2025,877,Home,Blender,6,97.93,0.42,PayPal,East,1
+83,1006,24/08/2024,2687,Toys,Puzzle,3,322.56,22.58,Credit Card,North,10
+84,1036,24/03/2025,1570,Books,Textbook,8,176.95,28.96,Debit Card,West,2
+85,1008,17/09/2024,1570,Books,Textbook,2,292.74,20.59,PayPal,South,13
+86,1072,27/06/2024,7322,Home,Toaster,4,68.04,22.93,PayPal,West,8
+87,1056,25/04/2025,5568,Home,Vacuum Cleaner,5,288.63,1.81,Credit Card,South,11
+88,1027,26/08/2024,7322,Home,Toaster,3,127.53,16.56,PayPal,North,7
+89,1057,29/04/2025,2779,Toys,Board Game,5,25.99,8.64,Debit Card,West,2
+90,1087,06/07/2024,6978,Clothing,Jacket,10,333.98,28.01,Gift Card,North,9
+91,1028,22/10/2024,6978,Clothing,Jacket,3,44.99,4.98,Debit Card,East,8
+92,1015,12/09/2024,8406,Books,Comics,7,471.91,15.01,Gift Card,West,2
+93,1076,20/11/2024,1605,Electronics,Camera,6,305.82,0.78,PayPal,North,13
+94,1086,29/01/2025,7322,Home,Toaster,3,240.55,19.55,Debit Card,South,10
+95,1055,16/04/2025,5981,Books,Novel,8,180.5,10,Credit Card,South,6
+96,1052,16/10/2024,8406,Books,Comics,7,408.65,16.5,Gift Card,North,6
+97,1032,30/07/2024,7322,Home,Toaster,7,433.81,24.75,Credit Card,West,7
+98,1006,18/10/2024,6978,Clothing,Jacket,10,380.66,18.76,Credit Card,South,5
+99,1070,12/10/2024,6978,Clothing,Jacket,8,441.61,14.54,Credit Card,South,12
+100,1020,17/08/2024,7322,Home,Toaster,9,209.92,6.74,Credit Card,West,2
+101,1082,12/02/2025,4050,Clothing,Sneakers,5,259.35,8.2,Gift Card,West,4
+102,1058,08/09/2024,1715,Toys,Doll,7,103.4,17.98,PayPal,North,5
+103,1098,24/02/2025,8406,Books,Comics,9,140.91,0.08,Debit Card,West,14
+104,1019,26/05/2025,1570,Books,Textbook,6,172.9,22.89,Gift Card,West,6
+105,1024,17/02/2025,4050,Clothing,Sneakers,4,429.45,12.32,Debit Card,West,12
+106,1048,03/02/2025,6930,Books,Biography,8,482.76,3.79,Debit Card,North,14
+107,1056,24/06/2024,1605,Electronics,Camera,1,364,12.3,PayPal,North,8
+108,1100,19/01/2025,6267,Home,Microwave,10,349.43,19.5,Debit Card,West,6
+109,1080,29/01/2025,5981,Books,Novel,10,43.53,18.93,Debit Card,South,12
+110,1011,02/08/2024,5981,Books,Novel,2,227.4,20.82,Credit Card,North,6
+111,1007,21/12/2024,6267,Home,Microwave,6,221.04,7.33,Gift Card,South,3
+112,1022,07/03/2025,1605,Electronics,Camera,10,344.74,14.93,PayPal,South,8
+113,1081,31/08/2024,5568,Home,Vacuum Cleaner,5,336.75,26.97,Gift Card,East,11
+114,1069,30/07/2024,6702,Clothing,T-shirt,8,473.17,29.63,Debit Card,West,12
+115,1032,23/11/2024,8406,Books,Comics,4,499.69,25.6,Credit Card,South,7
+116,1073,22/10/2024,6267,Home,Microwave,5,20.75,24.9,Gift Card,East,1
+117,1072,09/09/2024,1605,Electronics,Camera,5,390.11,6.9,Debit Card,South,11
+118,1024,22/05/2025,2687,Toys,Puzzle,3,317.84,27.1,Credit Card,East,13
+119,1056,31/01/2025,8281,Electronics,Headphones,3,54.17,8.85,Gift Card,South,4
+120,1016,19/02/2025,2687,Toys,Puzzle,9,255.88,8.18,PayPal,East,14
+121,1061,30/12/2024,6267,Home,Microwave,2,239.48,2.26,PayPal,West,14
+122,1071,21/08/2024,7322,Home,Toaster,7,16.82,16.1,Gift Card,East,11
+123,1095,17/02/2025,5568,Home,Vacuum Cleaner,6,63.09,7.01,Credit Card,East,10
+124,1028,30/09/2024,1605,Electronics,Camera,5,328.13,3.5,Credit Card,North,5
+125,1063,20/04/2025,8079,Electronics,Smartphone,4,444.76,4.07,Gift Card,East,11
+126,1095,22/03/2025,2779,Toys,Board Game,10,373.71,4.64,Gift Card,North,14
+127,1062,25/03/2025,2779,Toys,Board Game,5,26.03,11.12,Gift Card,West,4
+128,1046,18/06/2024,8281,Electronics,Headphones,9,451.83,19.34,Credit Card,West,5
+129,1024,24/08/2024,1605,Electronics,Camera,2,334.76,19.25,Credit Card,North,13
+130,1042,12/04/2025,1003,Clothing,Jeans,10,110.55,24.89,PayPal,South,14
+131,1029,09/06/2024,877,Home,Blender,10,11.39,25.75,PayPal,South,9
+132,1032,05/04/2025,6702,Clothing,T-shirt,1,74.58,10.75,PayPal,East,1
+133,1022,27/09/2024,7322,Home,Toaster,3,373.44,15.78,Credit Card,West,8
+134,1099,30/10/2024,7322,Home,Toaster,8,256.88,28.36,Credit Card,East,8
+135,1082,08/09/2024,8079,Electronics,Smartphone,8,425.18,12.79,Credit Card,West,12
+136,1056,22/06/2024,8079,Electronics,Smartphone,6,308.07,1.97,Debit Card,East,7
+137,1076,17/08/2024,2687,Toys,Puzzle,8,257.72,12.91,Credit Card,South,7
+138,1057,17/05/2025,4050,Clothing,Sneakers,6,415.44,11.96,Credit Card,East,7
+139,1040,03/01/2025,6267,Home,Microwave,3,346.54,14.23,Credit Card,North,2
+140,1055,03/05/2025,8281,Electronics,Headphones,3,282.62,17.59,Debit Card,North,7
+141,1045,02/03/2025,5981,Books,Novel,5,304.2,10.55,PayPal,South,11
+142,1061,27/09/2024,6702,Clothing,T-shirt,6,424.23,11.03,Debit Card,South,13
+143,1054,18/08/2024,4324,Toys,Action Figure,10,465.25,24.88,Debit Card,North,3
+144,1034,06/02/2025,6267,Home,Microwave,6,12.99,26.1,Gift Card,North,3
+145,1094,07/12/2024,8079,Electronics,Smartphone,9,115.42,12.59,Debit Card,South,6
+146,1039,28/10/2024,7322,Home,Toaster,1,86.23,22.63,Credit Card,North,5
+147,1056,06/05/2025,1570,Books,Textbook,10,226.6,8.2,Credit Card,East,7
+148,1014,18/05/2025,5568,Home,Vacuum Cleaner,9,336.89,1.36,Gift Card,North,1
+149,1026,01/02/2025,877,Home,Blender,3,384.44,8.68,Credit Card,North,8
+150,1095,22/11/2024,6930,Books,Biography,3,196.3,21.11,Debit Card,North,7
+151,1094,22/07/2024,1605,Electronics,Camera,1,235.28,2.34,Debit Card,West,10
+152,1051,07/09/2024,8406,Books,Comics,2,208.47,28.99,PayPal,West,14
+153,1088,21/07/2024,7322,Home,Toaster,7,423.8,7.3,Gift Card,North,7
+154,1039,31/08/2024,877,Home,Blender,6,391.77,2.29,Credit Card,South,13
+155,1044,13/03/2025,877,Home,Blender,4,60.37,7.68,PayPal,South,13
+156,1097,01/01/2025,2181,Electronics,Laptop,8,237.34,16.91,Gift Card,East,14
+157,1080,23/12/2024,877,Home,Blender,8,43.46,13.27,Debit Card,East,10
+158,1007,07/09/2024,7322,Home,Toaster,5,236.25,1.13,Debit Card,East,2
+159,1082,14/03/2025,1605,Electronics,Camera,8,294.36,28.63,Credit Card,West,13
+160,1073,10/01/2025,6978,Clothing,Jacket,10,243.06,4.53,Credit Card,West,2
+161,1043,10/11/2024,2181,Electronics,Laptop,1,131.39,13.13,Gift Card,South,6
+162,1047,11/05/2025,5568,Home,Vacuum Cleaner,7,389.49,20.37,Credit Card,East,2
+163,1042,09/01/2025,1605,Electronics,Camera,5,133.48,25.55,PayPal,East,2
+164,1074,30/10/2024,6978,Clothing,Jacket,5,484.17,20.95,Gift Card,South,10
+165,1090,15/10/2024,8281,Electronics,Headphones,9,194.57,23.75,PayPal,North,11
+166,1085,21/08/2024,8406,Books,Comics,1,187.67,5.41,PayPal,East,13
+167,1062,20/07/2024,1003,Clothing,Jeans,3,85.92,8.87,Credit Card,North,11
+168,1043,11/12/2024,1715,Toys,Doll,10,194.59,4.87,PayPal,West,1
+169,1052,05/12/2024,877,Home,Blender,8,309.19,22.57,Gift Card,South,9
+170,1030,02/07/2024,5568,Home,Vacuum Cleaner,4,190.24,28.41,Gift Card,West,13
+171,1036,17/03/2025,1570,Books,Textbook,3,410.28,24.04,PayPal,East,1
+172,1082,15/06/2024,8406,Books,Comics,9,467.8,21.34,Credit Card,East,2
+173,1097,27/04/2025,6978,Clothing,Jacket,8,453.6,4.42,Gift Card,North,4
+174,1057,09/07/2024,7322,Home,Toaster,7,36.1,15.06,PayPal,West,2
+175,1047,26/07/2024,6702,Clothing,T-shirt,6,466.1,25.18,Debit Card,South,3
+176,1004,26/01/2025,5568,Home,Vacuum Cleaner,3,381.83,14.07,Credit Card,North,1
+177,1032,29/07/2024,1003,Clothing,Jeans,9,470.71,18.27,Gift Card,North,13
+178,1036,31/03/2025,6978,Clothing,Jacket,2,33.4,12.59,Gift Card,North,2
+179,1063,16/02/2025,4324,Toys,Action Figure,9,291.77,21.56,Debit Card,West,1
+180,1078,07/11/2024,877,Home,Blender,10,214.12,19.93,Credit Card,East,2
+181,1067,14/01/2025,4324,Toys,Action Figure,7,437.93,1.31,Gift Card,East,5
+182,1095,21/06/2024,8281,Electronics,Headphones,2,178.95,21.99,Credit Card,East,3
+183,1005,24/10/2024,6267,Home,Microwave,3,416.89,20.54,Gift Card,South,13
+184,1017,23/10/2024,1605,Electronics,Camera,1,153.79,1.31,PayPal,North,6
+185,1039,14/01/2025,2779,Toys,Board Game,9,241.97,1.1,PayPal,East,6
+186,1099,25/11/2024,8281,Electronics,Headphones,5,70.99,11.04,Gift Card,West,7
+187,1043,19/12/2024,4050,Clothing,Sneakers,8,190,23.92,Debit Card,North,12
+188,1054,02/09/2024,1605,Electronics,Camera,10,497.6,5.41,Debit Card,East,2
+189,1010,28/12/2024,6267,Home,Microwave,5,228.5,21.53,PayPal,West,6
+190,1057,27/04/2025,8281,Electronics,Headphones,10,499.09,8.24,Credit Card,North,11
+191,1081,01/06/2024,8406,Books,Comics,9,402.54,20.38,Credit Card,South,14
+192,1077,16/02/2025,5981,Books,Novel,3,42.94,23.36,Debit Card,East,7
+193,1072,03/03/2025,2181,Electronics,Laptop,8,474.92,11.16,Credit Card,South,9
+194,1046,11/07/2024,8406,Books,Comics,5,132.31,3.4,PayPal,West,9
+195,1049,16/02/2025,4324,Toys,Action Figure,5,389.73,21.12,PayPal,East,12
+196,1062,06/05/2025,6702,Clothing,T-shirt,3,427.88,13.56,Gift Card,North,13
+197,1087,22/12/2024,6267,Home,Microwave,2,279.5,8.71,Debit Card,South,12
+198,1090,15/03/2025,6978,Clothing,Jacket,9,119.88,29.55,PayPal,South,13
+199,1063,08/09/2024,8281,Electronics,Headphones,9,290.42,14.02,PayPal,North,2
+200,1039,22/03/2025,1570,Books,Textbook,9,211.29,12.28,Credit Card,South,6
+201,1082,31/01/2025,1605,Electronics,Camera,8,343.25,10.34,PayPal,South,7
+202,1064,07/10/2024,8079,Electronics,Smartphone,9,84.98,4.94,Debit Card,South,6
+203,1066,10/07/2024,7322,Home,Toaster,5,106.19,28.69,Debit Card,South,11
+204,1038,18/09/2024,4324,Toys,Action Figure,9,324.08,17.75,PayPal,South,11
+205,1079,12/11/2024,2687,Toys,Puzzle,10,30.19,25.91,Credit Card,North,11
+206,1098,28/07/2024,2687,Toys,Puzzle,4,385.81,12.5,Credit Card,West,11
+207,1069,20/11/2024,6267,Home,Microwave,8,129.99,24.22,Gift Card,East,8
+208,1009,29/05/2024,2181,Electronics,Laptop,8,213.65,13.93,Debit Card,South,6
+209,1091,04/03/2025,6267,Home,Microwave,7,74.08,11.12,Credit Card,East,4
+210,1059,03/05/2025,8281,Electronics,Headphones,8,131.48,2.9,Debit Card,West,14
+211,1078,03/03/2025,6930,Books,Biography,3,408.6,28.01,Debit Card,South,13
+212,1020,07/09/2024,1570,Books,Textbook,8,440.75,14.92,Credit Card,West,9
+213,1058,08/12/2024,1003,Clothing,Jeans,10,182.92,1.52,Gift Card,West,5
+214,1068,19/03/2025,8079,Electronics,Smartphone,7,75.63,7.93,Debit Card,West,6
+215,1005,05/08/2024,5981,Books,Novel,10,285.29,10.88,Debit Card,North,7
+216,1064,11/12/2024,8406,Books,Comics,10,343.4,3.56,Credit Card,West,6
+217,1043,17/05/2025,2687,Toys,Puzzle,3,107.54,15.27,Credit Card,North,1
+218,1017,08/07/2024,5568,Home,Vacuum Cleaner,9,233.92,18.19,PayPal,East,10
+219,1040,01/05/2025,4050,Clothing,Sneakers,10,372.27,8.98,Debit Card,West,12
+220,1072,25/01/2025,5568,Home,Vacuum Cleaner,1,190.5,20.21,Gift Card,East,13
+221,1092,20/09/2024,1605,Electronics,Camera,5,483.86,23.49,PayPal,North,10
+222,1061,19/04/2025,4050,Clothing,Sneakers,3,412.61,7.27,Credit Card,South,1
+223,1056,31/01/2025,5568,Home,Vacuum Cleaner,3,212.35,6.12,Gift Card,North,12
+224,1017,11/12/2024,1715,Toys,Doll,9,169.27,19.87,Gift Card,East,3
+225,1058,19/01/2025,2687,Toys,Puzzle,9,183.6,23.16,Debit Card,West,4
+226,1031,13/08/2024,6267,Home,Microwave,4,471.33,29.47,Debit Card,South,12
+227,1090,26/07/2024,8406,Books,Comics,8,180.91,28.01,Debit Card,East,2
+228,1073,20/10/2024,2779,Toys,Board Game,7,411,28.64,PayPal,East,1
+229,1036,20/03/2025,8281,Electronics,Headphones,8,331.43,22.42,PayPal,South,14
+230,1068,29/07/2024,6267,Home,Microwave,3,63.52,22.23,PayPal,South,1
+231,1085,23/12/2024,1715,Toys,Doll,4,35.72,12.4,Gift Card,North,11
+232,1098,26/03/2025,6702,Clothing,T-shirt,9,489.18,4.74,Gift Card,West,11
+233,1025,21/05/2025,6267,Home,Microwave,5,326.49,27.24,Credit Card,South,9
+234,1094,19/12/2024,2181,Electronics,Laptop,7,442.3,5.27,Credit Card,West,13
+235,1063,19/05/2025,6978,Clothing,Jacket,1,14.54,17.04,Credit Card,East,5
+236,1058,28/05/2024,2779,Toys,Board Game,3,427.02,14.04,PayPal,North,6
+237,1020,15/01/2025,8406,Books,Comics,3,16.9,10.11,Debit Card,South,3
+238,1078,30/09/2024,1570,Books,Textbook,9,170.68,12.02,Credit Card,South,3
+239,1061,03/12/2024,877,Home,Blender,1,137.78,7.07,Debit Card,East,5
+240,1074,04/06/2024,4324,Toys,Action Figure,5,330.3,20.78,Credit Card,North,8
+241,1039,10/07/2024,4050,Clothing,Sneakers,9,462.32,26.63,Debit Card,North,11
+242,1037,23/05/2025,877,Home,Blender,4,479.11,14.35,Gift Card,East,7
+243,1089,15/10/2024,2779,Toys,Board Game,9,402.98,24.77,PayPal,North,9
+244,1057,04/05/2025,2687,Toys,Puzzle,2,459.45,3.37,PayPal,South,3
+245,1041,15/04/2025,2779,Toys,Board Game,2,343.34,21.51,Gift Card,North,9
+246,1057,06/04/2025,1605,Electronics,Camera,3,261.49,13.7,Credit Card,West,11
+247,1039,24/09/2024,1605,Electronics,Camera,5,410.06,22.37,Credit Card,North,7
+248,1044,28/08/2024,8079,Electronics,Smartphone,2,493.21,14.16,Debit Card,West,3
+249,1098,19/06/2024,4050,Clothing,Sneakers,6,496.5,11.47,Gift Card,West,2
+250,1087,29/08/2024,1715,Toys,Doll,6,68.13,29.79,Gift Card,South,12
+251,1028,03/05/2025,8079,Electronics,Smartphone,5,236.87,21.57,Gift Card,West,14
+252,1029,03/01/2025,4050,Clothing,Sneakers,6,86.01,5.65,Credit Card,North,13
+253,1084,27/06/2024,5981,Books,Novel,4,110.98,3.03,Credit Card,West,10
+254,1086,30/06/2024,2181,Electronics,Laptop,1,207.11,7.03,PayPal,North,3
+255,1064,08/03/2025,877,Home,Blender,10,166.26,17.94,Debit Card,South,5
+256,1018,02/12/2024,1715,Toys,Doll,7,157.25,1.83,PayPal,West,9
+257,1063,09/04/2025,8281,Electronics,Headphones,7,395.04,9.56,Gift Card,West,3
+258,1038,23/06/2024,6930,Books,Biography,9,242.02,25.48,Debit Card,South,13
+259,1059,19/03/2025,1605,Electronics,Camera,7,283.07,4.02,PayPal,East,4
+260,1042,20/12/2024,1605,Electronics,Camera,6,55.31,21.74,PayPal,North,5
+261,1048,21/03/2025,4324,Toys,Action Figure,2,102.2,22.85,PayPal,West,4
+262,1042,15/07/2024,7322,Home,Toaster,4,469.21,28.86,Credit Card,West,4
+263,1089,16/07/2024,1715,Toys,Doll,7,458.41,16.56,Debit Card,West,8
+264,1068,08/02/2025,6267,Home,Microwave,5,186.23,26.48,Gift Card,North,13
+265,1092,28/11/2024,8406,Books,Comics,4,191.65,12.42,PayPal,South,1
+266,1033,27/12/2024,2779,Toys,Board Game,5,84.68,9.9,Gift Card,South,8
+267,1070,31/07/2024,6267,Home,Microwave,8,483.59,19.25,Gift Card,West,3
+268,1093,07/09/2024,877,Home,Blender,3,362.95,14.65,Credit Card,North,14
+269,1009,18/12/2024,8079,Electronics,Smartphone,7,77.37,18.92,Credit Card,South,1
+270,1027,01/05/2025,2779,Toys,Board Game,6,39.62,19.13,Gift Card,West,1
+271,1000,18/01/2025,2779,Toys,Board Game,1,18.2,21.67,Debit Card,North,9
+272,1089,08/11/2024,6930,Books,Biography,2,459.84,15.73,PayPal,South,10
+273,1067,18/08/2024,6267,Home,Microwave,5,399.52,2.37,Gift Card,West,10
+274,1031,23/05/2025,6978,Clothing,Jacket,2,330.33,25.75,Credit Card,North,7
+275,1048,23/12/2024,1570,Books,Textbook,1,322.01,21.09,Credit Card,West,14
+276,1055,17/03/2025,7322,Home,Toaster,9,460.38,6.89,Gift Card,East,1
+277,1009,07/03/2025,7322,Home,Toaster,3,465.1,9.43,PayPal,South,13
+278,1091,19/02/2025,5981,Books,Novel,5,89.6,7.21,Gift Card,East,7
+279,1096,14/08/2024,6702,Clothing,T-shirt,9,375.27,10.38,Credit Card,West,4
+280,1009,28/02/2025,5568,Home,Vacuum Cleaner,6,24.52,8.2,Gift Card,West,4
+281,1045,26/09/2024,2779,Toys,Board Game,7,101.01,17.58,Gift Card,North,13
+282,1079,29/10/2024,877,Home,Blender,2,50.2,4.63,PayPal,West,6
+283,1046,12/02/2025,8079,Electronics,Smartphone,1,472.05,13.34,Debit Card,North,3
+284,1011,04/02/2025,4050,Clothing,Sneakers,8,282.92,15.37,Credit Card,North,2
+285,1045,20/10/2024,4324,Toys,Action Figure,10,303.04,9.73,Gift Card,North,5
+286,1052,14/11/2024,5981,Books,Novel,9,453.55,29.35,PayPal,West,3
+287,1017,12/05/2025,6267,Home,Microwave,5,251.63,1.9,Gift Card,East,7
+288,1038,15/12/2024,5981,Books,Novel,6,133.33,7.4,Gift Card,South,8
+289,1013,19/11/2024,6978,Clothing,Jacket,1,474.92,9.97,Gift Card,East,8
+290,1042,13/07/2024,6930,Books,Biography,5,167.13,28.42,PayPal,West,6
+291,1022,01/09/2024,8406,Books,Comics,5,370.09,18.99,PayPal,East,7
+292,1035,23/08/2024,8406,Books,Comics,2,466.71,5.99,PayPal,North,12
+293,1059,21/06/2024,4050,Clothing,Sneakers,5,417.33,2.07,Gift Card,West,3
+294,1081,06/10/2024,877,Home,Blender,5,332.74,21.46,Gift Card,North,8
+295,1076,05/06/2024,1570,Books,Textbook,9,258.24,27.61,Gift Card,North,13
+296,1046,11/01/2025,4324,Toys,Action Figure,2,386.79,19.73,Debit Card,South,11
+297,1078,29/12/2024,1605,Electronics,Camera,6,483.2,12.91,Credit Card,North,5
+298,1028,25/08/2024,1715,Toys,Doll,8,193.32,13.89,PayPal,East,1
+299,1061,11/01/2025,8281,Electronics,Headphones,7,461.07,2.58,PayPal,East,5
+300,1043,21/08/2024,6930,Books,Biography,9,246.63,14.28,Gift Card,West,6
+301,1008,30/05/2024,7322,Home,Toaster,2,21.07,10.29,Credit Card,South,12
+302,1031,24/06/2024,1715,Toys,Doll,9,88.47,16.8,Gift Card,South,13
+303,1051,26/02/2025,1003,Clothing,Jeans,7,203.84,22.12,PayPal,West,10
+304,1054,28/01/2025,5981,Books,Novel,4,110.83,22.57,Credit Card,North,13
+305,1068,19/06/2024,6978,Clothing,Jacket,6,106.57,3.42,Gift Card,East,10
+306,1049,24/08/2024,2779,Toys,Board Game,10,65.97,10.56,Gift Card,South,14
+307,1086,23/06/2024,7322,Home,Toaster,3,163.46,7.16,Credit Card,South,6
+308,1088,14/05/2025,4050,Clothing,Sneakers,7,302.25,17.24,Gift Card,South,8
+309,1081,09/06/2024,1715,Toys,Doll,9,91.76,8.67,PayPal,East,14
+310,1057,26/04/2025,4324,Toys,Action Figure,6,476.4,14.54,PayPal,West,9
+311,1064,03/10/2024,1570,Books,Textbook,8,213.66,25.2,Gift Card,South,2
+312,1072,24/06/2024,2181,Electronics,Laptop,5,26.02,6.75,Debit Card,South,13
+313,1058,13/12/2024,2779,Toys,Board Game,9,260.29,17.18,Debit Card,East,9
+314,1096,28/08/2024,1605,Electronics,Camera,9,117.09,12.75,PayPal,East,14
+315,1004,13/09/2024,8406,Books,Comics,6,432.48,2.61,Credit Card,South,4
+316,1094,11/02/2025,2687,Toys,Puzzle,10,320.06,4.98,PayPal,South,14
+317,1026,02/12/2024,8281,Electronics,Headphones,9,147.73,16.16,Debit Card,East,5
+318,1073,19/08/2024,7322,Home,Toaster,3,481.76,23.57,Credit Card,East,14
+319,1083,23/12/2024,1003,Clothing,Jeans,4,81.66,9.66,PayPal,West,8
+320,1018,18/07/2024,2687,Toys,Puzzle,7,193.83,2.27,Credit Card,West,9
+321,1095,04/03/2025,6267,Home,Microwave,8,475.62,9.82,Credit Card,North,12
+322,1058,26/05/2025,7322,Home,Toaster,9,204.88,29.04,PayPal,West,5
+323,1041,05/05/2025,6267,Home,Microwave,9,293.19,16.98,Gift Card,East,11
+324,1097,04/01/2025,8079,Electronics,Smartphone,2,316.83,25.1,Credit Card,North,14
+325,1020,06/01/2025,1570,Books,Textbook,1,496,12.83,PayPal,East,3
+326,1035,27/11/2024,8281,Electronics,Headphones,5,50.39,19.94,PayPal,North,7
+327,1080,30/08/2024,877,Home,Blender,7,331.19,21.11,Credit Card,South,8
+328,1009,28/03/2025,1003,Clothing,Jeans,9,343.19,0.28,Debit Card,North,14
+329,1054,27/11/2024,4050,Clothing,Sneakers,2,122.18,2.68,Credit Card,North,6
+330,1047,06/04/2025,877,Home,Blender,7,389,22.59,PayPal,South,2
+331,1067,02/11/2024,4324,Toys,Action Figure,10,328.51,13.2,PayPal,South,7
+332,1078,09/08/2024,6930,Books,Biography,2,449.33,4.2,Credit Card,West,6
+333,1054,03/07/2024,877,Home,Blender,4,145.71,2.53,Debit Card,North,14
+334,1084,04/07/2024,877,Home,Blender,9,307.39,5.66,Gift Card,East,11
+335,1006,07/02/2025,4050,Clothing,Sneakers,7,65.24,14.99,Credit Card,North,6
+336,1040,11/11/2024,4050,Clothing,Sneakers,10,216.22,16.39,PayPal,West,13
+337,1009,12/10/2024,8079,Electronics,Smartphone,1,138.47,1.19,Credit Card,West,9
+338,1036,08/11/2024,2779,Toys,Board Game,7,353.89,2.47,PayPal,East,2
+339,1039,03/11/2024,2181,Electronics,Laptop,3,272.83,11.72,Credit Card,East,12
+340,1055,25/11/2024,6702,Clothing,T-shirt,4,52.24,13.03,Gift Card,North,5
+341,1085,28/04/2025,6702,Clothing,T-shirt,1,356.87,21.04,PayPal,West,6
+342,1066,07/03/2025,2687,Toys,Puzzle,3,192.22,22.49,Debit Card,North,13
+343,1003,18/06/2024,5568,Home,Vacuum Cleaner,5,266.69,7.89,Credit Card,West,8
+344,1065,13/02/2025,7322,Home,Toaster,8,431.09,5.01,PayPal,East,13
+345,1013,05/02/2025,4324,Toys,Action Figure,4,372.98,0.08,Credit Card,South,1
+346,1060,02/02/2025,5568,Home,Vacuum Cleaner,3,97.69,28.81,Credit Card,West,4
+347,1041,05/07/2024,4050,Clothing,Sneakers,6,142.92,2.34,Debit Card,North,9
+348,1086,20/06/2024,2181,Electronics,Laptop,4,404.13,29.44,Gift Card,North,8
+349,1036,31/10/2024,6267,Home,Microwave,2,281.01,0.24,PayPal,East,10
+350,1100,06/03/2025,877,Home,Blender,8,190.45,29.16,PayPal,South,3
+351,1000,06/10/2024,5981,Books,Novel,4,275.36,19.08,Credit Card,East,1
+352,1097,03/04/2025,8406,Books,Comics,2,110.55,29.49,Gift Card,West,1
+353,1018,27/04/2025,7322,Home,Toaster,1,461.42,26.92,Gift Card,East,8
+354,1095,09/07/2024,8079,Electronics,Smartphone,9,75.42,24.6,Credit Card,North,7
+355,1084,01/09/2024,1003,Clothing,Jeans,5,137.89,9.45,Gift Card,East,6
+356,1057,10/08/2024,877,Home,Blender,2,472.34,4.08,Credit Card,South,2
+357,1021,09/08/2024,1570,Books,Textbook,6,209.19,16.08,PayPal,West,5
+358,1059,22/12/2024,7322,Home,Toaster,2,87.23,20.58,Credit Card,South,14
+359,1041,18/11/2024,6702,Clothing,T-shirt,4,484.52,11.89,Credit Card,East,5
+360,1022,21/07/2024,1605,Electronics,Camera,8,282.42,16.5,Credit Card,West,2
+361,1017,07/11/2024,8079,Electronics,Smartphone,1,416.88,29.48,PayPal,South,14
+362,1051,07/08/2024,7322,Home,Toaster,10,297.2,27.52,Credit Card,North,2
+363,1025,13/09/2024,6930,Books,Biography,2,453.49,24.88,Debit Card,North,1
+364,1059,23/11/2024,2181,Electronics,Laptop,10,222.25,21.73,Gift Card,North,7
+365,1087,02/09/2024,6930,Books,Biography,6,115.21,5.61,Debit Card,West,3
+366,1004,02/05/2025,1715,Toys,Doll,5,254.46,26.48,Gift Card,North,2
+367,1035,21/05/2025,6930,Books,Biography,7,107.73,26.54,PayPal,North,7
+368,1100,26/06/2024,5568,Home,Vacuum Cleaner,9,392.9,10.32,Debit Card,West,5
+369,1023,16/11/2024,8281,Electronics,Headphones,10,117.32,26.87,Debit Card,North,13
+370,1060,06/04/2025,2687,Toys,Puzzle,10,499.81,29.22,Credit Card,South,11
+371,1030,27/04/2025,7322,Home,Toaster,4,292.09,29.48,Gift Card,East,14
+372,1022,25/04/2025,1003,Clothing,Jeans,10,165.82,22.14,Debit Card,North,12
+373,1089,27/12/2024,877,Home,Blender,10,474.7,25.1,Gift Card,East,3
+374,1062,05/07/2024,8079,Electronics,Smartphone,1,123.99,6.56,Gift Card,North,6
+375,1078,16/06/2024,1003,Clothing,Jeans,6,361.3,27.56,Debit Card,North,1
+376,1018,05/02/2025,1715,Toys,Doll,2,424.78,25.82,Credit Card,East,12
+377,1084,23/12/2024,5981,Books,Novel,6,157.86,4.09,PayPal,West,13
+378,1081,17/04/2025,8406,Books,Comics,3,356.52,16.86,Debit Card,South,11
+379,1075,02/06/2024,4050,Clothing,Sneakers,5,369.66,8.84,PayPal,North,12
+380,1073,03/07/2024,5981,Books,Novel,3,305.17,27.63,PayPal,North,8
+381,1018,22/05/2025,7322,Home,Toaster,4,179.94,9.59,Credit Card,East,8
+382,1001,16/03/2025,877,Home,Blender,4,349.66,10.51,Credit Card,North,1
+383,1049,22/04/2025,1570,Books,Textbook,3,443.43,14.79,Gift Card,East,9
+384,1048,27/08/2024,1605,Electronics,Camera,10,328.98,20.61,PayPal,West,2
+385,1004,31/07/2024,7322,Home,Toaster,6,137.95,3.14,Debit Card,South,7
+386,1020,01/11/2024,8079,Electronics,Smartphone,6,301.07,18.41,Gift Card,North,7
+387,1083,02/12/2024,4050,Clothing,Sneakers,3,36.24,9.93,PayPal,West,12
+388,1070,30/11/2024,2687,Toys,Puzzle,5,155.73,2.88,Gift Card,West,3
+389,1006,19/08/2024,7322,Home,Toaster,7,52.94,24.72,Gift Card,South,2
+390,1003,28/04/2025,1003,Clothing,Jeans,5,488.76,14.21,Credit Card,East,13
+391,1050,30/10/2024,1570,Books,Textbook,5,54.66,16.32,PayPal,East,7
+392,1047,13/05/2025,4050,Clothing,Sneakers,1,139.02,13.95,PayPal,East,10
+393,1007,19/06/2024,6702,Clothing,T-shirt,2,337.39,24.25,Gift Card,South,9
+394,1007,30/07/2024,1570,Books,Textbook,9,346.66,28.09,PayPal,West,5
+395,1010,22/10/2024,5981,Books,Novel,9,289.9,15.5,PayPal,North,13
+396,1057,28/05/2024,1003,Clothing,Jeans,4,406.15,3.79,Gift Card,North,11
+397,1055,26/10/2024,1003,Clothing,Jeans,10,136.36,27.32,Credit Card,North,7
+398,1071,07/09/2024,8406,Books,Comics,5,264.65,27.51,Credit Card,West,2
+399,1053,22/05/2025,1003,Clothing,Jeans,10,298.09,22.75,Credit Card,North,10
+400,1099,28/03/2025,8281,Electronics,Headphones,9,441.27,26.34,Debit Card,West,11
+401,1062,28/03/2025,2779,Toys,Board Game,1,94.38,12.09,Gift Card,North,7
+402,1042,20/11/2024,6702,Clothing,T-shirt,8,461.21,26.91,Credit Card,East,14
+403,1038,15/09/2024,6267,Home,Microwave,8,430.54,20.55,PayPal,South,5
+404,1095,08/11/2024,8406,Books,Comics,5,367.11,18.15,Credit Card,South,8
+405,1027,22/02/2025,1570,Books,Textbook,9,434.92,24.63,PayPal,North,5
+406,1090,07/03/2025,2779,Toys,Board Game,3,392.45,15.73,Credit Card,South,4
+407,1025,28/03/2025,2181,Electronics,Laptop,1,233.66,27.54,PayPal,East,6
+408,1059,29/12/2024,2779,Toys,Board Game,2,343.78,7.26,Gift Card,West,3
+409,1060,09/02/2025,2687,Toys,Puzzle,6,90.12,26.83,Credit Card,East,1
+410,1049,03/03/2025,2181,Electronics,Laptop,10,392.12,6.43,PayPal,South,11
+411,1026,03/12/2024,5568,Home,Vacuum Cleaner,9,19.83,23.41,Credit Card,West,3
+412,1082,27/07/2024,6702,Clothing,T-shirt,4,133.67,24.15,Debit Card,East,7
+413,1048,09/08/2024,5568,Home,Vacuum Cleaner,5,116.92,9.06,Gift Card,North,1
+414,1065,20/09/2024,6267,Home,Microwave,5,345.36,14.45,Debit Card,East,11
+415,1041,20/08/2024,6267,Home,Microwave,5,102.3,15.52,PayPal,North,13
+416,1076,19/06/2024,8406,Books,Comics,3,363.43,19.66,Debit Card,East,7
+417,1051,07/01/2025,5981,Books,Novel,10,356.95,17.16,PayPal,East,12
+418,1091,09/03/2025,4050,Clothing,Sneakers,6,258.58,25.36,PayPal,East,2
+419,1060,24/12/2024,6978,Clothing,Jacket,9,383.83,5.49,Debit Card,North,4
+420,1045,20/06/2024,6978,Clothing,Jacket,7,396.16,9.94,Debit Card,East,8
+421,1015,14/03/2025,5981,Books,Novel,10,294.35,18.62,Gift Card,South,9
+422,1015,26/09/2024,8406,Books,Comics,7,36.49,25.63,PayPal,South,6
+423,1052,19/06/2024,2779,Toys,Board Game,3,165.03,21.47,Credit Card,West,6
+424,1080,16/06/2024,6978,Clothing,Jacket,1,12.31,8.21,PayPal,South,8
+425,1100,09/01/2025,2181,Electronics,Laptop,10,222.52,12.88,Gift Card,West,7
+426,1000,29/11/2024,2181,Electronics,Laptop,6,475.53,26.76,PayPal,North,11
+427,1000,09/12/2024,1003,Clothing,Jeans,6,162.93,3.08,Debit Card,South,2
+428,1005,20/05/2025,6267,Home,Microwave,8,366.64,17.89,Debit Card,West,11
+429,1017,24/04/2025,5568,Home,Vacuum Cleaner,6,377.56,4.95,Gift Card,North,4
+430,1028,20/12/2024,1003,Clothing,Jeans,1,298.95,5.07,Debit Card,North,7
+431,1081,28/07/2024,7322,Home,Toaster,10,497.39,19.86,Credit Card,North,12
+432,1014,19/06/2024,1570,Books,Textbook,7,70.56,7.58,PayPal,South,12
+433,1087,11/12/2024,8281,Electronics,Headphones,7,334.22,19.87,Debit Card,South,7
+434,1013,28/06/2024,4324,Toys,Action Figure,5,65.87,3.19,PayPal,South,13
+435,1033,23/04/2025,1715,Toys,Doll,6,354.68,8.86,Credit Card,West,4
+436,1088,08/08/2024,8406,Books,Comics,4,11.34,20.15,Credit Card,West,3
+437,1011,23/06/2024,4324,Toys,Action Figure,2,453.34,19.33,Gift Card,East,5
+438,1059,14/01/2025,8079,Electronics,Smartphone,3,438.33,25.57,Debit Card,East,7
+439,1094,23/06/2024,8079,Electronics,Smartphone,1,14.74,4.15,PayPal,East,6
+440,1056,14/02/2025,2687,Toys,Puzzle,2,192.58,10.28,Credit Card,West,7
+441,1058,27/04/2025,5568,Home,Vacuum Cleaner,8,401.95,19.47,PayPal,North,3
+442,1089,27/08/2024,2181,Electronics,Laptop,2,213.85,17.72,Gift Card,South,10
+443,1048,31/10/2024,7322,Home,Toaster,3,246.71,14.64,Gift Card,West,1
+444,1008,13/07/2024,6267,Home,Microwave,1,355.24,20.34,PayPal,East,9
+445,1066,28/05/2025,4324,Toys,Action Figure,7,334.24,7.46,Debit Card,West,3
+446,1071,08/05/2025,4324,Toys,Action Figure,1,325.27,4.71,Gift Card,West,14
+447,1021,04/01/2025,1605,Electronics,Camera,6,128.04,29.1,Credit Card,South,9
+448,1082,31/08/2024,1570,Books,Textbook,4,48.63,13.33,Gift Card,North,14
+449,1063,07/01/2025,8406,Books,Comics,2,490.53,22.36,Credit Card,North,7
+450,1052,13/01/2025,8079,Electronics,Smartphone,2,397.97,28.9,Debit Card,South,11
+451,1085,12/06/2024,8406,Books,Comics,6,414.4,24.5,Gift Card,East,9
+452,1098,23/01/2025,2779,Toys,Board Game,6,360.8,3.42,PayPal,North,6
+453,1045,28/06/2024,6267,Home,Microwave,2,32.43,4.92,PayPal,West,2
+454,1032,06/11/2024,1715,Toys,Doll,4,69.17,25.57,PayPal,West,14
+455,1100,07/02/2025,6978,Clothing,Jacket,2,381,1.4,Credit Card,West,8
+456,1084,09/01/2025,1715,Toys,Doll,8,12.13,22.09,Gift Card,West,9
+457,1099,02/01/2025,1003,Clothing,Jeans,3,60.74,19.73,Debit Card,West,7
+458,1077,17/12/2024,6978,Clothing,Jacket,7,482.16,29.11,Gift Card,South,3
+459,1052,27/09/2024,2687,Toys,Puzzle,9,431.75,21.36,PayPal,South,4
+460,1079,26/05/2025,6267,Home,Microwave,3,490.85,19.5,PayPal,East,12
+461,1014,06/09/2024,5568,Home,Vacuum Cleaner,10,289.61,20.01,Gift Card,East,14
+462,1054,15/08/2024,8079,Electronics,Smartphone,1,196.63,1.59,Credit Card,South,5
+463,1096,12/02/2025,6978,Clothing,Jacket,5,81.75,1.86,Debit Card,South,13
+464,1069,02/03/2025,8281,Electronics,Headphones,8,60.22,26.04,PayPal,West,4
+465,1065,27/09/2024,7322,Home,Toaster,7,199.9,28.7,Debit Card,North,1
+466,1095,28/08/2024,877,Home,Blender,10,435.74,25.81,Gift Card,South,11
+467,1090,08/09/2024,877,Home,Blender,4,154.15,5.32,Credit Card,South,3
+468,1094,28/10/2024,4324,Toys,Action Figure,7,29.91,8.37,Debit Card,South,3
+469,1074,17/07/2024,7322,Home,Toaster,6,238.5,28.12,Credit Card,South,6
+470,1076,12/02/2025,8281,Electronics,Headphones,8,397.06,16.5,Credit Card,East,9
+471,1028,02/02/2025,6702,Clothing,T-shirt,9,88.09,16.29,Gift Card,North,6
+472,1028,21/09/2024,6978,Clothing,Jacket,6,186.79,6.55,Gift Card,North,2
+473,1085,21/11/2024,5568,Home,Vacuum Cleaner,4,453.2,18.41,PayPal,North,11
+474,1041,27/09/2024,5981,Books,Novel,7,135.73,21.72,Credit Card,East,9
+475,1065,23/05/2025,1570,Books,Textbook,1,155.25,19.55,Debit Card,North,2
+476,1021,15/03/2025,4324,Toys,Action Figure,2,113.28,18.89,PayPal,West,14
+477,1013,26/05/2025,4050,Clothing,Sneakers,2,375.98,4.61,Gift Card,East,1
+478,1011,25/06/2024,8079,Electronics,Smartphone,3,399.17,16.74,PayPal,East,7
+479,1049,31/05/2024,1570,Books,Textbook,7,165.04,11.69,Credit Card,North,11
+480,1092,21/11/2024,4324,Toys,Action Figure,10,32.3,25.45,Debit Card,North,5
+481,1100,24/01/2025,7322,Home,Toaster,5,384.98,13.13,Gift Card,North,8
+482,1020,01/01/2025,1715,Toys,Doll,3,375.91,23.9,Debit Card,South,5
+483,1086,05/07/2024,7322,Home,Toaster,9,438.64,4.24,Credit Card,North,10
+484,1076,25/06/2024,5981,Books,Novel,5,112.93,22.24,Debit Card,South,7
+485,1082,22/12/2024,1715,Toys,Doll,3,100.16,18.51,Debit Card,South,2
+486,1023,18/08/2024,4324,Toys,Action Figure,9,236.02,16.49,Debit Card,North,5
+487,1012,10/12/2024,4050,Clothing,Sneakers,6,185,20.14,PayPal,North,5
+488,1079,07/09/2024,2181,Electronics,Laptop,6,248.07,9.85,Debit Card,South,10
+489,1072,18/07/2024,6267,Home,Microwave,7,92.63,9.4,PayPal,West,5
+490,1046,25/05/2025,6978,Clothing,Jacket,8,236.8,10.76,Debit Card,West,9
+491,1013,10/10/2024,6702,Clothing,T-shirt,5,430.77,4.2,PayPal,East,12
+492,1080,05/05/2025,8079,Electronics,Smartphone,1,426.3,18.95,Gift Card,South,1
+493,1070,23/06/2024,5568,Home,Vacuum Cleaner,3,189.25,6.7,Debit Card,South,8
+494,1064,04/05/2025,4324,Toys,Action Figure,7,188.29,0.32,PayPal,South,13
+495,1065,30/08/2024,4050,Clothing,Sneakers,3,97.78,28.46,PayPal,West,6
+496,1005,18/10/2024,4050,Clothing,Sneakers,4,40.8,11.08,Credit Card,South,9
+497,1046,15/09/2024,1570,Books,Textbook,8,441.96,1.2,Debit Card,North,12
+498,1066,28/07/2024,6267,Home,Microwave,10,276.73,5.22,Gift Card,East,10
+499,1083,14/11/2024,8281,Electronics,Headphones,7,486.61,6.69,Gift Card,East,14
+500,1044,16/04/2025,1570,Books,Textbook,10,13.23,26.46,Gift Card,South,4
+501,1009,24/12/2024,2687,Toys,Puzzle,4,83.62,4.72,Credit Card,South,7
+502,1042,25/02/2025,1605,Electronics,Camera,8,244.72,17.72,Gift Card,North,4
+503,1005,22/09/2024,1003,Clothing,Jeans,3,318.47,1.18,PayPal,North,3
+504,1033,20/01/2025,4050,Clothing,Sneakers,10,484.93,19.13,Debit Card,North,4
+505,1057,06/04/2025,2779,Toys,Board Game,8,93.58,24.91,PayPal,South,10
+506,1084,05/02/2025,2687,Toys,Puzzle,3,364.85,10.28,Gift Card,North,4
+507,1048,19/12/2024,6930,Books,Biography,2,18.12,15.68,Gift Card,South,10
+508,1012,31/05/2024,4050,Clothing,Sneakers,10,303.91,26.33,Credit Card,North,8
+509,1084,11/02/2025,6702,Clothing,T-shirt,7,265.8,11.11,Credit Card,West,4
+510,1061,10/04/2025,8406,Books,Comics,10,404.26,27.24,Credit Card,West,3
+511,1032,29/12/2024,6930,Books,Biography,2,148.8,26.3,Gift Card,East,4
+512,1000,21/09/2024,8079,Electronics,Smartphone,9,13.53,19.64,Debit Card,West,6
+513,1013,24/05/2025,4050,Clothing,Sneakers,10,134.28,25.65,Gift Card,East,10
+514,1035,09/02/2025,6930,Books,Biography,7,280.53,16.73,PayPal,East,9
+515,1071,07/07/2024,8406,Books,Comics,5,293.05,23.23,Gift Card,South,14
+516,1084,27/05/2025,2181,Electronics,Laptop,8,393.72,28.48,Credit Card,South,9
+517,1051,04/05/2025,7322,Home,Toaster,3,200.66,19.08,Credit Card,South,8
+518,1076,19/07/2024,5981,Books,Novel,2,138.92,11.13,Credit Card,West,7
+519,1078,07/09/2024,2687,Toys,Puzzle,10,38.16,23.21,PayPal,West,8
+520,1001,11/07/2024,6978,Clothing,Jacket,4,26.47,17.99,PayPal,South,11
+521,1004,08/05/2025,877,Home,Blender,1,488.07,2.61,Debit Card,West,6
+522,1085,08/07/2024,1570,Books,Textbook,10,108.15,0.46,Credit Card,North,9
+523,1036,12/03/2025,2687,Toys,Puzzle,6,482.01,8.3,PayPal,West,7
+524,1073,28/12/2024,8281,Electronics,Headphones,3,209.5,3.19,Credit Card,East,6
+525,1014,27/07/2024,2687,Toys,Puzzle,9,408.44,17.25,Gift Card,West,10
+526,1061,10/09/2024,6978,Clothing,Jacket,8,343.98,26.9,Credit Card,West,2
+527,1033,14/09/2024,1605,Electronics,Camera,4,341.69,6.9,Debit Card,West,6
+528,1066,17/01/2025,4324,Toys,Action Figure,5,131.65,2.79,Debit Card,North,9
+529,1022,17/08/2024,8406,Books,Comics,6,117.1,17.21,PayPal,South,8
+530,1094,02/03/2025,1003,Clothing,Jeans,4,437.64,6.2,PayPal,South,14
+531,1079,08/10/2024,877,Home,Blender,2,68.74,2.35,Gift Card,North,13
+532,1069,15/08/2024,1605,Electronics,Camera,6,314.13,14.77,Debit Card,West,3
+533,1097,18/02/2025,2687,Toys,Puzzle,7,118.83,17.3,Credit Card,West,8
+534,1069,29/01/2025,8281,Electronics,Headphones,7,431.6,23.28,Gift Card,North,12
+535,1066,24/04/2025,8406,Books,Comics,1,15.79,6.32,Credit Card,East,6
+536,1078,07/09/2024,877,Home,Blender,9,138.8,8.08,Debit Card,East,3
+537,1063,10/12/2024,6930,Books,Biography,7,353.35,11.17,Gift Card,East,8
+538,1023,03/12/2024,1715,Toys,Doll,10,346.15,24.43,Debit Card,South,9
+539,1055,02/09/2024,6930,Books,Biography,3,402.02,22.16,Gift Card,North,3
+540,1053,14/05/2025,6930,Books,Biography,9,271.65,9.47,Gift Card,East,5
+541,1071,15/05/2025,4324,Toys,Action Figure,7,58.5,4.9,PayPal,East,8
+542,1080,21/04/2025,1605,Electronics,Camera,6,137.29,10.81,Debit Card,East,1
+543,1052,16/06/2024,8281,Electronics,Headphones,10,107.49,17.28,PayPal,East,6
+544,1041,02/07/2024,2779,Toys,Board Game,8,445.92,11.43,Debit Card,West,11
+545,1018,29/01/2025,6978,Clothing,Jacket,7,319.32,17.15,Credit Card,North,3
+546,1043,08/11/2024,6978,Clothing,Jacket,6,329.98,21.31,Gift Card,East,8
+547,1099,15/04/2025,5568,Home,Vacuum Cleaner,7,91.99,25.63,PayPal,South,11
+548,1032,12/09/2024,2181,Electronics,Laptop,3,204.55,2.87,Gift Card,North,1
+549,1098,14/06/2024,5981,Books,Novel,2,138.6,4.66,Gift Card,East,4
+550,1031,29/05/2024,5568,Home,Vacuum Cleaner,3,74.33,25.16,Credit Card,North,11
+551,1045,04/10/2024,5568,Home,Vacuum Cleaner,8,487.74,16.22,Debit Card,West,3
+552,1089,23/03/2025,1715,Toys,Doll,10,302.82,18.93,Gift Card,East,6
+553,1061,17/07/2024,1715,Toys,Doll,2,226.51,10.97,Debit Card,South,5
+554,1001,30/01/2025,2181,Electronics,Laptop,6,150.51,16.05,Gift Card,West,5
+555,1001,06/09/2024,8406,Books,Comics,10,123.3,0.22,Debit Card,South,7
+556,1071,29/07/2024,1570,Books,Textbook,4,90,22.11,Gift Card,West,4
+557,1033,11/03/2025,1605,Electronics,Camera,4,263.14,24,Debit Card,East,11
+558,1095,15/11/2024,2687,Toys,Puzzle,7,102.12,2.05,PayPal,East,2
+559,1081,28/12/2024,1570,Books,Textbook,5,353.23,14.76,Debit Card,North,3
+560,1006,26/02/2025,4324,Toys,Action Figure,3,486.44,8.46,PayPal,West,12
+561,1001,10/11/2024,6702,Clothing,T-shirt,3,17.22,6.52,Gift Card,East,13
+562,1063,31/12/2024,5568,Home,Vacuum Cleaner,1,171.82,25.31,PayPal,North,5
+563,1099,31/05/2024,5981,Books,Novel,9,240.37,5.77,Debit Card,West,14
+564,1001,10/07/2024,2181,Electronics,Laptop,7,387.9,13.29,Credit Card,South,8
+565,1094,26/06/2024,2181,Electronics,Laptop,8,200.67,28.84,Debit Card,South,11
+566,1093,05/05/2025,8079,Electronics,Smartphone,5,245.8,8.96,Debit Card,North,14
+567,1085,20/02/2025,6702,Clothing,T-shirt,4,320.13,9.74,PayPal,East,10
+568,1015,14/05/2025,6930,Books,Biography,1,484.73,17.43,Gift Card,South,6
+569,1098,24/07/2024,2181,Electronics,Laptop,3,254.96,20.58,Debit Card,North,1
+570,1045,25/12/2024,6702,Clothing,T-shirt,3,249.04,9.5,Debit Card,West,12
+571,1024,10/06/2024,1605,Electronics,Camera,6,364.96,7.52,Credit Card,West,12
+572,1056,17/04/2025,2687,Toys,Puzzle,9,351.55,5.69,PayPal,East,6
+573,1093,18/10/2024,8406,Books,Comics,10,458.09,16.64,Credit Card,South,8
+574,1037,09/01/2025,6267,Home,Microwave,8,10.35,19.14,Gift Card,South,1
+575,1079,28/12/2024,877,Home,Blender,6,363.29,19.75,Gift Card,South,9
+576,1087,24/07/2024,6930,Books,Biography,10,148.73,12.29,Debit Card,North,2
+577,1066,10/11/2024,8079,Electronics,Smartphone,3,97.53,0.94,Credit Card,West,4
+578,1012,16/07/2024,1605,Electronics,Camera,8,267.65,21.04,Debit Card,North,6
+579,1028,13/06/2024,4324,Toys,Action Figure,1,465.8,6.26,Gift Card,North,8
+580,1081,24/09/2024,8281,Electronics,Headphones,9,374.3,26.71,Debit Card,North,14
+581,1078,16/10/2024,7322,Home,Toaster,2,418.88,2.34,PayPal,North,2
+582,1092,12/05/2025,4050,Clothing,Sneakers,4,104.63,19.71,PayPal,West,12
+583,1013,25/05/2025,2687,Toys,Puzzle,8,354.25,12.81,Credit Card,South,13
+584,1023,02/04/2025,2779,Toys,Board Game,9,175.38,4.75,Gift Card,East,6
+585,1070,27/04/2025,6267,Home,Microwave,7,384.45,12.92,Debit Card,South,10
+586,1069,12/06/2024,4050,Clothing,Sneakers,9,463.81,7.62,Gift Card,West,7
+587,1000,12/05/2025,8281,Electronics,Headphones,10,17.99,4.05,Debit Card,North,5
+588,1028,13/10/2024,6978,Clothing,Jacket,1,388.05,28.3,Debit Card,South,2
+589,1004,17/08/2024,8406,Books,Comics,3,77.82,11.01,PayPal,South,5
+590,1038,16/02/2025,1605,Electronics,Camera,10,459.76,22.03,Debit Card,West,3
+591,1062,01/09/2024,4324,Toys,Action Figure,10,324.7,1.12,Gift Card,North,13
+592,1007,11/02/2025,6267,Home,Microwave,7,214.1,26.03,PayPal,North,11
+593,1099,06/07/2024,5981,Books,Novel,5,266.95,9.58,PayPal,East,9
+594,1089,12/10/2024,1003,Clothing,Jeans,1,340.08,29.92,Gift Card,North,4
+595,1055,26/03/2025,5568,Home,Vacuum Cleaner,3,74.77,2.48,Credit Card,West,5
+596,1010,31/12/2024,1570,Books,Textbook,3,383.4,14.43,PayPal,West,7
+597,1083,06/05/2025,1715,Toys,Doll,9,311.84,22.07,PayPal,South,2
+598,1034,02/05/2025,8406,Books,Comics,10,53.9,20.15,Gift Card,East,6
+599,1024,01/11/2024,6267,Home,Microwave,10,331.15,23.09,PayPal,East,10
+600,1056,24/01/2025,1715,Toys,Doll,8,31.99,24.55,PayPal,East,3
+601,1096,15/03/2025,8079,Electronics,Smartphone,1,129.09,18.63,PayPal,East,1
+602,1043,27/07/2024,8281,Electronics,Headphones,8,240.88,9.96,PayPal,South,9
+603,1066,22/05/2025,5568,Home,Vacuum Cleaner,10,367.66,4.24,Credit Card,West,10
+604,1084,24/05/2025,4324,Toys,Action Figure,5,93.46,8.52,Debit Card,North,8
+605,1083,27/08/2024,8079,Electronics,Smartphone,7,333.58,19.89,Debit Card,North,1
+606,1037,28/04/2025,6930,Books,Biography,7,259.18,21.29,Debit Card,West,14
+607,1076,30/07/2024,4324,Toys,Action Figure,3,107.45,29,Credit Card,North,4
+608,1067,03/04/2025,6267,Home,Microwave,8,202.77,4.71,Debit Card,East,6
+609,1080,07/04/2025,877,Home,Blender,9,145.18,1.86,Debit Card,West,14
+610,1003,04/08/2024,2687,Toys,Puzzle,4,84.34,26.92,PayPal,North,12
+611,1048,05/05/2025,1715,Toys,Doll,7,127.78,4.58,Debit Card,East,8
+612,1069,04/11/2024,1003,Clothing,Jeans,3,294.71,20.52,PayPal,South,5
+613,1088,06/06/2024,1715,Toys,Doll,7,497.89,29.27,PayPal,South,6
+614,1008,05/08/2024,4324,Toys,Action Figure,3,165.62,26.39,Credit Card,East,7
+615,1052,10/03/2025,5568,Home,Vacuum Cleaner,5,84.46,5.64,PayPal,South,1
+616,1097,22/05/2025,2687,Toys,Puzzle,10,287.85,6.93,PayPal,South,11
+617,1003,04/10/2024,7322,Home,Toaster,8,75.7,25.38,Gift Card,East,3
+618,1049,27/03/2025,1570,Books,Textbook,3,90.26,6.79,Gift Card,North,5
+619,1052,24/05/2025,1003,Clothing,Jeans,4,42.41,27.81,Gift Card,West,12
+620,1041,03/11/2024,6930,Books,Biography,7,208.38,1.25,Gift Card,East,7
+621,1078,04/04/2025,4324,Toys,Action Figure,9,63.56,13.71,Credit Card,South,9
+622,1068,12/02/2025,5981,Books,Novel,9,199.82,22.95,Credit Card,South,5
+623,1056,28/04/2025,8406,Books,Comics,5,236.06,12.67,Credit Card,South,8
+624,1082,09/03/2025,5981,Books,Novel,9,65.45,23.36,PayPal,West,7
+625,1041,07/04/2025,5981,Books,Novel,3,232.3,26.9,PayPal,West,2
+626,1032,01/09/2024,877,Home,Blender,2,54.68,21.19,Debit Card,North,9
+627,1090,08/09/2024,6930,Books,Biography,7,279.67,1.32,PayPal,East,10
+628,1084,28/07/2024,1003,Clothing,Jeans,3,97.64,21.36,Gift Card,East,5
+629,1093,29/03/2025,8406,Books,Comics,3,67.6,3.95,PayPal,North,10
+630,1097,24/02/2025,7322,Home,Toaster,8,253.84,14.96,Credit Card,West,4
+631,1027,08/07/2024,2779,Toys,Board Game,8,210.97,2.38,Credit Card,South,9
+632,1035,23/10/2024,1715,Toys,Doll,1,100.57,1.65,Debit Card,North,3
+633,1004,01/05/2025,2687,Toys,Puzzle,6,460.99,1.47,Gift Card,South,3
+634,1086,12/06/2024,877,Home,Blender,8,377.17,10.81,Credit Card,North,13
+635,1038,26/04/2025,6267,Home,Microwave,7,411.93,22.75,Credit Card,East,8
+636,1017,26/11/2024,8281,Electronics,Headphones,6,268.26,15.74,PayPal,North,2
+637,1073,22/08/2024,4324,Toys,Action Figure,8,364.8,18.14,Debit Card,West,10
+638,1040,13/08/2024,6267,Home,Microwave,3,311,14.89,Gift Card,West,13
+639,1023,10/04/2025,1715,Toys,Doll,5,489.84,0.05,Credit Card,West,11
+640,1015,19/05/2025,4050,Clothing,Sneakers,7,32.29,10.49,PayPal,North,11
+641,1025,22/11/2024,6267,Home,Microwave,2,160.81,15.2,Debit Card,North,2
+642,1087,10/10/2024,6267,Home,Microwave,7,364.95,18.48,Credit Card,South,4
+643,1042,23/09/2024,5568,Home,Vacuum Cleaner,8,400.65,19.37,Gift Card,South,11
+644,1058,11/04/2025,2687,Toys,Puzzle,8,394.15,12.42,Credit Card,East,10
+645,1092,01/04/2025,7322,Home,Toaster,4,292.92,9.95,Debit Card,North,3
+646,1035,01/05/2025,8281,Electronics,Headphones,7,316.99,25.27,Gift Card,South,10
+647,1014,24/08/2024,6267,Home,Microwave,1,143.03,2.6,PayPal,East,8
+648,1038,22/08/2024,6978,Clothing,Jacket,3,64.99,23.55,PayPal,North,8
+649,1064,06/06/2024,1605,Electronics,Camera,9,85.5,10.2,Gift Card,East,13
+650,1041,08/02/2025,6702,Clothing,T-shirt,9,341.59,3.98,Credit Card,West,7
+651,1091,11/08/2024,4324,Toys,Action Figure,1,162.38,1.32,Credit Card,East,8
+652,1005,29/10/2024,8281,Electronics,Headphones,1,293,9.36,PayPal,East,4
+653,1024,02/10/2024,6267,Home,Microwave,9,166.38,13.23,Credit Card,East,3
+654,1020,13/09/2024,7322,Home,Toaster,1,479.57,16.79,Credit Card,South,9
+655,1044,28/04/2025,2687,Toys,Puzzle,5,79.36,21.13,Debit Card,South,3
+656,1009,23/06/2024,6267,Home,Microwave,9,227.39,3.9,Gift Card,North,2
+657,1049,24/03/2025,8079,Electronics,Smartphone,7,202.04,21.14,Gift Card,East,5
+658,1042,13/09/2024,6702,Clothing,T-shirt,8,288.22,2.79,Gift Card,North,8
+659,1039,11/10/2024,1570,Books,Textbook,4,474.25,4.31,Debit Card,East,7
+660,1023,01/02/2025,6267,Home,Microwave,8,248.88,1.96,Credit Card,East,8
+661,1059,11/12/2024,6978,Clothing,Jacket,6,306.18,3.82,Credit Card,West,14
+662,1091,30/10/2024,8281,Electronics,Headphones,9,328.23,23.77,Gift Card,West,10
+663,1052,15/02/2025,1003,Clothing,Jeans,9,87.92,14.47,Credit Card,East,4
+664,1088,20/04/2025,2779,Toys,Board Game,7,287.93,10.27,PayPal,South,11
+665,1085,22/12/2024,1605,Electronics,Camera,2,300.16,13.89,Credit Card,West,3
+666,1039,03/10/2024,5981,Books,Novel,10,63.28,24.42,Gift Card,East,8
+667,1082,27/05/2025,8079,Electronics,Smartphone,4,410.35,26.62,Credit Card,South,11
+668,1019,07/06/2024,8406,Books,Comics,7,311.63,13.41,PayPal,East,5
+669,1072,11/07/2024,5568,Home,Vacuum Cleaner,6,495.24,17.48,Gift Card,South,14
+670,1037,03/05/2025,8281,Electronics,Headphones,9,484.27,0.03,Debit Card,North,14
+671,1036,06/09/2024,2181,Electronics,Laptop,7,354.09,11.83,Debit Card,West,7
+672,1048,05/08/2024,6930,Books,Biography,3,242.69,5.65,Gift Card,East,14
+673,1053,08/01/2025,6978,Clothing,Jacket,3,75.8,2.15,Credit Card,South,12
+674,1062,08/09/2024,6930,Books,Biography,2,77.24,24.18,Gift Card,West,10
+675,1023,11/06/2024,1570,Books,Textbook,9,411.83,11.54,PayPal,South,7
+676,1077,09/07/2024,1605,Electronics,Camera,4,358.94,8.08,Debit Card,North,1
+677,1072,14/01/2025,8406,Books,Comics,2,294.33,28.85,Credit Card,South,12
+678,1093,12/11/2024,2687,Toys,Puzzle,8,263.31,15.7,Credit Card,South,8
+679,1080,09/10/2024,8281,Electronics,Headphones,10,35.86,10.31,Credit Card,West,8
+680,1065,06/03/2025,8406,Books,Comics,7,182.93,29.33,Debit Card,East,3
+681,1004,29/03/2025,2687,Toys,Puzzle,10,137.62,18.88,PayPal,North,11
+682,1037,26/09/2024,4324,Toys,Action Figure,5,247.53,3.8,Credit Card,East,5
+683,1016,13/11/2024,2687,Toys,Puzzle,5,430.35,0.43,Credit Card,South,10
+684,1094,18/01/2025,4050,Clothing,Sneakers,6,405.84,7.84,PayPal,West,3
+685,1067,12/12/2024,8281,Electronics,Headphones,2,484,17.87,PayPal,West,13
+686,1052,11/07/2024,6930,Books,Biography,8,365.74,5.02,Debit Card,North,11
+687,1033,24/10/2024,8079,Electronics,Smartphone,3,237.37,14.29,Gift Card,South,7
+688,1087,12/05/2025,1570,Books,Textbook,5,81.12,26.11,Credit Card,East,13
+689,1057,06/01/2025,8406,Books,Comics,9,344.61,1.23,Debit Card,West,10
+690,1083,09/08/2024,6267,Home,Microwave,5,140.87,2.95,Gift Card,West,13
+691,1086,03/09/2024,1003,Clothing,Jeans,9,175.33,20.71,PayPal,East,9
+692,1001,14/06/2024,8079,Electronics,Smartphone,1,211.51,15.76,Gift Card,East,4
+693,1092,27/02/2025,6267,Home,Microwave,4,26.68,18.58,Credit Card,South,10
+694,1081,13/11/2024,8079,Electronics,Smartphone,2,429.66,3.9,PayPal,North,12
+695,1023,28/05/2024,6267,Home,Microwave,8,333.63,2.27,Gift Card,East,13
+696,1054,15/12/2024,6267,Home,Microwave,3,392.56,8.32,Credit Card,West,7
+697,1042,22/05/2025,8281,Electronics,Headphones,5,97.19,2.08,PayPal,West,3
+698,1082,06/04/2025,5981,Books,Novel,3,274.91,12.94,Credit Card,West,12
+699,1033,23/12/2024,8079,Electronics,Smartphone,2,44.5,21.83,Gift Card,North,8
+700,1019,18/02/2025,8079,Electronics,Smartphone,7,140.55,21,Gift Card,North,9
+701,1090,03/03/2025,1570,Books,Textbook,7,207.92,21.83,Credit Card,South,1
+702,1049,28/05/2025,5981,Books,Novel,10,272.3,29.75,Debit Card,East,7
+703,1007,12/03/2025,8281,Electronics,Headphones,9,428.14,10.2,Gift Card,East,11
+704,1025,10/03/2025,6702,Clothing,T-shirt,7,333.76,8.97,Gift Card,North,11
+705,1088,12/02/2025,5568,Home,Vacuum Cleaner,2,443.75,13.14,PayPal,South,1
+706,1024,12/08/2024,2181,Electronics,Laptop,8,200.5,23.78,Debit Card,West,9
+707,1057,16/10/2024,8079,Electronics,Smartphone,6,37.47,23.63,Credit Card,West,2
+708,1027,11/11/2024,2779,Toys,Board Game,9,82.99,17.38,Credit Card,North,12
+709,1018,24/06/2024,5981,Books,Novel,8,454.52,18.55,PayPal,South,1
+710,1022,09/02/2025,8281,Electronics,Headphones,2,233.53,5.12,Credit Card,North,2
+711,1063,20/05/2025,1715,Toys,Doll,2,404.18,12.79,Gift Card,East,2
+712,1087,03/10/2024,1715,Toys,Doll,6,419.85,23.79,Credit Card,South,6
+713,1008,25/01/2025,8281,Electronics,Headphones,3,381.2,5.04,Debit Card,South,8
+714,1031,26/09/2024,4324,Toys,Action Figure,3,58.98,25.42,Gift Card,South,1
+715,1062,09/02/2025,8079,Electronics,Smartphone,1,97.91,2.67,Debit Card,West,12
+716,1098,22/04/2025,6930,Books,Biography,4,80.11,8.13,Gift Card,West,4
+717,1022,15/07/2024,4324,Toys,Action Figure,10,98.2,15,Credit Card,East,6
+718,1053,03/03/2025,2181,Electronics,Laptop,4,67.58,15.91,Credit Card,East,14
+719,1097,12/05/2025,1715,Toys,Doll,8,387.46,19.78,Debit Card,North,4
+720,1014,21/09/2024,4050,Clothing,Sneakers,8,96.4,20.1,Credit Card,North,11
+721,1046,10/12/2024,877,Home,Blender,7,133.18,18.5,Gift Card,North,2
+722,1094,25/09/2024,2181,Electronics,Laptop,3,394.89,14.55,Credit Card,North,4
+723,1092,10/02/2025,8406,Books,Comics,7,107.39,20.31,Debit Card,South,13
+724,1014,02/11/2024,877,Home,Blender,2,126.19,12.38,PayPal,West,4
+725,1009,01/10/2024,1570,Books,Textbook,1,446.34,4.35,Gift Card,South,7
+726,1047,31/10/2024,4050,Clothing,Sneakers,4,319.69,29.27,PayPal,East,3
+727,1004,22/02/2025,4324,Toys,Action Figure,5,76.89,25.55,Gift Card,West,3
+728,1097,19/09/2024,877,Home,Blender,5,305.78,23.69,PayPal,South,2
+729,1052,29/12/2024,2779,Toys,Board Game,4,299.87,25.11,Debit Card,North,12
+730,1054,16/07/2024,1003,Clothing,Jeans,6,222.78,6.67,PayPal,North,7
+731,1005,10/08/2024,1605,Electronics,Camera,9,26.47,15.93,Gift Card,North,8
+732,1063,07/11/2024,6702,Clothing,T-shirt,9,379.01,20.79,Gift Card,South,3
+733,1045,10/02/2025,877,Home,Blender,2,17.81,20.07,PayPal,West,14
+734,1073,28/05/2025,4324,Toys,Action Figure,8,237.24,4.16,Gift Card,South,13
+735,1047,22/10/2024,5981,Books,Novel,2,198.59,20.72,Credit Card,East,7
+736,1096,15/02/2025,877,Home,Blender,2,314.02,10.07,Credit Card,East,1
+737,1014,14/03/2025,8406,Books,Comics,8,313.38,10.97,PayPal,North,9
+738,1090,13/05/2025,1003,Clothing,Jeans,6,126.93,3.41,Gift Card,South,13
+739,1095,03/08/2024,6978,Clothing,Jacket,6,449.99,15.11,Gift Card,East,1
+740,1008,22/01/2025,6267,Home,Microwave,8,248.25,15.8,Credit Card,West,12
+741,1068,04/01/2025,2687,Toys,Puzzle,8,314.27,24,Credit Card,South,8
+742,1011,21/09/2024,1605,Electronics,Camera,3,151.3,28.7,Credit Card,South,5
+743,1014,01/11/2024,4050,Clothing,Sneakers,3,438.75,15.62,Credit Card,East,7
+744,1087,26/12/2024,1715,Toys,Doll,8,179.88,13.32,Credit Card,East,4
+745,1008,16/04/2025,2181,Electronics,Laptop,9,325.89,12.35,Debit Card,East,8
+746,1075,28/05/2024,2779,Toys,Board Game,8,159,3.96,Debit Card,South,13
+747,1033,23/09/2024,4050,Clothing,Sneakers,6,485.65,23.09,Credit Card,South,6
+748,1036,16/09/2024,6930,Books,Biography,10,462.82,21.35,Debit Card,South,3
+749,1090,17/08/2024,1003,Clothing,Jeans,4,67.29,29.81,PayPal,West,5
+750,1047,10/11/2024,1003,Clothing,Jeans,9,356.5,19.97,Debit Card,South,6
+751,1057,29/03/2025,1715,Toys,Doll,9,157.76,27.61,Gift Card,West,13
+752,1018,08/01/2025,8406,Books,Comics,3,12.1,22.15,Debit Card,East,8
+753,1037,18/01/2025,1715,Toys,Doll,10,366.99,27.67,Debit Card,North,12
+754,1061,06/02/2025,2181,Electronics,Laptop,9,67.27,0.74,PayPal,West,6
+755,1011,30/09/2024,7322,Home,Toaster,10,324.24,17.5,PayPal,East,4
+756,1002,24/11/2024,1605,Electronics,Camera,2,488.16,11.83,Gift Card,East,10
+757,1077,15/11/2024,4324,Toys,Action Figure,6,204.8,21.48,Gift Card,East,7
+758,1047,15/11/2024,8281,Electronics,Headphones,6,182.16,29.33,Credit Card,South,12
+759,1056,14/02/2025,1570,Books,Textbook,5,90.26,21.84,Gift Card,West,3
+760,1075,18/08/2024,4324,Toys,Action Figure,3,111.81,14.24,Debit Card,North,10
+761,1096,12/12/2024,5981,Books,Novel,1,210.64,27.43,Gift Card,South,9
+762,1059,27/11/2024,1715,Toys,Doll,4,101.14,11.45,Gift Card,North,14
+763,1038,01/04/2025,2687,Toys,Puzzle,8,284.05,13.9,Credit Card,North,3
+764,1033,12/05/2025,5568,Home,Vacuum Cleaner,2,330.37,26.78,Gift Card,South,8
+765,1088,02/04/2025,6702,Clothing,T-shirt,2,384.71,14.79,Credit Card,East,10
+766,1061,09/03/2025,2779,Toys,Board Game,5,317.72,14.28,Credit Card,East,9
+767,1093,01/08/2024,4324,Toys,Action Figure,5,89.8,1.76,Debit Card,West,12
+768,1017,07/02/2025,877,Home,Blender,1,143.61,12.59,Debit Card,North,5
+769,1037,29/06/2024,4324,Toys,Action Figure,9,104.97,18.84,Credit Card,South,9
+770,1041,15/09/2024,6267,Home,Microwave,5,345.87,20.65,Credit Card,East,14
+771,1018,14/12/2024,2181,Electronics,Laptop,9,147.89,23.36,Gift Card,East,3
+772,1013,09/02/2025,1003,Clothing,Jeans,9,118.35,5.65,Credit Card,West,8
+773,1009,28/01/2025,2181,Electronics,Laptop,1,244.96,9.35,Debit Card,South,14
+774,1056,23/01/2025,2687,Toys,Puzzle,3,357.85,0.86,Credit Card,South,3
+775,1088,05/10/2024,1003,Clothing,Jeans,5,71.42,3.91,Credit Card,West,12
+776,1097,03/07/2024,8079,Electronics,Smartphone,1,389.6,22.72,Credit Card,South,2
+777,1004,10/04/2025,4324,Toys,Action Figure,8,68.27,7.59,Credit Card,East,11
+778,1001,15/03/2025,8079,Electronics,Smartphone,10,110.65,27.04,PayPal,East,1
+779,1011,27/08/2024,6978,Clothing,Jacket,10,180.44,4.82,PayPal,North,2
+780,1074,13/02/2025,2181,Electronics,Laptop,4,482.49,5.15,Credit Card,North,4
+781,1064,25/09/2024,8406,Books,Comics,10,100.71,20.21,Credit Card,South,14
+782,1045,23/08/2024,1570,Books,Textbook,4,261.98,12.23,Debit Card,North,8
+783,1014,06/04/2025,1715,Toys,Doll,8,383.51,21.14,Credit Card,North,6
+784,1063,13/08/2024,1605,Electronics,Camera,5,233.9,22.09,Gift Card,South,9
+785,1052,24/07/2024,5568,Home,Vacuum Cleaner,4,429.82,26.84,Gift Card,East,3
+786,1001,06/06/2024,5981,Books,Novel,7,224.65,19.76,Credit Card,North,3
+787,1050,14/06/2024,5981,Books,Novel,3,41.71,29.26,Debit Card,South,10
+788,1051,31/08/2024,2181,Electronics,Laptop,7,365.35,8.36,Debit Card,West,6
+789,1060,28/11/2024,2779,Toys,Board Game,8,260.59,4.42,Gift Card,North,2
+790,1032,20/01/2025,1570,Books,Textbook,4,317.9,4.04,Credit Card,North,14
+791,1008,23/04/2025,5981,Books,Novel,3,197.49,20.38,PayPal,East,10
+792,1079,22/03/2025,8079,Electronics,Smartphone,9,386.11,23.78,PayPal,East,11
+793,1063,25/06/2024,8406,Books,Comics,9,178.37,25.79,Credit Card,North,7
+794,1015,20/11/2024,1570,Books,Textbook,6,427.91,13.28,Credit Card,North,3
+795,1071,04/11/2024,877,Home,Blender,8,221.03,9.37,Gift Card,West,13
+796,1014,07/05/2025,2779,Toys,Board Game,9,345.83,17.17,Gift Card,South,9
+797,1007,27/01/2025,8406,Books,Comics,8,299.61,11.33,Debit Card,East,6
+798,1007,06/01/2025,8079,Electronics,Smartphone,3,420.1,10.47,Credit Card,East,7
+799,1012,11/08/2024,8406,Books,Comics,6,211.85,1.69,PayPal,South,4
+800,1082,02/03/2025,7322,Home,Toaster,2,435.78,3.43,PayPal,North,9
+801,1041,22/02/2025,1605,Electronics,Camera,7,288.34,27.04,Debit Card,North,12
+802,1060,24/10/2024,4324,Toys,Action Figure,6,195.09,11.71,Credit Card,West,2
+803,1088,05/12/2024,6978,Clothing,Jacket,8,256.36,22.95,Debit Card,South,10
+804,1038,30/10/2024,5568,Home,Vacuum Cleaner,4,253.51,25.42,Credit Card,South,5
+805,1033,30/08/2024,8281,Electronics,Headphones,10,206.99,6.78,Credit Card,North,10
+806,1043,24/07/2024,7322,Home,Toaster,10,402.58,14.26,PayPal,East,13
+807,1009,06/02/2025,6267,Home,Microwave,7,335.09,9.4,Gift Card,West,5
+808,1079,19/02/2025,2779,Toys,Board Game,9,98.49,0.56,PayPal,West,4
+809,1084,30/05/2024,8406,Books,Comics,9,406.38,25.58,Gift Card,North,9
+810,1025,09/05/2025,5568,Home,Vacuum Cleaner,3,127.78,22.39,Debit Card,West,7
+811,1040,15/03/2025,2181,Electronics,Laptop,7,140.8,8.61,PayPal,East,11
+812,1076,27/04/2025,4050,Clothing,Sneakers,4,65.64,5.76,PayPal,East,8
+813,1062,23/03/2025,2779,Toys,Board Game,7,326.99,1.11,PayPal,East,3
+814,1003,06/05/2025,6267,Home,Microwave,9,96.23,25.58,Gift Card,North,1
+815,1010,08/07/2024,6267,Home,Microwave,2,451.28,12.21,Debit Card,North,7
+816,1092,26/03/2025,1003,Clothing,Jeans,2,289.78,15.01,Credit Card,East,8
+817,1011,09/11/2024,6702,Clothing,T-shirt,6,171.35,17.53,Gift Card,South,7
+818,1027,20/08/2024,6702,Clothing,T-shirt,3,114.91,8.24,Gift Card,East,14
+819,1075,04/08/2024,1605,Electronics,Camera,9,193.61,28.46,Debit Card,West,8
+820,1087,05/04/2025,6978,Clothing,Jacket,3,187.87,21.47,Debit Card,North,11
+821,1077,22/02/2025,8079,Electronics,Smartphone,4,133.96,11.54,Debit Card,North,9
+822,1030,15/12/2024,1570,Books,Textbook,1,455.8,11.79,Debit Card,East,2
+823,1096,24/11/2024,6978,Clothing,Jacket,4,431.11,4.81,Gift Card,East,13
+824,1098,16/06/2024,5981,Books,Novel,5,434.56,24.7,Gift Card,West,12
+825,1052,30/12/2024,5568,Home,Vacuum Cleaner,2,413.96,20.95,Credit Card,East,7
+826,1077,01/09/2024,2687,Toys,Puzzle,8,350.65,22.86,PayPal,West,13
+827,1082,19/05/2025,6702,Clothing,T-shirt,7,108.04,9.17,Credit Card,North,3
+828,1031,22/04/2025,1715,Toys,Doll,10,346.02,23.78,Debit Card,West,8
+829,1094,14/07/2024,6978,Clothing,Jacket,3,346.86,24.8,Debit Card,South,2
+830,1053,21/11/2024,877,Home,Blender,7,439.43,28.34,PayPal,North,1
+831,1071,18/07/2024,1715,Toys,Doll,2,487.32,5.95,PayPal,North,7
+832,1079,04/04/2025,8406,Books,Comics,3,53.64,11.04,Credit Card,North,12
+833,1067,24/11/2024,1570,Books,Textbook,8,68.07,21.41,PayPal,East,5
+834,1095,11/02/2025,1570,Books,Textbook,3,221.34,6.2,PayPal,East,12
+835,1086,20/12/2024,4050,Clothing,Sneakers,3,210.18,4.38,Debit Card,East,4
+836,1079,31/12/2024,6930,Books,Biography,6,295.62,19.42,Credit Card,North,8
+837,1017,14/01/2025,5568,Home,Vacuum Cleaner,4,359.53,21.25,Debit Card,North,2
+838,1071,28/09/2024,8079,Electronics,Smartphone,6,466.22,14.13,Debit Card,North,1
+839,1032,17/03/2025,2779,Toys,Board Game,5,488.99,20.14,PayPal,North,10
+840,1022,09/05/2025,877,Home,Blender,9,251.49,10.18,Gift Card,South,2
+841,1040,15/11/2024,2779,Toys,Board Game,3,137.6,9.4,PayPal,West,14
+842,1035,20/01/2025,5568,Home,Vacuum Cleaner,5,452.37,7.9,Debit Card,East,7
+843,1021,09/04/2025,5568,Home,Vacuum Cleaner,3,282.28,27.69,Gift Card,North,4
+844,1019,03/03/2025,2181,Electronics,Laptop,3,27.57,7.81,Gift Card,West,2
+845,1063,09/05/2025,1605,Electronics,Camera,6,494.52,16.83,Gift Card,West,2
+846,1092,10/12/2024,6702,Clothing,T-shirt,6,55.85,26.05,PayPal,South,12
+847,1065,09/11/2024,877,Home,Blender,10,499.02,0.12,PayPal,West,2
+848,1031,15/04/2025,5981,Books,Novel,6,22.72,20.44,Credit Card,West,6
+849,1075,15/05/2025,8281,Electronics,Headphones,3,24.15,13.81,Gift Card,West,11
+850,1034,26/12/2024,4324,Toys,Action Figure,6,485.19,19.69,Gift Card,East,12
+851,1093,17/11/2024,1715,Toys,Doll,4,433.01,24.05,Debit Card,East,13
+852,1007,11/05/2025,1605,Electronics,Camera,2,205.44,5.34,Gift Card,North,1
+853,1026,28/07/2024,4050,Clothing,Sneakers,7,149.62,22.58,PayPal,North,5
+854,1062,12/03/2025,8406,Books,Comics,10,74.33,19.97,Debit Card,South,8
+855,1057,27/04/2025,1570,Books,Textbook,5,285.9,12.69,Gift Card,East,10
+856,1023,28/11/2024,1570,Books,Textbook,2,29.81,10.25,Gift Card,South,11
+857,1087,18/11/2024,4050,Clothing,Sneakers,9,318.48,15.74,Debit Card,West,7
+858,1010,05/09/2024,8406,Books,Comics,3,492.25,20.53,Debit Card,South,9
+859,1054,15/03/2025,7322,Home,Toaster,9,47.5,1.35,Credit Card,West,7
+860,1012,01/09/2024,8406,Books,Comics,6,134.88,2.45,Credit Card,North,12
+861,1084,19/04/2025,6930,Books,Biography,3,423.03,1.36,Gift Card,East,6
+862,1075,30/01/2025,1570,Books,Textbook,10,405.84,10.24,PayPal,South,3
+863,1010,12/09/2024,2687,Toys,Puzzle,2,222.56,0.54,Gift Card,North,1
+864,1021,21/03/2025,1570,Books,Textbook,7,435.7,28.97,Gift Card,East,10
+865,1078,26/03/2025,5568,Home,Vacuum Cleaner,5,52.94,4.05,PayPal,North,14
+866,1002,16/12/2024,6702,Clothing,T-shirt,4,245.75,4.35,PayPal,West,14
+867,1080,02/12/2024,1715,Toys,Doll,2,157.45,13.9,Gift Card,West,1
+868,1014,26/01/2025,1003,Clothing,Jeans,8,482.29,14.14,Gift Card,South,4
+869,1037,28/08/2024,2779,Toys,Board Game,1,173.59,3.08,Gift Card,West,14
+870,1063,11/09/2024,2687,Toys,Puzzle,1,248.87,14.58,Gift Card,South,12
+871,1007,14/11/2024,4324,Toys,Action Figure,7,292.44,16.6,Debit Card,West,8
+872,1014,27/06/2024,8406,Books,Comics,8,351.78,0.62,Debit Card,South,8
+873,1044,01/03/2025,6930,Books,Biography,9,117.65,27.27,Debit Card,West,3
+874,1037,15/09/2024,1570,Books,Textbook,6,400.03,23.99,PayPal,South,5
+875,1088,27/08/2024,1605,Electronics,Camera,3,94.91,4.69,Gift Card,North,13
+876,1053,10/09/2024,8406,Books,Comics,4,112.62,1.41,Credit Card,East,5
+877,1045,05/10/2024,1003,Clothing,Jeans,9,25.67,1.91,Gift Card,North,10
+878,1029,29/09/2024,2181,Electronics,Laptop,8,136.33,10.21,Debit Card,North,13
+879,1071,09/05/2025,877,Home,Blender,9,306.1,3.12,Credit Card,West,13
+880,1058,23/12/2024,8079,Electronics,Smartphone,10,308.73,25.75,Credit Card,North,9
+881,1013,28/06/2024,6702,Clothing,T-shirt,4,456.38,4.71,Debit Card,West,13
+882,1064,20/07/2024,5981,Books,Novel,3,327.08,10.04,PayPal,North,14
+883,1025,25/07/2024,1570,Books,Textbook,1,130.2,24.27,Debit Card,East,9
+884,1021,25/08/2024,8281,Electronics,Headphones,6,360.45,12.45,PayPal,South,13
+885,1096,23/10/2024,2779,Toys,Board Game,4,77.62,12.86,Gift Card,West,14
+886,1066,21/02/2025,7322,Home,Toaster,8,81.34,0.3,Credit Card,North,6
+887,1040,26/07/2024,6930,Books,Biography,7,40.12,22.78,PayPal,North,11
+888,1091,26/02/2025,2687,Toys,Puzzle,7,206.98,20.43,Debit Card,East,6
+889,1001,19/08/2024,877,Home,Blender,7,228.63,6.15,Gift Card,East,13
+890,1100,21/06/2024,6930,Books,Biography,5,51.3,16.12,Gift Card,South,9
+891,1069,05/11/2024,877,Home,Blender,2,260.72,9.37,Debit Card,South,1
+892,1003,02/11/2024,2687,Toys,Puzzle,4,417.79,9.12,Gift Card,North,12
+893,1007,03/10/2024,6267,Home,Microwave,9,183.69,1.43,Credit Card,West,5
+894,1073,24/12/2024,1605,Electronics,Camera,6,491.65,24.16,PayPal,East,5
+895,1036,24/11/2024,1715,Toys,Doll,7,264.64,7.43,Debit Card,South,14
+896,1099,05/11/2024,5568,Home,Vacuum Cleaner,2,81.81,12.77,Gift Card,North,2
+897,1007,21/06/2024,6930,Books,Biography,8,115.24,2.34,Gift Card,West,14
+898,1033,16/08/2024,2779,Toys,Board Game,7,498.29,20.67,Gift Card,West,14
+899,1020,16/04/2025,1003,Clothing,Jeans,8,358.46,3.88,Credit Card,South,8
+900,1060,07/11/2024,2181,Electronics,Laptop,9,190.97,28.55,Gift Card,North,2
+901,1047,26/10/2024,2687,Toys,Puzzle,1,266.16,3.53,Debit Card,East,5
+902,1037,14/05/2025,5981,Books,Novel,3,79.65,17.69,Credit Card,East,5
+903,1027,22/03/2025,4050,Clothing,Sneakers,1,69.94,10.46,Credit Card,West,8
+904,1073,09/01/2025,5568,Home,Vacuum Cleaner,6,392.86,14.26,PayPal,South,9
+905,1081,22/02/2025,1570,Books,Textbook,8,83,21.84,Credit Card,West,7
+906,1029,04/06/2024,8406,Books,Comics,9,32.45,20.11,Gift Card,East,11
+907,1011,25/04/2025,6702,Clothing,T-shirt,10,318.75,23.15,Debit Card,North,11
+908,1071,05/05/2025,2181,Electronics,Laptop,10,275.5,22.73,PayPal,West,9
+909,1002,21/03/2025,2181,Electronics,Laptop,1,144.73,6.17,Gift Card,North,13
+910,1068,06/01/2025,2687,Toys,Puzzle,7,298.56,14.74,Credit Card,East,7
+911,1023,22/10/2024,5981,Books,Novel,9,165.52,7.72,Credit Card,North,9
+912,1021,29/11/2024,877,Home,Blender,3,135.22,2.69,Debit Card,West,11
+913,1021,30/05/2024,8281,Electronics,Headphones,3,23.31,1.76,Gift Card,North,6
+914,1018,11/10/2024,8406,Books,Comics,5,194,24.83,Credit Card,North,4
+915,1030,20/09/2024,1715,Toys,Doll,8,259.22,15.13,Credit Card,East,1
+916,1040,16/03/2025,1570,Books,Textbook,2,247.24,12.22,PayPal,North,5
+917,1070,26/10/2024,4324,Toys,Action Figure,4,383.86,19.55,PayPal,East,10
+918,1052,24/04/2025,5981,Books,Novel,9,109.69,29.04,Debit Card,South,13
+919,1031,09/05/2025,2779,Toys,Board Game,9,231.35,0.03,Gift Card,East,11
+920,1021,17/04/2025,8079,Electronics,Smartphone,8,143.92,7.53,Gift Card,East,14
+921,1080,06/11/2024,6978,Clothing,Jacket,1,89.09,16.02,Credit Card,East,2
+922,1050,23/12/2024,2181,Electronics,Laptop,9,499.42,26.35,PayPal,East,11
+923,1043,14/03/2025,5568,Home,Vacuum Cleaner,5,130.5,29.49,Debit Card,South,8
+924,1076,09/03/2025,7322,Home,Toaster,3,326.76,0.06,Gift Card,North,1
+925,1086,26/12/2024,4050,Clothing,Sneakers,9,448.68,21.1,Gift Card,North,13
+926,1083,03/04/2025,8079,Electronics,Smartphone,8,339.4,10.59,Gift Card,East,7
+927,1022,17/01/2025,8079,Electronics,Smartphone,8,191.54,5.79,Credit Card,South,12
+928,1002,11/05/2025,6267,Home,Microwave,4,54.08,18.4,Debit Card,South,4
+929,1063,21/08/2024,7322,Home,Toaster,5,251.49,21.12,PayPal,North,4
+930,1081,03/12/2024,5981,Books,Novel,5,288.86,14.82,PayPal,South,2
+931,1075,21/08/2024,6702,Clothing,T-shirt,3,137.22,17.1,PayPal,East,4
+932,1086,10/09/2024,8281,Electronics,Headphones,9,442.72,0.06,Gift Card,North,14
+933,1041,13/11/2024,1570,Books,Textbook,5,69.64,15.55,Gift Card,East,9
+934,1097,02/12/2024,2181,Electronics,Laptop,1,146.19,12.6,Gift Card,East,1
+935,1050,08/06/2024,6978,Clothing,Jacket,2,441.25,24.23,PayPal,West,2
+936,1031,26/10/2024,1003,Clothing,Jeans,6,162.29,18.78,Credit Card,North,8
+937,1055,05/10/2024,8281,Electronics,Headphones,5,131.11,14.21,Debit Card,North,14
+938,1042,11/02/2025,1715,Toys,Doll,2,390.12,18.59,Credit Card,West,10
+939,1015,15/02/2025,8079,Electronics,Smartphone,1,194.92,26.7,Credit Card,South,1
+940,1056,02/04/2025,8281,Electronics,Headphones,10,316.83,1.97,Credit Card,North,5
+941,1048,01/11/2024,5981,Books,Novel,10,378.46,6.99,Credit Card,West,7
+942,1059,05/03/2025,5981,Books,Novel,6,328.95,20.27,Credit Card,West,9
+943,1042,31/07/2024,1715,Toys,Doll,2,60.32,17.86,Credit Card,South,10
+944,1016,19/04/2025,2687,Toys,Puzzle,6,216.29,21.74,Gift Card,South,4
+945,1017,25/11/2024,8079,Electronics,Smartphone,3,162.72,13.08,Debit Card,East,10
+946,1069,20/05/2025,1003,Clothing,Jeans,8,161.25,10.29,Debit Card,North,9
+947,1075,16/07/2024,6702,Clothing,T-shirt,4,258.48,25.06,Credit Card,West,6
+948,1025,24/01/2025,1003,Clothing,Jeans,2,177.36,20.04,Gift Card,East,14
+949,1074,21/12/2024,2687,Toys,Puzzle,10,156.82,9.86,Credit Card,West,13
+950,1005,07/06/2024,6930,Books,Biography,1,323,20.8,Gift Card,South,4
+951,1061,15/05/2025,5568,Home,Vacuum Cleaner,4,206.15,24.78,Credit Card,East,1
+952,1009,28/10/2024,7322,Home,Toaster,9,66.44,8.72,PayPal,East,1
+953,1003,12/01/2025,1003,Clothing,Jeans,5,95.33,26.56,PayPal,East,14
+954,1070,02/01/2025,1003,Clothing,Jeans,4,20.53,25.29,Credit Card,North,14
+955,1086,09/02/2025,4050,Clothing,Sneakers,2,175.81,6.31,Gift Card,South,6
+956,1047,07/06/2024,4050,Clothing,Sneakers,2,68.06,26.48,PayPal,South,4
+957,1068,29/06/2024,8406,Books,Comics,6,303.78,29.31,PayPal,North,13
+958,1078,01/02/2025,1715,Toys,Doll,9,154.15,4.46,PayPal,North,11
+959,1035,10/11/2024,4050,Clothing,Sneakers,4,366.38,23.54,Credit Card,South,9
+960,1049,19/07/2024,2687,Toys,Puzzle,8,264.26,5.37,Debit Card,West,12
+961,1063,29/04/2025,8406,Books,Comics,10,206.46,27.64,Credit Card,South,4
+962,1025,23/11/2024,6930,Books,Biography,7,117.11,12.75,Gift Card,South,14
+963,1047,06/08/2024,7322,Home,Toaster,3,378.3,8.85,Debit Card,South,10
+964,1005,16/06/2024,8406,Books,Comics,7,231.06,12.98,Debit Card,West,6
+965,1034,06/09/2024,5981,Books,Novel,3,226.43,7.97,Credit Card,East,2
+966,1037,22/10/2024,4324,Toys,Action Figure,5,464.04,2.95,Credit Card,East,1
+967,1069,02/10/2024,6978,Clothing,Jacket,4,340.8,7.5,Debit Card,South,12
+968,1077,18/08/2024,6978,Clothing,Jacket,1,387.34,8.46,Debit Card,West,7
+969,1074,20/11/2024,1605,Electronics,Camera,9,494.74,28.54,Gift Card,South,4
+970,1092,01/10/2024,4050,Clothing,Sneakers,4,262.75,23.58,Gift Card,West,6
+971,1010,06/10/2024,877,Home,Blender,7,387.36,20.94,PayPal,West,8
+972,1071,19/03/2025,8281,Electronics,Headphones,3,292.98,3.85,Credit Card,West,13
+973,1084,04/05/2025,6267,Home,Microwave,4,215.38,20.57,Gift Card,East,6
+974,1075,22/10/2024,8079,Electronics,Smartphone,3,85.31,28.58,Debit Card,West,7
+975,1026,13/09/2024,5981,Books,Novel,9,199.35,14.24,Debit Card,West,11
+976,1038,16/03/2025,2181,Electronics,Laptop,2,340.69,5.33,Gift Card,North,3
+977,1025,16/04/2025,1605,Electronics,Camera,5,110.89,8.73,Credit Card,West,1
+978,1047,07/11/2024,4324,Toys,Action Figure,3,170.12,27.29,Gift Card,South,2
+979,1016,02/09/2024,2779,Toys,Board Game,8,374.14,11.67,PayPal,South,14
+980,1026,17/04/2025,5568,Home,Vacuum Cleaner,8,87.8,17.25,Debit Card,South,9
+981,1091,28/06/2024,8406,Books,Comics,4,13.65,4.28,Credit Card,West,10
+982,1031,26/11/2024,2687,Toys,Puzzle,10,440.83,13.81,Credit Card,North,5
+983,1082,04/06/2024,8406,Books,Comics,5,201.63,24.7,PayPal,West,4
+984,1022,14/03/2025,2779,Toys,Board Game,8,198.49,19.77,Credit Card,West,12
+985,1005,23/12/2024,1003,Clothing,Jeans,5,442.45,16.13,Credit Card,South,8
+986,1052,17/06/2024,4324,Toys,Action Figure,6,47.5,3.16,Debit Card,West,8
+987,1021,10/10/2024,877,Home,Blender,9,31.87,0.8,Gift Card,West,6
+988,1095,23/08/2024,6930,Books,Biography,7,28.51,7.52,PayPal,East,11
+989,1095,04/02/2025,1570,Books,Textbook,8,43.44,16.45,PayPal,West,3
+990,1060,23/06/2024,877,Home,Blender,3,420.86,18.21,PayPal,East,2
+991,1068,27/03/2025,6930,Books,Biography,2,338.98,0.34,Debit Card,South,8
+992,1045,05/02/2025,1003,Clothing,Jeans,1,447.42,15.97,Gift Card,North,14
+993,1081,12/06/2024,4324,Toys,Action Figure,7,348.27,13.32,Credit Card,North,13
+994,1048,16/03/2025,1003,Clothing,Jeans,6,455.29,6,Credit Card,West,1
+995,1001,09/06/2024,877,Home,Blender,2,118.08,26.47,PayPal,South,1
+996,1053,01/09/2024,4324,Toys,Action Figure,6,168.11,18.8,PayPal,West,7
+997,1015,13/08/2024,1003,Clothing,Jeans,2,184.72,5.21,Gift Card,East,1
+998,1049,18/04/2025,4050,Clothing,Sneakers,4,42.35,24.45,Debit Card,North,2
+999,1027,04/06/2024,8406,Books,Comics,10,254.79,29.71,PayPal,East,2
+1000,1076,24/01/2025,5568,Home,Vacuum Cleaner,3,172.7,19.06,Debit Card,West,2
+1001,1042,26/07/2024,1605,Electronics,Camera,7,260.4,22.25,Credit Card,South,1
+1002,1078,28/08/2024,8281,Electronics,Headphones,4,371.58,22.72,Credit Card,North,3
+1003,1047,16/07/2024,8406,Books,Comics,4,84.32,6.13,Credit Card,South,12
+1004,1076,27/11/2024,8406,Books,Comics,3,146.28,19.31,Credit Card,West,11
+1005,1036,11/02/2025,2181,Electronics,Laptop,6,177.94,6.17,Credit Card,South,13
+1006,1087,11/07/2024,4050,Clothing,Sneakers,9,167.6,13.27,Credit Card,North,14
+1007,1062,02/01/2025,2181,Electronics,Laptop,1,320.84,4.25,PayPal,South,2
+1008,1022,20/08/2024,1715,Toys,Doll,4,258.64,12.79,Gift Card,East,3
+1009,1092,24/11/2024,1003,Clothing,Jeans,7,96.45,7.47,Debit Card,West,11
+1010,1025,23/02/2025,5568,Home,Vacuum Cleaner,2,476,10.79,Gift Card,South,8
+1011,1056,04/09/2024,1570,Books,Textbook,3,411.61,23.81,Credit Card,West,7
+1012,1010,21/03/2025,877,Home,Blender,9,366.06,7.72,Gift Card,East,8
+1013,1036,18/10/2024,1570,Books,Textbook,2,173.28,21.45,PayPal,South,4
+1014,1000,01/08/2024,8281,Electronics,Headphones,8,208.23,12.47,Gift Card,East,7
+1015,1062,18/01/2025,7322,Home,Toaster,7,443.65,29.77,Credit Card,West,10
+1016,1020,18/01/2025,4050,Clothing,Sneakers,5,387.92,22.55,Debit Card,West,11
+1017,1088,14/03/2025,7322,Home,Toaster,7,463.99,22.07,PayPal,West,1
+1018,1046,02/03/2025,2181,Electronics,Laptop,5,306.66,28.33,PayPal,East,4
+1019,1077,11/07/2024,1715,Toys,Doll,1,67.2,2.77,Gift Card,West,12
+1020,1075,26/03/2025,2181,Electronics,Laptop,7,91.25,12.81,Debit Card,West,10
+1021,1039,11/04/2025,5981,Books,Novel,2,321.73,23.3,Debit Card,South,5
+1022,1095,30/07/2024,4050,Clothing,Sneakers,5,13.15,5.05,Gift Card,North,2
+1023,1008,25/09/2024,1570,Books,Textbook,5,369.19,5.12,Debit Card,South,12
+1024,1017,08/07/2024,4050,Clothing,Sneakers,3,256.28,3.31,PayPal,South,4
+1025,1007,07/01/2025,1003,Clothing,Jeans,5,491.64,26.15,Gift Card,North,14
+1026,1081,06/06/2024,6702,Clothing,T-shirt,5,52,3.74,Credit Card,East,1
+1027,1074,23/05/2025,4050,Clothing,Sneakers,8,339.67,3.02,Credit Card,East,13
+1028,1000,26/09/2024,4324,Toys,Action Figure,2,113.42,23.75,Gift Card,East,8
+1029,1060,06/01/2025,5568,Home,Vacuum Cleaner,6,191.68,26.7,Debit Card,South,6
+1030,1085,15/02/2025,1570,Books,Textbook,10,38.05,10.68,Debit Card,North,1
+1031,1058,15/05/2025,6930,Books,Biography,1,304.94,26.07,Debit Card,South,6
+1032,1057,20/10/2024,2779,Toys,Board Game,9,212.43,5.64,Debit Card,North,11
+1033,1046,29/10/2024,8281,Electronics,Headphones,8,124.44,14.54,Credit Card,East,7
+1034,1060,28/05/2025,1605,Electronics,Camera,5,307.52,21.36,Credit Card,South,8
+1035,1011,01/03/2025,5568,Home,Vacuum Cleaner,3,449.24,28.65,Gift Card,South,4
+1036,1027,13/08/2024,6702,Clothing,T-shirt,2,223.1,21.47,PayPal,East,7
+1037,1098,26/06/2024,877,Home,Blender,5,336.31,28.55,Credit Card,South,9
+1038,1081,12/01/2025,5981,Books,Novel,6,437.25,27.95,Credit Card,East,7
+1039,1091,20/02/2025,1570,Books,Textbook,4,119.54,3.47,Credit Card,North,2
+1040,1043,15/04/2025,1715,Toys,Doll,2,290.69,3.82,Debit Card,West,10
+1041,1094,26/01/2025,8281,Electronics,Headphones,1,299.13,5.7,Gift Card,West,6
+1042,1098,30/08/2024,877,Home,Blender,9,335.23,17.72,Credit Card,West,1
+1043,1068,06/07/2024,8406,Books,Comics,3,409.91,8.9,PayPal,West,11
+1044,1058,22/02/2025,6978,Clothing,Jacket,3,376.06,25.47,Credit Card,East,5
+1045,1064,24/03/2025,8281,Electronics,Headphones,10,244.36,24.86,Gift Card,East,12
+1046,1048,22/09/2024,8281,Electronics,Headphones,3,415.66,6.32,PayPal,North,14
+1047,1099,23/04/2025,4050,Clothing,Sneakers,7,156.56,24.45,PayPal,North,9
+1048,1050,17/02/2025,5568,Home,Vacuum Cleaner,8,495.25,22.73,Gift Card,North,9
+1049,1093,16/01/2025,6267,Home,Microwave,4,353.54,16.44,Credit Card,South,6
+1050,1096,05/04/2025,4324,Toys,Action Figure,5,234.19,4.91,PayPal,West,12
+1051,1061,14/07/2024,877,Home,Blender,4,116.89,22.45,Credit Card,East,12
+1052,1073,02/04/2025,2181,Electronics,Laptop,7,475.7,12.81,PayPal,North,2
+1053,1045,02/01/2025,6930,Books,Biography,1,67.5,15.46,Debit Card,West,3
+1054,1080,27/03/2025,6930,Books,Biography,1,68.21,11.9,Debit Card,South,11
+1055,1095,12/06/2024,5981,Books,Novel,8,433.8,19.51,Debit Card,West,6
+1056,1001,09/10/2024,8079,Electronics,Smartphone,2,69.81,19.24,PayPal,North,10
+1057,1073,20/12/2024,2779,Toys,Board Game,5,349.93,2.84,PayPal,West,8
+1058,1082,10/11/2024,8406,Books,Comics,10,71.37,9.76,PayPal,West,14
+1059,1089,08/02/2025,1605,Electronics,Camera,9,410.56,23.5,Gift Card,North,9
+1060,1074,18/10/2024,4324,Toys,Action Figure,4,483.18,26.93,PayPal,South,1
+1061,1071,23/06/2024,8406,Books,Comics,2,29.18,17.25,PayPal,North,9
+1062,1032,10/12/2024,8079,Electronics,Smartphone,2,258.01,10.91,PayPal,West,11
+1063,1000,03/02/2025,6978,Clothing,Jacket,1,473.65,15.58,Debit Card,West,3
+1064,1073,07/10/2024,8406,Books,Comics,9,456.28,29.9,PayPal,North,11
+1065,1005,01/06/2024,6702,Clothing,T-shirt,4,79.42,25.68,PayPal,South,10
+1066,1070,22/04/2025,6978,Clothing,Jacket,5,72.96,18.67,Credit Card,East,5
+1067,1048,07/11/2024,4050,Clothing,Sneakers,8,50.79,7.63,Gift Card,South,9
+1068,1026,12/04/2025,8281,Electronics,Headphones,4,360.08,16.91,PayPal,West,14
+1069,1019,04/12/2024,5568,Home,Vacuum Cleaner,7,22.7,18.11,Credit Card,East,2
+1070,1068,07/07/2024,1605,Electronics,Camera,2,171.39,2.67,Debit Card,East,3
+1071,1028,12/11/2024,7322,Home,Toaster,2,194.81,29.06,Gift Card,North,13
+1072,1015,15/10/2024,6978,Clothing,Jacket,10,412.46,14.69,Debit Card,East,9
+1073,1034,29/01/2025,4324,Toys,Action Figure,1,93.67,28.4,Gift Card,South,6
+1074,1094,09/05/2025,2779,Toys,Board Game,8,300.23,7.77,PayPal,South,3
+1075,1048,14/04/2025,2687,Toys,Puzzle,1,460.04,19.18,Debit Card,South,11
+1076,1077,22/11/2024,1570,Books,Textbook,3,225.09,10.62,Gift Card,East,5
+1077,1054,26/02/2025,1715,Toys,Doll,5,321.46,2.61,Debit Card,West,13
+1078,1040,26/07/2024,8079,Electronics,Smartphone,2,367.68,28.35,PayPal,North,2
+1079,1095,13/11/2024,5568,Home,Vacuum Cleaner,1,481.46,12.72,PayPal,West,8
+1080,1065,04/08/2024,4324,Toys,Action Figure,7,16.81,5.71,Credit Card,West,12
+1081,1068,08/03/2025,877,Home,Blender,9,345.2,1.27,Gift Card,South,11
+1082,1097,16/12/2024,1715,Toys,Doll,3,46.81,25.18,Debit Card,North,7
+1083,1063,04/02/2025,6930,Books,Biography,6,485.17,10.14,PayPal,North,5
+1084,1038,09/09/2024,8406,Books,Comics,5,114.4,22.14,Gift Card,South,5
+1085,1082,22/01/2025,4324,Toys,Action Figure,8,447.32,25.45,Credit Card,East,1
+1086,1078,06/04/2025,8406,Books,Comics,5,183.41,0.15,PayPal,West,6
+1087,1001,20/05/2025,1605,Electronics,Camera,8,106.8,15.87,PayPal,West,2
+1088,1062,23/12/2024,2181,Electronics,Laptop,5,120.79,11.86,Debit Card,East,7
+1089,1023,24/03/2025,2687,Toys,Puzzle,2,494.79,19.69,Gift Card,South,3
+1090,1045,01/12/2024,5981,Books,Novel,6,442.95,21.28,Credit Card,South,5
+1091,1005,24/11/2024,4050,Clothing,Sneakers,7,374.52,27.03,PayPal,South,8
+1092,1085,13/11/2024,7322,Home,Toaster,7,249.64,14.87,PayPal,East,13
+1093,1097,13/04/2025,1570,Books,Textbook,3,63.77,3.24,Credit Card,South,3
+1094,1044,07/03/2025,4324,Toys,Action Figure,4,35.5,24.9,Gift Card,North,7
+1095,1061,13/01/2025,6267,Home,Microwave,8,50.48,12.87,PayPal,South,4
+1096,1035,09/09/2024,8281,Electronics,Headphones,4,336.5,12.87,Gift Card,North,12
+1097,1093,30/09/2024,1715,Toys,Doll,4,496.35,17.74,PayPal,South,2
+1098,1016,23/04/2025,5981,Books,Novel,5,495.3,27.87,Gift Card,North,10
+1099,1025,31/08/2024,8079,Electronics,Smartphone,7,209.58,9.19,PayPal,South,6
+1100,1054,15/04/2025,5981,Books,Novel,9,219.27,1.55,Credit Card,East,6
+1101,1035,25/05/2025,5568,Home,Vacuum Cleaner,4,166.72,1.43,Credit Card,North,1
+1102,1084,30/06/2024,877,Home,Blender,5,241.31,27.25,Credit Card,West,3
+1103,1032,13/09/2024,8406,Books,Comics,6,159.13,2.91,Credit Card,South,6
+1104,1046,05/05/2025,6267,Home,Microwave,4,328.62,6.3,Gift Card,North,2
+1105,1016,19/11/2024,4324,Toys,Action Figure,1,297.42,27.37,PayPal,South,12
+1106,1057,30/08/2024,8079,Electronics,Smartphone,9,313.32,9.04,Gift Card,South,9
+1107,1092,15/03/2025,6702,Clothing,T-shirt,3,103.94,16.51,Debit Card,East,6
+1108,1057,24/11/2024,1605,Electronics,Camera,2,246.58,15.71,Credit Card,South,10
+1109,1035,04/01/2025,6978,Clothing,Jacket,1,478.34,1.82,PayPal,West,8
+1110,1087,20/01/2025,4324,Toys,Action Figure,3,224.5,15.28,Gift Card,West,10
+1111,1034,11/02/2025,1003,Clothing,Jeans,1,88.4,6.53,Credit Card,West,9
+1112,1090,22/10/2024,2687,Toys,Puzzle,5,427.71,8.89,Debit Card,North,3
+1113,1028,05/10/2024,2181,Electronics,Laptop,5,29.15,4.44,Debit Card,South,5
+1114,1006,08/06/2024,1003,Clothing,Jeans,9,66.93,19.46,Debit Card,East,2
+1115,1090,05/12/2024,2687,Toys,Puzzle,3,210.09,18.34,Debit Card,North,11
+1116,1001,23/04/2025,877,Home,Blender,5,96.6,29.15,Credit Card,West,11
+1117,1032,01/10/2024,1715,Toys,Doll,8,118.11,8.06,Gift Card,South,8
+1118,1029,06/08/2024,8406,Books,Comics,3,452.06,2.81,PayPal,West,3
+1119,1022,03/12/2024,4050,Clothing,Sneakers,3,327.31,0.63,PayPal,South,14
+1120,1050,18/08/2024,1715,Toys,Doll,2,80.33,12.79,Gift Card,West,2
+1121,1092,12/10/2024,1715,Toys,Doll,1,305.61,11.34,Credit Card,North,14
+1122,1001,02/04/2025,2181,Electronics,Laptop,4,387.36,8.03,Credit Card,North,13
+1123,1013,05/09/2024,2687,Toys,Puzzle,2,109.14,14.41,Gift Card,South,5
+1124,1042,07/10/2024,6930,Books,Biography,4,37.38,20.76,Credit Card,North,14
+1125,1005,13/09/2024,8281,Electronics,Headphones,2,260.66,25.09,PayPal,North,4
+1126,1003,04/05/2025,4050,Clothing,Sneakers,7,82.21,19.66,PayPal,West,11
+1127,1091,14/01/2025,1605,Electronics,Camera,3,495.48,6.74,Debit Card,East,2
+1128,1078,24/02/2025,7322,Home,Toaster,6,462.43,27.6,Credit Card,South,3
+1129,1054,04/05/2025,2687,Toys,Puzzle,10,98.87,12.76,Debit Card,East,6
+1130,1013,12/09/2024,5568,Home,Vacuum Cleaner,6,467.11,24.32,Credit Card,North,14
+1131,1019,29/12/2024,6978,Clothing,Jacket,3,201.39,21.64,Gift Card,North,2
+1132,1073,31/05/2024,8406,Books,Comics,3,54.32,29.84,PayPal,West,6
+1133,1040,14/12/2024,1570,Books,Textbook,8,349.78,12.42,Debit Card,South,13
+1134,1083,10/08/2024,4050,Clothing,Sneakers,7,279.18,16.16,Gift Card,South,7
+1135,1010,30/06/2024,2779,Toys,Board Game,9,293.16,20.8,PayPal,North,4
+1136,1046,29/08/2024,2181,Electronics,Laptop,1,187.58,14.22,PayPal,North,1
+1137,1044,03/03/2025,877,Home,Blender,5,235.59,25.06,Gift Card,South,4
+1138,1028,01/11/2024,2181,Electronics,Laptop,2,481.41,21.12,Gift Card,North,12
+1139,1054,03/12/2024,7322,Home,Toaster,2,334.75,2.21,PayPal,North,3
+1140,1046,29/12/2024,6702,Clothing,T-shirt,4,47.76,17.08,Gift Card,South,13
+1141,1023,18/03/2025,6930,Books,Biography,9,352.3,8.99,Gift Card,East,8
+1142,1100,29/08/2024,8281,Electronics,Headphones,2,86.38,26.43,Credit Card,South,9
+1143,1020,20/02/2025,1605,Electronics,Camera,7,343.15,26.28,Debit Card,East,12
+1144,1029,28/11/2024,6930,Books,Biography,5,486.83,15.65,PayPal,South,7
+1145,1079,02/02/2025,2181,Electronics,Laptop,7,100.01,22.38,Credit Card,West,8
+1146,1040,28/02/2025,1570,Books,Textbook,3,36.79,11.14,Gift Card,South,5
+1147,1013,04/12/2024,8079,Electronics,Smartphone,6,305.56,25.4,Credit Card,South,5
+1148,1020,18/11/2024,4324,Toys,Action Figure,2,113.84,0.33,Debit Card,South,9
+1149,1025,31/03/2025,2181,Electronics,Laptop,5,51.67,17.1,Credit Card,West,1
+1150,1006,03/06/2024,7322,Home,Toaster,5,14.15,10.7,Debit Card,West,9
+1151,1024,03/07/2024,5568,Home,Vacuum Cleaner,6,487.19,21.08,Credit Card,East,7
+1152,1094,19/09/2024,4324,Toys,Action Figure,9,405.67,4.51,Gift Card,West,10
+1153,1004,22/08/2024,877,Home,Blender,3,344.36,2.36,Credit Card,South,4
+1154,1087,01/11/2024,1003,Clothing,Jeans,9,262.99,21.86,Debit Card,West,13
+1155,1016,20/02/2025,6267,Home,Microwave,6,315.5,28.2,Credit Card,West,4
+1156,1026,30/08/2024,4324,Toys,Action Figure,3,287.78,29.83,Credit Card,North,3
+1157,1098,23/09/2024,7322,Home,Toaster,8,56.12,9.41,Debit Card,South,2
+1158,1035,09/02/2025,2687,Toys,Puzzle,6,53.72,5.38,Gift Card,East,8
+1159,1032,08/01/2025,6930,Books,Biography,2,486.12,14.65,Debit Card,East,7
+1160,1052,18/10/2024,1715,Toys,Doll,8,189.7,25.35,Debit Card,East,2
+1161,1087,27/11/2024,1570,Books,Textbook,5,439.93,29.74,Credit Card,North,12
+1162,1031,28/12/2024,4324,Toys,Action Figure,3,428,8.72,PayPal,West,14
+1163,1009,20/12/2024,4050,Clothing,Sneakers,8,337.88,10.47,Gift Card,West,2
+1164,1010,08/10/2024,6702,Clothing,T-shirt,7,386.43,5.98,Debit Card,North,6
+1165,1043,09/11/2024,2779,Toys,Board Game,4,354.12,14.29,Debit Card,West,1
+1166,1069,13/03/2025,4050,Clothing,Sneakers,3,323.71,9.61,Credit Card,West,1
+1167,1046,27/12/2024,1570,Books,Textbook,4,36.5,26.04,Gift Card,East,5
+1168,1081,03/10/2024,6702,Clothing,T-shirt,3,43.94,12.15,Debit Card,West,14
+1169,1053,11/10/2024,1715,Toys,Doll,5,100.2,1.61,Gift Card,East,13
+1170,1038,24/02/2025,1003,Clothing,Jeans,6,471.55,14.45,PayPal,West,6
+1171,1088,20/11/2024,2779,Toys,Board Game,1,284.85,26.81,PayPal,North,12
+1172,1085,10/09/2024,1715,Toys,Doll,6,335.39,24.71,Debit Card,North,3
+1173,1058,24/09/2024,4050,Clothing,Sneakers,6,65.67,29.1,Gift Card,East,9
+1174,1092,02/09/2024,1605,Electronics,Camera,3,320.8,19.17,Credit Card,North,4
+1175,1095,25/08/2024,4050,Clothing,Sneakers,9,389.45,18.03,PayPal,East,4
+1176,1024,13/07/2024,4324,Toys,Action Figure,6,408.75,0.49,Debit Card,North,12
+1177,1063,04/03/2025,1570,Books,Textbook,7,182.35,24.85,Gift Card,East,2
+1178,1022,10/08/2024,1570,Books,Textbook,6,96.68,17.85,Gift Card,West,5
+1179,1084,27/09/2024,8406,Books,Comics,10,469.57,27.18,Credit Card,North,13
+1180,1013,13/07/2024,8079,Electronics,Smartphone,10,466.92,3.11,Credit Card,West,9
+1181,1074,12/03/2025,8281,Electronics,Headphones,7,113.82,23.31,Gift Card,North,4
+1182,1060,22/12/2024,8281,Electronics,Headphones,8,212.34,24.61,Gift Card,North,6
+1183,1100,20/03/2025,6978,Clothing,Jacket,5,441.01,7.93,Gift Card,South,1
+1184,1053,20/02/2025,8079,Electronics,Smartphone,1,85.15,11.23,Debit Card,East,3
+1185,1073,07/08/2024,6930,Books,Biography,9,487.01,5.78,Gift Card,North,13
+1186,1073,10/08/2024,6930,Books,Biography,7,488.9,5.21,Debit Card,South,7
+1187,1029,20/08/2024,2181,Electronics,Laptop,9,68,17.31,Gift Card,East,14
+1188,1070,10/03/2025,6978,Clothing,Jacket,4,55.69,0.77,Credit Card,South,1
+1189,1079,02/12/2024,4324,Toys,Action Figure,10,197.38,22.27,PayPal,West,11
+1190,1080,12/09/2024,877,Home,Blender,4,329.74,6.65,PayPal,South,12
+1191,1099,05/03/2025,8406,Books,Comics,1,144.73,28.05,Credit Card,North,2
+1192,1058,11/01/2025,4324,Toys,Action Figure,2,79.5,7.86,PayPal,North,2
+1193,1063,19/03/2025,877,Home,Blender,7,59.33,23.86,Gift Card,North,8
+1194,1080,17/12/2024,2181,Electronics,Laptop,7,193.87,9.41,Gift Card,South,3
+1195,1038,14/01/2025,2181,Electronics,Laptop,10,319.29,25.64,Credit Card,East,6
+1196,1061,14/09/2024,4324,Toys,Action Figure,3,265.66,7.64,Credit Card,South,10
+1197,1003,06/07/2024,4324,Toys,Action Figure,9,260.75,4.57,Debit Card,North,4
+1198,1003,16/04/2025,877,Home,Blender,4,50.89,20.75,PayPal,East,5
+1199,1061,11/08/2024,6702,Clothing,T-shirt,6,356.96,19.56,Gift Card,West,7
+1200,1065,20/09/2024,6930,Books,Biography,5,94.75,20.61,Debit Card,West,2
+1201,1074,24/08/2024,2687,Toys,Puzzle,3,399.11,28.61,Gift Card,West,8
+1202,1054,15/10/2024,2687,Toys,Puzzle,6,315.23,18.22,Gift Card,South,10
+1203,1045,05/08/2024,7322,Home,Toaster,8,91.95,1.01,Debit Card,West,5
+1204,1077,22/09/2024,2687,Toys,Puzzle,7,24.67,5.4,Debit Card,West,13
+1205,1023,02/06/2024,877,Home,Blender,2,115.44,11.15,PayPal,East,2
+1206,1001,26/02/2025,7322,Home,Toaster,6,114.75,17.02,Debit Card,South,9
+1207,1008,21/12/2024,8406,Books,Comics,10,113.97,6.52,Debit Card,North,10
+1208,1082,16/07/2024,1570,Books,Textbook,6,408.56,5.94,Credit Card,West,8
+1209,1005,11/09/2024,5568,Home,Vacuum Cleaner,2,70.81,5.13,Debit Card,West,4
+1210,1073,14/06/2024,8281,Electronics,Headphones,1,325.4,25.68,Credit Card,West,5
+1211,1016,18/06/2024,5981,Books,Novel,9,459.84,1.17,Credit Card,North,8
+1212,1012,28/12/2024,8406,Books,Comics,5,165.42,10.37,Credit Card,East,8
+1213,1078,18/09/2024,1605,Electronics,Camera,5,351.26,13.64,Credit Card,East,10
+1214,1013,22/02/2025,2181,Electronics,Laptop,1,414.47,4.16,Debit Card,West,4
+1215,1021,16/07/2024,2181,Electronics,Laptop,6,409.91,16.13,Credit Card,North,5
+1216,1100,30/01/2025,8079,Electronics,Smartphone,1,474.1,2.25,Debit Card,West,5
+1217,1089,30/04/2025,1003,Clothing,Jeans,10,235.74,3.79,PayPal,West,11
+1218,1057,16/03/2025,2181,Electronics,Laptop,10,244.18,14.7,Debit Card,East,13
+1219,1093,04/12/2024,6930,Books,Biography,2,139.27,8.89,Credit Card,East,9
+1220,1031,06/07/2024,6702,Clothing,T-shirt,2,486.16,1.81,Credit Card,South,8
+1221,1049,01/05/2025,4050,Clothing,Sneakers,2,176.82,24.42,Debit Card,East,12
+1222,1058,01/06/2024,6702,Clothing,T-shirt,3,117.2,10.91,Gift Card,South,13
+1223,1051,05/01/2025,6702,Clothing,T-shirt,5,217.32,20.59,Credit Card,South,8
+1224,1013,15/09/2024,2181,Electronics,Laptop,1,448.11,5.61,Credit Card,West,11
+1225,1067,26/11/2024,8406,Books,Comics,5,67.98,16.51,Debit Card,West,4
+1226,1019,29/11/2024,1570,Books,Textbook,9,173.53,13.24,Debit Card,North,1
+1227,1083,15/11/2024,1570,Books,Textbook,4,154.06,12.08,Debit Card,West,9
+1228,1055,07/10/2024,8079,Electronics,Smartphone,4,479.9,6.59,Credit Card,North,10
+1229,1034,07/08/2024,6702,Clothing,T-shirt,9,59.51,6.79,Gift Card,West,7
+1230,1012,16/06/2024,6978,Clothing,Jacket,8,110.8,23.57,Debit Card,East,12
+1231,1076,03/09/2024,7322,Home,Toaster,2,100.69,27.23,Gift Card,East,14
+1232,1088,28/05/2025,1003,Clothing,Jeans,6,343.91,5,Debit Card,West,3
+1233,1001,27/04/2025,1570,Books,Textbook,6,20.21,29.23,Credit Card,South,11
+1234,1097,29/11/2024,8281,Electronics,Headphones,8,295.75,14.65,PayPal,West,2
+1235,1005,11/07/2024,8281,Electronics,Headphones,4,267.38,5.02,PayPal,North,2
+1236,1038,12/04/2025,5568,Home,Vacuum Cleaner,8,370.06,29.69,Debit Card,West,5
+1237,1046,22/06/2024,5981,Books,Novel,6,157.56,10.01,Gift Card,North,5
+1238,1087,30/10/2024,4324,Toys,Action Figure,3,489.53,25.69,PayPal,East,8
+1239,1003,04/12/2024,4050,Clothing,Sneakers,6,111.09,2.68,Gift Card,North,5
+1240,1080,25/06/2024,2779,Toys,Board Game,9,95.73,27.31,Debit Card,East,7
+1241,1075,07/01/2025,8406,Books,Comics,5,103.38,17.39,Debit Card,North,7
+1242,1058,27/01/2025,2687,Toys,Puzzle,5,63.99,0.25,PayPal,West,11
+1243,1019,18/02/2025,2687,Toys,Puzzle,10,283.49,4.88,Gift Card,East,2
+1244,1037,17/06/2024,1605,Electronics,Camera,1,116.49,24.76,Credit Card,North,8
+1245,1039,25/07/2024,1605,Electronics,Camera,6,333.52,0.02,Debit Card,South,6
+1246,1036,24/07/2024,1715,Toys,Doll,2,359.47,4.28,PayPal,West,10
+1247,1010,08/04/2025,877,Home,Blender,1,241.86,10.64,Gift Card,West,7
+1248,1012,01/01/2025,6267,Home,Microwave,10,162.26,16.92,Debit Card,South,11
+1249,1098,22/09/2024,6978,Clothing,Jacket,3,213.99,5.99,Debit Card,North,5
+1250,1072,30/06/2024,6930,Books,Biography,7,393.38,25.02,Credit Card,South,9
+1251,1056,01/09/2024,6267,Home,Microwave,8,183.55,14,Gift Card,West,1
+1252,1071,13/07/2024,1605,Electronics,Camera,2,380.37,18.46,Debit Card,South,10
+1253,1065,30/12/2024,877,Home,Blender,10,276.2,16.97,Debit Card,North,13
+1254,1050,20/03/2025,4050,Clothing,Sneakers,1,236.78,22.89,Gift Card,North,2
+1255,1007,05/11/2024,7322,Home,Toaster,6,301.23,24.66,Gift Card,East,14
+1256,1007,18/01/2025,8079,Electronics,Smartphone,4,262.97,16.86,Gift Card,South,4
+1257,1086,14/01/2025,6978,Clothing,Jacket,5,362.38,28.1,Gift Card,South,2
+1258,1008,31/03/2025,2181,Electronics,Laptop,10,441.15,15.59,PayPal,South,2
+1259,1060,23/01/2025,1605,Electronics,Camera,7,37.27,3.65,Gift Card,West,3
+1260,1030,23/08/2024,2687,Toys,Puzzle,10,343.85,25.78,Credit Card,West,3
+1261,1081,25/03/2025,2181,Electronics,Laptop,3,411.09,19.72,PayPal,South,8
+1262,1061,16/12/2024,6267,Home,Microwave,2,479.95,14.79,Debit Card,West,7
+1263,1089,22/10/2024,1605,Electronics,Camera,7,408.61,4.44,Debit Card,West,2
+1264,1072,18/11/2024,5981,Books,Novel,10,158.35,19.35,Gift Card,North,6
+1265,1017,15/05/2025,1570,Books,Textbook,5,14.47,4.75,PayPal,East,12
+1266,1067,15/11/2024,5981,Books,Novel,3,331.4,10.56,Debit Card,West,12
+1267,1100,20/09/2024,6978,Clothing,Jacket,5,462.5,2.05,Gift Card,West,8
+1268,1077,27/04/2025,6978,Clothing,Jacket,3,351.91,17.67,Debit Card,West,2
+1269,1005,11/01/2025,2181,Electronics,Laptop,4,57.3,3.19,Gift Card,East,13
+1270,1029,10/11/2024,6702,Clothing,T-shirt,3,366.8,11.52,Gift Card,North,1
+1271,1078,23/09/2024,7322,Home,Toaster,1,424.93,2.19,Debit Card,North,3
+1272,1041,03/01/2025,1605,Electronics,Camera,7,75.28,19.12,PayPal,South,5
+1273,1062,24/01/2025,8406,Books,Comics,4,108.58,4.86,PayPal,North,10
+1274,1003,20/06/2024,2181,Electronics,Laptop,1,406.9,26.8,Debit Card,West,10
+1275,1069,19/01/2025,8281,Electronics,Headphones,3,344.36,28.73,Gift Card,South,14
+1276,1026,11/03/2025,2779,Toys,Board Game,9,182.53,18.55,PayPal,North,8
+1277,1054,05/07/2024,5981,Books,Novel,10,48.29,23.47,Debit Card,North,2
+1278,1063,20/03/2025,6702,Clothing,T-shirt,10,274.86,0.68,Debit Card,East,7
+1279,1090,16/08/2024,7322,Home,Toaster,3,484.38,2.24,PayPal,East,7
+1280,1079,25/01/2025,8079,Electronics,Smartphone,10,240.78,27.52,Debit Card,North,1
+1281,1043,17/08/2024,8406,Books,Comics,4,173.93,22.94,PayPal,South,9
+1282,1093,07/09/2024,7322,Home,Toaster,4,251.84,24.17,Credit Card,East,2
+1283,1053,08/02/2025,4324,Toys,Action Figure,9,244.6,3.88,Credit Card,North,1
+1284,1063,28/06/2024,1715,Toys,Doll,6,221.44,9.1,PayPal,North,1
+1285,1003,27/07/2024,4050,Clothing,Sneakers,1,280.72,1.56,Gift Card,South,7
+1286,1089,29/08/2024,6930,Books,Biography,2,224.6,26.91,Debit Card,East,4
+1287,1043,03/08/2024,5981,Books,Novel,4,123.7,17.66,PayPal,West,12
+1288,1096,28/12/2024,4324,Toys,Action Figure,1,437.9,7.5,Credit Card,North,1
+1289,1016,26/06/2024,6930,Books,Biography,5,31.42,10.49,PayPal,East,3
+1290,1077,27/07/2024,1570,Books,Textbook,2,331.73,2.29,PayPal,West,12
+1291,1094,29/05/2024,877,Home,Blender,8,359.44,28.24,Debit Card,South,9
+1292,1034,02/11/2024,7322,Home,Toaster,1,179.85,12.33,Gift Card,East,2
+1293,1026,18/11/2024,1003,Clothing,Jeans,5,373.54,6.32,Debit Card,South,1
+1294,1030,19/02/2025,1570,Books,Textbook,2,20.43,25.09,Debit Card,East,10
+1295,1049,13/01/2025,7322,Home,Toaster,1,146.76,18.29,Gift Card,North,14
+1296,1048,26/11/2024,1570,Books,Textbook,1,119.98,11.38,Gift Card,North,11
+1297,1039,18/09/2024,8281,Electronics,Headphones,1,455.93,22.63,Debit Card,East,13
+1298,1096,09/06/2024,1715,Toys,Doll,1,177.06,24.88,Gift Card,West,13
+1299,1093,25/08/2024,8079,Electronics,Smartphone,9,200.17,21.64,Debit Card,West,7
+1300,1073,16/09/2024,2687,Toys,Puzzle,3,480.55,14.02,PayPal,South,1
+1301,1035,26/02/2025,7322,Home,Toaster,4,387.96,8.87,Gift Card,North,10
+1302,1035,14/09/2024,6267,Home,Microwave,5,393.39,24.31,Credit Card,North,5
+1303,1072,25/02/2025,6267,Home,Microwave,3,227.47,0.52,Credit Card,West,1
+1304,1045,26/04/2025,6930,Books,Biography,7,38.71,28.17,Debit Card,East,2
+1305,1056,20/11/2024,6978,Clothing,Jacket,5,137.17,14.85,PayPal,South,3
+1306,1079,24/06/2024,2181,Electronics,Laptop,2,330.75,5.53,Gift Card,East,1
+1307,1070,18/02/2025,6702,Clothing,T-shirt,5,487.89,0.48,Debit Card,North,10
+1308,1030,26/08/2024,7322,Home,Toaster,2,258.4,3.4,Credit Card,South,4
+1309,1041,21/05/2025,2687,Toys,Puzzle,7,44.98,12.79,Debit Card,South,1
+1310,1041,07/09/2024,2687,Toys,Puzzle,6,487.8,26.92,Debit Card,West,5
+1311,1079,29/03/2025,2181,Electronics,Laptop,6,31.86,27.91,Credit Card,North,10
+1312,1027,31/03/2025,6267,Home,Microwave,4,195.63,17.48,PayPal,West,13
+1313,1083,25/01/2025,8079,Electronics,Smartphone,4,287.05,29.93,Gift Card,North,14
+1314,1067,12/01/2025,1605,Electronics,Camera,9,264.96,9.51,PayPal,East,4
+1315,1042,08/02/2025,6978,Clothing,Jacket,4,233.35,22.45,Credit Card,South,8
+1316,1093,05/04/2025,8406,Books,Comics,2,182.47,15.17,Debit Card,West,10
+1317,1029,25/05/2025,1570,Books,Textbook,4,288.98,24.8,PayPal,South,13
+1318,1052,12/08/2024,1715,Toys,Doll,10,137.54,8.61,Debit Card,North,2
+1319,1052,09/11/2024,6930,Books,Biography,10,252.16,26.44,PayPal,South,8
+1320,1001,11/07/2024,6702,Clothing,T-shirt,7,139.05,16.64,Gift Card,North,3
+1321,1004,25/12/2024,5981,Books,Novel,3,495.07,3.97,Gift Card,West,6
+1322,1016,23/08/2024,6930,Books,Biography,5,68.32,26.92,Debit Card,North,12
+1323,1005,03/02/2025,8281,Electronics,Headphones,8,456.23,18.92,Gift Card,East,13
+1324,1061,24/07/2024,1003,Clothing,Jeans,10,459.01,28.1,Credit Card,South,1
+1325,1075,15/05/2025,2687,Toys,Puzzle,8,195.89,13.16,Debit Card,North,4
+1326,1038,08/09/2024,8406,Books,Comics,1,286.42,26.92,Gift Card,East,6
+1327,1049,14/04/2025,877,Home,Blender,3,30.55,28.35,PayPal,West,9
+1328,1035,22/07/2024,2687,Toys,Puzzle,2,180.2,4.97,Debit Card,East,8
+1329,1056,24/06/2024,1003,Clothing,Jeans,5,470.21,7.78,Credit Card,South,11
+1330,1035,20/06/2024,6702,Clothing,T-shirt,4,280.56,15.26,PayPal,North,10
+1331,1005,31/07/2024,1715,Toys,Doll,1,249.3,24.67,Debit Card,South,5
+1332,1073,31/03/2025,1570,Books,Textbook,9,71.83,13.62,Credit Card,North,8
+1333,1055,24/09/2024,8406,Books,Comics,2,433.61,29.79,Credit Card,East,13
+1334,1010,14/01/2025,6702,Clothing,T-shirt,6,86.8,10.06,Gift Card,North,12
+1335,1088,14/03/2025,7322,Home,Toaster,7,59.22,21.15,Debit Card,South,14
+1336,1071,13/04/2025,8079,Electronics,Smartphone,4,77.07,11.29,PayPal,South,5
+1337,1060,04/01/2025,4050,Clothing,Sneakers,3,369.44,8.48,PayPal,North,9
+1338,1092,20/05/2025,6702,Clothing,T-shirt,7,42.96,16.73,PayPal,South,1
+1339,1053,17/09/2024,5568,Home,Vacuum Cleaner,10,125.01,10.46,PayPal,East,14
+1340,1029,14/11/2024,5568,Home,Vacuum Cleaner,8,400.41,11.77,Debit Card,West,5
+1341,1012,15/07/2024,6702,Clothing,T-shirt,5,215.6,13.42,PayPal,West,2
+1342,1022,26/11/2024,8406,Books,Comics,2,180.31,11.94,PayPal,West,14
+1343,1062,19/02/2025,2779,Toys,Board Game,4,24.19,8.04,PayPal,West,1
+1344,1071,23/09/2024,6267,Home,Microwave,6,211.5,24.27,Gift Card,West,5
+1345,1006,23/02/2025,5568,Home,Vacuum Cleaner,4,176.52,24.56,Debit Card,West,7
+1346,1028,31/10/2024,1715,Toys,Doll,9,111.04,18.76,Debit Card,South,10
+1347,1069,10/09/2024,8079,Electronics,Smartphone,7,54.22,21.14,Debit Card,North,11
+1348,1006,08/12/2024,1715,Toys,Doll,6,272.38,29.56,Gift Card,South,5
+1349,1020,23/12/2024,6267,Home,Microwave,7,115.65,22,Credit Card,North,14
+1350,1002,05/12/2024,4324,Toys,Action Figure,9,204.99,14.55,PayPal,East,5
+1351,1003,14/11/2024,1003,Clothing,Jeans,1,143.5,3.71,Gift Card,West,3
+1352,1094,28/06/2024,7322,Home,Toaster,2,46.21,21.66,Gift Card,North,1
+1353,1095,15/01/2025,1715,Toys,Doll,2,370.58,23.78,PayPal,East,13
+1354,1041,12/06/2024,5981,Books,Novel,5,144.28,6.08,Debit Card,West,7
+1355,1037,08/05/2025,5981,Books,Novel,4,483.77,16.83,Gift Card,East,12
+1356,1068,11/11/2024,1715,Toys,Doll,7,18.43,14.91,Gift Card,East,13
+1357,1069,09/03/2025,1605,Electronics,Camera,4,293.16,0.75,PayPal,West,6
+1358,1061,30/09/2024,4324,Toys,Action Figure,5,172.89,24.29,Credit Card,North,9
+1359,1021,17/01/2025,4050,Clothing,Sneakers,10,132.48,4.24,Gift Card,South,1
+1360,1098,02/09/2024,8406,Books,Comics,7,162.61,10.14,PayPal,North,6
+1361,1088,07/06/2024,2779,Toys,Board Game,1,141.39,6.28,Gift Card,West,6
+1362,1083,02/07/2024,6978,Clothing,Jacket,8,357.35,15.43,Credit Card,North,7
+1363,1089,24/08/2024,1605,Electronics,Camera,3,380.87,4.86,Credit Card,South,4
+1364,1056,13/02/2025,8079,Electronics,Smartphone,7,252.64,18.78,Gift Card,South,12
+1365,1070,17/04/2025,1570,Books,Textbook,1,155.41,13.06,Debit Card,East,9
+1366,1041,27/04/2025,2687,Toys,Puzzle,10,328.61,4.25,PayPal,East,9
+1367,1077,06/01/2025,5568,Home,Vacuum Cleaner,8,113.2,9.91,PayPal,South,9
+1368,1091,11/01/2025,5981,Books,Novel,6,213.99,4.51,Credit Card,North,5
+1369,1089,05/06/2024,1003,Clothing,Jeans,2,273.49,9.93,Credit Card,West,10
+1370,1020,21/03/2025,8281,Electronics,Headphones,9,442.84,10.35,Credit Card,South,5
+1371,1036,13/02/2025,8406,Books,Comics,6,316.01,12.1,Debit Card,South,2
+1372,1075,12/04/2025,6702,Clothing,T-shirt,4,147.19,7.89,Credit Card,South,13
+1373,1066,09/09/2024,2779,Toys,Board Game,6,292.07,25.6,Debit Card,West,4
+1374,1021,06/01/2025,2181,Electronics,Laptop,4,54.76,24.1,PayPal,South,3
+1375,1060,12/06/2024,8281,Electronics,Headphones,2,449.02,1.57,Gift Card,West,11
+1376,1060,20/03/2025,6267,Home,Microwave,9,382.4,7.22,Gift Card,West,13
+1377,1049,17/03/2025,8406,Books,Comics,5,420.94,9.51,Credit Card,South,3
+1378,1081,04/08/2024,877,Home,Blender,7,284.64,14.7,Debit Card,North,9
+1379,1055,26/11/2024,877,Home,Blender,1,434.41,25.66,Debit Card,West,4
+1380,1078,15/12/2024,1715,Toys,Doll,7,193.36,28,Credit Card,South,8
+1381,1046,05/02/2025,1715,Toys,Doll,1,297.23,9.85,Debit Card,East,9
+1382,1001,15/11/2024,2687,Toys,Puzzle,1,327.14,19.25,Gift Card,North,12
+1383,1090,18/05/2025,6267,Home,Microwave,1,485.86,24.7,Gift Card,West,8
+1384,1022,13/09/2024,5981,Books,Novel,1,191.07,18.39,PayPal,South,14
+1385,1016,06/08/2024,1605,Electronics,Camera,2,37.46,19.12,Credit Card,East,2
+1386,1069,10/01/2025,877,Home,Blender,10,371.35,9.98,Debit Card,South,10
+1387,1092,13/11/2024,7322,Home,Toaster,7,214.03,20.03,Credit Card,North,4
+1388,1097,29/01/2025,1715,Toys,Doll,5,51.14,13.3,Debit Card,South,12
+1389,1064,09/04/2025,6930,Books,Biography,1,162.47,16.82,Credit Card,East,8
+1390,1072,04/12/2024,1605,Electronics,Camera,2,66.97,2.72,Credit Card,South,6
+1391,1075,02/07/2024,2181,Electronics,Laptop,1,116.59,11.24,Credit Card,South,5
+1392,1087,26/11/2024,1003,Clothing,Jeans,5,36.13,21.18,PayPal,East,3
+1393,1072,10/10/2024,5568,Home,Vacuum Cleaner,4,419.28,8.18,PayPal,South,5
+1394,1033,02/11/2024,8406,Books,Comics,2,250.04,17.36,Debit Card,West,14
+1395,1080,04/10/2024,6702,Clothing,T-shirt,10,198.98,16.14,PayPal,West,6
+1396,1082,29/09/2024,877,Home,Blender,6,352.83,15.11,Debit Card,North,9
+1397,1098,12/02/2025,6978,Clothing,Jacket,4,239.17,0.94,Credit Card,South,8
+1398,1017,07/07/2024,8406,Books,Comics,6,286.25,19.75,Credit Card,East,12
+1399,1013,26/04/2025,7322,Home,Toaster,3,216.49,10.04,Credit Card,South,6
+1400,1039,29/07/2024,4050,Clothing,Sneakers,9,101.22,0.65,Gift Card,West,12
+1401,1051,03/10/2024,6930,Books,Biography,5,364.45,18.03,Gift Card,West,5
+1402,1005,03/11/2024,6702,Clothing,T-shirt,7,218.69,8.08,Gift Card,North,3
+1403,1065,21/02/2025,6978,Clothing,Jacket,10,482.97,28.29,PayPal,South,3
+1404,1084,06/12/2024,7322,Home,Toaster,2,161.54,22.97,Debit Card,West,7
+1405,1021,16/09/2024,5981,Books,Novel,3,108.2,5.16,Debit Card,North,3
+1406,1030,09/02/2025,4050,Clothing,Sneakers,2,364.83,4.62,Debit Card,North,8
+1407,1020,30/10/2024,7322,Home,Toaster,8,279.42,11.82,PayPal,West,11
+1408,1048,08/04/2025,6930,Books,Biography,2,199.91,9.55,PayPal,West,13
+1409,1041,19/03/2025,5568,Home,Vacuum Cleaner,10,202.99,2.15,Gift Card,North,4
+1410,1077,27/12/2024,1003,Clothing,Jeans,6,187.52,15.04,Credit Card,West,2
+1411,1082,11/06/2024,1003,Clothing,Jeans,8,102.11,6.34,Gift Card,North,6
+1412,1049,20/11/2024,4050,Clothing,Sneakers,3,149.63,11.6,Gift Card,North,5
+1413,1053,01/07/2024,1003,Clothing,Jeans,7,344.35,25.03,Gift Card,North,6
+1414,1087,27/09/2024,1605,Electronics,Camera,1,88.83,3.86,Gift Card,West,1
+1415,1062,03/09/2024,1570,Books,Textbook,1,158.45,7.76,Credit Card,West,9
+1416,1047,30/09/2024,8406,Books,Comics,9,486.17,3.35,PayPal,West,9
+1417,1097,12/07/2024,5981,Books,Novel,3,13.41,28.45,Debit Card,South,9
+1418,1078,24/03/2025,1570,Books,Textbook,1,237.73,1.2,Gift Card,West,6
+1419,1006,31/10/2024,2687,Toys,Puzzle,5,218.59,20.25,Credit Card,East,3
+1420,1037,28/04/2025,5568,Home,Vacuum Cleaner,1,228.92,8.93,Credit Card,North,6
+1421,1093,13/12/2024,1605,Electronics,Camera,4,95.86,16.05,PayPal,South,11
+1422,1063,13/04/2025,8406,Books,Comics,6,486.21,20.67,PayPal,West,1
+1423,1009,28/05/2024,6267,Home,Microwave,1,81.91,29.31,Credit Card,West,9
+1424,1092,07/02/2025,8281,Electronics,Headphones,5,217.04,0.67,Debit Card,North,14
+1425,1055,30/04/2025,2181,Electronics,Laptop,10,137.88,9.1,PayPal,North,6
+1426,1073,24/12/2024,6930,Books,Biography,7,144.65,20.67,PayPal,East,9
+1427,1085,23/11/2024,1605,Electronics,Camera,3,342.32,8.18,Gift Card,South,1
+1428,1100,04/11/2024,6930,Books,Biography,5,140.86,17.97,Debit Card,North,4
+1429,1028,18/06/2024,8281,Electronics,Headphones,4,41.22,8.63,Gift Card,West,11
+1430,1076,08/08/2024,5568,Home,Vacuum Cleaner,8,465.64,0.38,Debit Card,East,6
+1431,1056,15/12/2024,4050,Clothing,Sneakers,8,113.21,20.93,Gift Card,East,7
+1432,1004,15/10/2024,4324,Toys,Action Figure,8,285.05,10.36,PayPal,East,5
+1433,1037,24/01/2025,5568,Home,Vacuum Cleaner,8,24.49,18.75,PayPal,East,10
+1434,1055,17/03/2025,5981,Books,Novel,5,282.66,14.72,PayPal,West,9
+1435,1016,07/12/2024,5981,Books,Novel,2,203.92,6.34,Credit Card,East,3
+1436,1020,25/01/2025,1570,Books,Textbook,6,378.13,12.55,Debit Card,East,13
+1437,1046,15/11/2024,8281,Electronics,Headphones,9,272.46,11.77,Gift Card,West,13
+1438,1059,19/03/2025,5568,Home,Vacuum Cleaner,3,462.72,5.33,Debit Card,North,9
+1439,1042,17/06/2024,6930,Books,Biography,2,197.84,19.59,Gift Card,West,4
+1440,1081,15/08/2024,2181,Electronics,Laptop,3,308.76,15.1,Credit Card,West,1
+1441,1041,08/09/2024,1715,Toys,Doll,3,288.96,14.16,Credit Card,East,1
+1442,1095,27/12/2024,2779,Toys,Board Game,9,260.55,5.79,PayPal,West,6
+1443,1092,17/07/2024,1003,Clothing,Jeans,8,469.2,27.64,Debit Card,South,5
+1444,1008,23/05/2025,2181,Electronics,Laptop,10,235.98,7.35,Gift Card,South,13
+1445,1022,16/09/2024,5981,Books,Novel,10,420.56,26.16,PayPal,South,8
+1446,1092,14/11/2024,8079,Electronics,Smartphone,1,344.19,12.19,Gift Card,West,2
+1447,1100,05/05/2025,8406,Books,Comics,9,69.28,23.3,Credit Card,West,8
+1448,1092,23/02/2025,8281,Electronics,Headphones,7,415.87,21.75,Credit Card,East,7
+1449,1091,02/12/2024,2779,Toys,Board Game,7,395.84,3.11,Debit Card,North,12
+1450,1021,14/07/2024,5568,Home,Vacuum Cleaner,6,79.56,7.29,Gift Card,South,5
+1451,1012,08/06/2024,7322,Home,Toaster,8,450.61,14.75,PayPal,East,6
+1452,1037,27/01/2025,8406,Books,Comics,8,352.79,17.05,Credit Card,South,3
+1453,1066,19/01/2025,7322,Home,Toaster,4,441.28,16.91,Debit Card,East,12
+1454,1020,03/04/2025,2687,Toys,Puzzle,8,359.41,20.2,PayPal,South,3
+1455,1077,28/08/2024,5568,Home,Vacuum Cleaner,5,322.01,0.84,PayPal,East,3
+1456,1074,27/02/2025,8281,Electronics,Headphones,6,363.36,22.36,Gift Card,West,10
+1457,1021,28/07/2024,877,Home,Blender,10,427.78,9.43,Debit Card,West,14
+1458,1062,25/09/2024,4050,Clothing,Sneakers,3,247.16,11.4,Credit Card,East,4
+1459,1039,27/12/2024,1003,Clothing,Jeans,3,146.37,23.34,Credit Card,South,6
+1460,1063,02/06/2024,5981,Books,Novel,9,450.09,22.24,Debit Card,North,7
+1461,1080,28/12/2024,8281,Electronics,Headphones,9,42.93,16.6,Credit Card,North,8
+1462,1072,02/11/2024,1715,Toys,Doll,4,135.48,22.18,PayPal,South,12
+1463,1091,03/07/2024,6930,Books,Biography,1,489.89,7.97,Debit Card,North,12
+1464,1024,23/08/2024,2181,Electronics,Laptop,9,158.35,6.23,PayPal,West,8
+1465,1012,19/04/2025,4324,Toys,Action Figure,6,397.11,2.19,Gift Card,North,8
+1466,1010,17/05/2025,6930,Books,Biography,2,275.76,6.45,Gift Card,East,10
+1467,1001,11/07/2024,2779,Toys,Board Game,2,362.79,13.28,PayPal,West,1
+1468,1032,23/11/2024,8406,Books,Comics,8,319.25,9.86,Gift Card,East,11
+1469,1038,12/07/2024,877,Home,Blender,6,144.89,16.84,Debit Card,West,2
+1470,1096,03/02/2025,4050,Clothing,Sneakers,1,166.41,29.23,Gift Card,West,3
+1471,1022,16/04/2025,1605,Electronics,Camera,5,56.34,25.86,Debit Card,South,4
+1472,1099,26/07/2024,2181,Electronics,Laptop,4,160.53,9.16,Gift Card,North,11
+1473,1038,07/12/2024,1715,Toys,Doll,10,339.22,9.71,PayPal,West,13
+1474,1021,25/05/2025,1003,Clothing,Jeans,6,478.79,29.43,Gift Card,East,4
+1475,1033,02/03/2025,8406,Books,Comics,6,81.04,10.01,Debit Card,East,8
+1476,1039,18/09/2024,1570,Books,Textbook,7,12.78,28.2,Credit Card,West,6
+1477,1082,11/12/2024,4050,Clothing,Sneakers,5,19.55,21.13,PayPal,East,5
+1478,1047,25/02/2025,8281,Electronics,Headphones,7,397.55,9.77,PayPal,South,10
+1479,1064,11/09/2024,8406,Books,Comics,2,46.47,4.81,Gift Card,West,1
+1480,1099,05/11/2024,1570,Books,Textbook,4,147.27,18.2,Gift Card,North,2
+1481,1007,17/04/2025,6267,Home,Microwave,9,191.03,27.71,Credit Card,West,3
+1482,1095,01/12/2024,8281,Electronics,Headphones,7,413.91,26.22,Debit Card,South,9
+1483,1011,27/11/2024,6930,Books,Biography,6,290.64,22.88,Debit Card,East,12
+1484,1002,30/08/2024,6702,Clothing,T-shirt,6,479.03,10.84,Gift Card,South,3
+1485,1041,21/11/2024,6930,Books,Biography,8,187.48,5.97,Debit Card,East,10
+1486,1095,28/12/2024,2181,Electronics,Laptop,2,324.7,12.82,Gift Card,North,14
+1487,1067,23/07/2024,8281,Electronics,Headphones,1,287.2,29.87,Debit Card,West,5
+1488,1073,23/10/2024,7322,Home,Toaster,2,287,29.23,Credit Card,South,13
+1489,1065,10/08/2024,1605,Electronics,Camera,10,328.59,5.73,Credit Card,West,14
+1490,1035,21/05/2025,1570,Books,Textbook,3,328.72,2.19,Debit Card,West,9
+1491,1099,15/01/2025,5981,Books,Novel,7,291.62,0.19,Gift Card,North,1
+1492,1028,11/12/2024,5568,Home,Vacuum Cleaner,3,136.84,6.69,Debit Card,West,11
+1493,1085,13/03/2025,6978,Clothing,Jacket,10,84.78,23.19,PayPal,East,3
+1494,1012,04/05/2025,8079,Electronics,Smartphone,3,274.64,28.64,Debit Card,East,4
+1495,1084,20/07/2024,1003,Clothing,Jeans,5,90.01,29.73,PayPal,South,13
+1496,1045,28/04/2025,2181,Electronics,Laptop,8,70.32,28.44,Credit Card,West,14
+1497,1095,24/06/2024,4050,Clothing,Sneakers,1,228.94,11.98,PayPal,West,10
+1498,1015,12/09/2024,2181,Electronics,Laptop,9,457.51,21.74,Credit Card,South,13
+1499,1026,24/03/2025,1605,Electronics,Camera,10,185.61,29.86,Gift Card,South,4
+1500,1011,30/03/2025,2687,Toys,Puzzle,8,135.09,3.36,Gift Card,North,1
+1501,1048,24/04/2025,1570,Books,Textbook,2,183.79,28.37,Credit Card,West,14
+1502,1083,05/11/2024,877,Home,Blender,2,328.71,24.31,Gift Card,North,5
+1503,1093,06/10/2024,7322,Home,Toaster,3,425.23,5.32,Credit Card,South,9
+1504,1019,25/05/2025,4050,Clothing,Sneakers,1,39.98,24.07,Debit Card,East,10
+1505,1053,29/03/2025,4050,Clothing,Sneakers,3,95.57,15.56,PayPal,South,6
+1506,1014,11/12/2024,6702,Clothing,T-shirt,8,110,12.11,Debit Card,East,10
+1507,1041,08/09/2024,8079,Electronics,Smartphone,6,23.96,14.12,PayPal,West,1
+1508,1069,11/04/2025,6930,Books,Biography,3,59.06,10.46,PayPal,North,7
+1509,1008,28/05/2024,1605,Electronics,Camera,8,491.85,25.68,Gift Card,South,14
+1510,1077,14/09/2024,8281,Electronics,Headphones,8,240.05,27.09,PayPal,East,11
+1511,1069,05/03/2025,7322,Home,Toaster,8,251.47,24.93,PayPal,South,4
+1512,1065,20/09/2024,1003,Clothing,Jeans,4,333.01,22.3,Gift Card,East,10
+1513,1013,18/04/2025,1003,Clothing,Jeans,5,100.47,19.78,Debit Card,West,11
+1514,1075,10/01/2025,2687,Toys,Puzzle,3,170.69,11.24,PayPal,North,12
+1515,1049,08/01/2025,2181,Electronics,Laptop,3,17.02,19.04,PayPal,South,7
+1516,1041,08/02/2025,1605,Electronics,Camera,8,430.26,5.63,Gift Card,West,4
+1517,1058,04/12/2024,2687,Toys,Puzzle,9,225.53,22.35,Debit Card,East,3
+1518,1032,29/04/2025,5568,Home,Vacuum Cleaner,9,233.59,2.9,Debit Card,East,2
+1519,1100,24/07/2024,5568,Home,Vacuum Cleaner,1,482.73,3.79,PayPal,West,14
+1520,1014,17/11/2024,8281,Electronics,Headphones,3,437.92,9.21,Gift Card,North,14
+1521,1064,23/12/2024,4050,Clothing,Sneakers,9,105.49,25.2,PayPal,North,4
+1522,1093,02/12/2024,877,Home,Blender,10,431.36,15.75,Debit Card,South,12
+1523,1067,09/10/2024,6978,Clothing,Jacket,3,59.07,4.97,PayPal,South,9
+1524,1078,04/10/2024,6930,Books,Biography,5,33.97,29.07,Gift Card,East,7
+1525,1066,28/12/2024,1570,Books,Textbook,8,167.74,21.65,Debit Card,North,2
+1526,1032,20/03/2025,2687,Toys,Puzzle,4,462.3,18.39,Credit Card,North,13
+1527,1052,25/12/2024,1003,Clothing,Jeans,8,413,22.94,PayPal,West,13
+1528,1020,21/10/2024,1570,Books,Textbook,10,104.75,25.03,Credit Card,South,5
+1529,1017,20/11/2024,5981,Books,Novel,10,472.73,4.56,Gift Card,South,11
+1530,1035,25/05/2025,7322,Home,Toaster,2,265.1,15.73,Gift Card,South,11
+1531,1056,29/09/2024,7322,Home,Toaster,9,374.03,13.63,Credit Card,East,5
+1532,1005,30/04/2025,8406,Books,Comics,2,317.18,12.78,PayPal,West,13
+1533,1037,09/08/2024,6702,Clothing,T-shirt,2,498.83,18.1,Debit Card,South,14
+1534,1085,22/02/2025,1570,Books,Textbook,7,37.76,3.16,Debit Card,East,5
+1535,1081,28/08/2024,2687,Toys,Puzzle,7,336.82,7.54,Debit Card,North,1
+1536,1012,05/01/2025,6930,Books,Biography,10,252.54,17.73,Debit Card,North,13
+1537,1090,23/10/2024,1570,Books,Textbook,10,264.29,27.76,Gift Card,North,10
+1538,1013,26/08/2024,4324,Toys,Action Figure,10,56.51,29,PayPal,East,10
+1539,1086,25/04/2025,2779,Toys,Board Game,7,361.96,1.2,Gift Card,West,10
+1540,1066,25/03/2025,1605,Electronics,Camera,7,337.84,0.77,PayPal,North,11
+1541,1042,03/11/2024,8281,Electronics,Headphones,7,402.93,21.87,Debit Card,East,14
+1542,1087,13/06/2024,6267,Home,Microwave,4,145.55,23.51,Debit Card,West,12
+1543,1081,28/09/2024,877,Home,Blender,4,283.65,25.9,Debit Card,West,13
+1544,1044,13/03/2025,4050,Clothing,Sneakers,2,173.54,18.49,PayPal,East,14
+1545,1039,27/11/2024,8079,Electronics,Smartphone,7,163.33,14.92,PayPal,West,4
+1546,1033,25/02/2025,8406,Books,Comics,6,404.89,26.87,PayPal,South,6
+1547,1002,17/05/2025,2181,Electronics,Laptop,10,162.16,15.18,Debit Card,South,7
+1548,1079,08/04/2025,2181,Electronics,Laptop,2,54.37,17.94,Gift Card,East,3
+1549,1091,23/10/2024,6267,Home,Microwave,7,75.19,11.56,Debit Card,North,6
+1550,1028,24/10/2024,5981,Books,Novel,4,278.51,20.03,Debit Card,North,8
+1551,1028,09/02/2025,1003,Clothing,Jeans,4,225.77,24.35,PayPal,North,5
+1552,1031,31/03/2025,1605,Electronics,Camera,8,213.12,16.54,PayPal,West,3
+1553,1066,11/04/2025,2779,Toys,Board Game,10,445.42,29.37,Debit Card,East,13
+1554,1033,05/02/2025,8406,Books,Comics,6,451.03,28.11,Debit Card,East,2
+1555,1088,26/07/2024,6978,Clothing,Jacket,4,399.82,17.37,Credit Card,West,9
+1556,1040,06/12/2024,2181,Electronics,Laptop,6,361.61,19.35,PayPal,West,5
+1557,1073,11/06/2024,1605,Electronics,Camera,10,224.56,17.73,Credit Card,South,1
+1558,1071,16/07/2024,5981,Books,Novel,6,243.55,21.19,Credit Card,East,2
+1559,1092,09/12/2024,6267,Home,Microwave,1,359.67,14.72,PayPal,West,4
+1560,1084,12/01/2025,8406,Books,Comics,9,351.63,9.14,PayPal,West,3
+1561,1098,03/10/2024,2687,Toys,Puzzle,1,485.74,1.59,Debit Card,North,13
+1562,1009,30/04/2025,4324,Toys,Action Figure,9,212.72,4.84,PayPal,South,10
+1563,1099,05/07/2024,1003,Clothing,Jeans,1,328.21,14.85,Credit Card,East,2
+1564,1012,02/05/2025,1570,Books,Textbook,7,196.83,14.23,Debit Card,South,2
+1565,1039,21/04/2025,877,Home,Blender,7,440.74,14.99,PayPal,East,7
+1566,1025,14/11/2024,6978,Clothing,Jacket,2,176.46,22.55,Debit Card,North,10
+1567,1007,05/07/2024,4324,Toys,Action Figure,6,56.79,0.05,Credit Card,North,6
+1568,1049,18/12/2024,7322,Home,Toaster,10,286.05,25.78,PayPal,South,11
+1569,1079,16/05/2025,6930,Books,Biography,9,117,10.36,PayPal,East,10
+1570,1022,21/11/2024,6930,Books,Biography,9,82.94,24.57,Credit Card,North,9
+1571,1015,02/06/2024,6267,Home,Microwave,2,181.04,5.41,PayPal,North,8
+1572,1024,04/03/2025,1715,Toys,Doll,10,460.8,28.13,Gift Card,West,2
+1573,1085,22/07/2024,4324,Toys,Action Figure,6,130.65,4.24,Gift Card,South,13
+1574,1051,03/11/2024,8281,Electronics,Headphones,1,459.14,27.63,Credit Card,North,11
+1575,1083,01/05/2025,5568,Home,Vacuum Cleaner,9,325.17,8.48,PayPal,West,13
+1576,1025,06/02/2025,5568,Home,Vacuum Cleaner,7,223.22,2.47,Credit Card,West,2
+1577,1041,26/07/2024,2779,Toys,Board Game,10,200.52,14.93,Debit Card,North,9
+1578,1005,26/06/2024,6702,Clothing,T-shirt,5,447.13,22.44,PayPal,East,12
+1579,1006,26/11/2024,4324,Toys,Action Figure,1,483.72,11.55,Debit Card,North,14
+1580,1087,27/03/2025,6930,Books,Biography,9,191.7,20.98,PayPal,North,8
+1581,1023,07/09/2024,6978,Clothing,Jacket,2,359.88,14.86,Credit Card,North,7
+1582,1026,06/10/2024,8281,Electronics,Headphones,1,453.15,19.79,Debit Card,South,7
+1583,1029,25/01/2025,5568,Home,Vacuum Cleaner,1,86.41,17.96,Debit Card,West,11
+1584,1073,21/02/2025,877,Home,Blender,5,210.51,0.31,Gift Card,West,5
+1585,1024,29/10/2024,8406,Books,Comics,10,15.11,20.78,Credit Card,West,3
+1586,1084,04/02/2025,6702,Clothing,T-shirt,2,66.49,27.07,Gift Card,North,3
+1587,1068,28/06/2024,877,Home,Blender,5,478.11,21.45,Gift Card,East,9
+1588,1036,23/04/2025,6267,Home,Microwave,2,382.88,11.85,PayPal,North,9
+1589,1063,02/10/2024,1003,Clothing,Jeans,9,497.82,14.07,Credit Card,North,4
+1590,1004,24/04/2025,6930,Books,Biography,2,383.65,24.19,PayPal,West,10
+1591,1047,13/02/2025,6930,Books,Biography,8,302.53,1.23,PayPal,South,12
+1592,1040,26/04/2025,8079,Electronics,Smartphone,3,177.26,28.51,PayPal,East,8
+1593,1025,21/12/2024,1605,Electronics,Camera,7,85.02,8.75,Credit Card,South,3
+1594,1080,22/10/2024,6978,Clothing,Jacket,8,22.4,13.22,PayPal,East,9
+1595,1020,27/09/2024,6978,Clothing,Jacket,1,64.57,1.95,Credit Card,South,12
+1596,1041,26/01/2025,7322,Home,Toaster,3,451.74,20.53,Credit Card,West,1
+1597,1072,03/03/2025,1605,Electronics,Camera,10,68.62,6.74,Credit Card,North,1
+1598,1083,07/05/2025,1570,Books,Textbook,5,345.95,11.6,PayPal,West,10
+1599,1032,18/03/2025,5568,Home,Vacuum Cleaner,8,460.52,4.59,Debit Card,South,3
+1600,1036,03/12/2024,4050,Clothing,Sneakers,5,442.15,11.04,Credit Card,West,13
+1601,1038,01/05/2025,6702,Clothing,T-shirt,8,211.08,26.39,PayPal,West,3
+1602,1080,24/12/2024,877,Home,Blender,7,216.36,12.53,Gift Card,West,7
+1603,1059,10/06/2024,6267,Home,Microwave,6,336.03,3.99,PayPal,South,4
+1604,1091,22/01/2025,1003,Clothing,Jeans,10,188.07,13.9,Gift Card,East,11
+1605,1039,23/06/2024,4050,Clothing,Sneakers,3,240.41,16.28,Gift Card,East,14
+1606,1099,27/08/2024,2779,Toys,Board Game,1,107.71,10.13,PayPal,West,9
+1607,1055,28/01/2025,4050,Clothing,Sneakers,1,350.05,11.58,PayPal,East,12
+1608,1087,17/02/2025,1715,Toys,Doll,7,291.78,24.03,PayPal,West,6
+1609,1059,20/05/2025,1003,Clothing,Jeans,8,164.95,27.99,Credit Card,North,13
+1610,1008,16/09/2024,8079,Electronics,Smartphone,1,460.88,26.08,Debit Card,North,6
+1611,1045,24/08/2024,1003,Clothing,Jeans,4,160.71,1.98,Debit Card,West,8
+1612,1043,14/03/2025,6978,Clothing,Jacket,5,59.73,16.86,PayPal,South,7
+1613,1015,02/07/2024,2779,Toys,Board Game,3,285.22,18.86,Debit Card,South,2
+1614,1084,12/11/2024,4050,Clothing,Sneakers,2,380.28,4.07,Gift Card,West,7
+1615,1061,05/07/2024,6702,Clothing,T-shirt,10,347.18,24.54,Gift Card,South,8
+1616,1002,19/03/2025,8406,Books,Comics,6,494.03,26.59,Credit Card,South,3
+1617,1079,29/01/2025,5568,Home,Vacuum Cleaner,3,64.38,28.05,PayPal,East,5
+1618,1091,25/02/2025,8281,Electronics,Headphones,10,491.95,14.84,Gift Card,South,6
+1619,1032,01/05/2025,6978,Clothing,Jacket,9,453.1,0.7,Debit Card,South,1
+1620,1083,06/07/2024,6978,Clothing,Jacket,5,229.98,12.99,Credit Card,East,12
+1621,1097,16/11/2024,5981,Books,Novel,6,280.12,3.92,Credit Card,North,5
+1622,1048,31/07/2024,4050,Clothing,Sneakers,7,200.31,20.86,Debit Card,West,6
+1623,1046,21/02/2025,2779,Toys,Board Game,7,356.57,3.97,Debit Card,East,9
+1624,1024,21/09/2024,8406,Books,Comics,5,50.82,13.5,Credit Card,East,14
+1625,1065,13/05/2025,8079,Electronics,Smartphone,3,405.05,3.21,Credit Card,South,6
+1626,1008,08/06/2024,1003,Clothing,Jeans,2,433.21,0.29,Credit Card,East,14
+1627,1079,14/06/2024,2181,Electronics,Laptop,10,316.8,26.14,Gift Card,East,13
+1628,1085,30/09/2024,8079,Electronics,Smartphone,1,355.03,5.99,Credit Card,South,2
+1629,1091,02/04/2025,8079,Electronics,Smartphone,7,397.88,6.99,Credit Card,North,7
+1630,1041,18/06/2024,1715,Toys,Doll,8,410.6,21.25,Gift Card,South,8
+1631,1036,18/09/2024,4324,Toys,Action Figure,8,100.61,0.19,PayPal,South,5
+1632,1018,14/10/2024,1715,Toys,Doll,2,354.41,2.27,PayPal,East,13
+1633,1029,20/10/2024,4050,Clothing,Sneakers,10,155.39,12.37,Debit Card,South,7
+1634,1032,11/11/2024,877,Home,Blender,9,13.42,26.72,Debit Card,East,13
+1635,1020,23/07/2024,8079,Electronics,Smartphone,2,252.02,27.08,Credit Card,West,2
+1636,1086,30/08/2024,5981,Books,Novel,2,166.02,23.14,Debit Card,North,10
+1637,1033,20/12/2024,5568,Home,Vacuum Cleaner,6,373.67,14.41,Gift Card,East,13
+1638,1062,04/11/2024,877,Home,Blender,4,297.74,1.28,Debit Card,West,8
+1639,1059,02/01/2025,5568,Home,Vacuum Cleaner,8,435.65,13.93,PayPal,South,12
+1640,1096,16/02/2025,1570,Books,Textbook,1,437.95,23.65,Gift Card,South,7
+1641,1046,31/03/2025,1605,Electronics,Camera,3,84.01,28.38,PayPal,North,1
+1642,1050,05/08/2024,6930,Books,Biography,5,175.28,0.65,Gift Card,South,5
+1643,1070,02/08/2024,877,Home,Blender,4,248.4,21.71,Gift Card,West,14
+1644,1020,03/08/2024,5981,Books,Novel,6,481.11,2.01,Debit Card,West,10
+1645,1037,27/06/2024,1003,Clothing,Jeans,9,472.24,24.11,Gift Card,West,1
+1646,1039,19/01/2025,6978,Clothing,Jacket,5,345.19,12.87,Credit Card,South,9
+1647,1036,01/05/2025,6267,Home,Microwave,3,191.09,29.11,Credit Card,North,8
+1648,1047,23/10/2024,6930,Books,Biography,4,472.84,20.65,Debit Card,West,13
+1649,1035,23/01/2025,2687,Toys,Puzzle,10,398.97,20.95,PayPal,East,13
+1650,1080,17/02/2025,1715,Toys,Doll,10,308.6,24.4,PayPal,West,10
+1651,1060,29/08/2024,8281,Electronics,Headphones,9,441.56,11.52,PayPal,East,2
+1652,1067,07/12/2024,1570,Books,Textbook,10,451.21,28.41,Debit Card,North,8
+1653,1049,17/05/2025,6978,Clothing,Jacket,3,188.25,23.33,Gift Card,South,4
+1654,1081,09/01/2025,8281,Electronics,Headphones,6,414.17,14.48,PayPal,East,6
+1655,1062,22/07/2024,877,Home,Blender,4,479.29,17.93,Credit Card,East,12
+1656,1007,26/08/2024,6978,Clothing,Jacket,4,397.45,12.69,Credit Card,East,5
+1657,1026,23/11/2024,6978,Clothing,Jacket,1,24.12,19.32,Gift Card,North,6
+1658,1059,30/01/2025,4050,Clothing,Sneakers,7,282.08,17.82,Debit Card,North,5
+1659,1058,03/09/2024,877,Home,Blender,10,232.13,4.89,PayPal,East,1
+1660,1015,22/11/2024,8281,Electronics,Headphones,9,243.78,4.25,Gift Card,North,11
+1661,1055,04/09/2024,5568,Home,Vacuum Cleaner,3,170.04,25.08,Credit Card,East,6
+1662,1072,10/02/2025,4324,Toys,Action Figure,9,37.37,21.52,PayPal,West,2
+1663,1008,31/05/2024,1003,Clothing,Jeans,2,266.16,28.2,PayPal,North,13
+1664,1046,12/05/2025,6267,Home,Microwave,2,212.19,22.53,Gift Card,West,9
+1665,1007,05/04/2025,2779,Toys,Board Game,7,350.35,16.44,Credit Card,South,8
+1666,1020,24/11/2024,8281,Electronics,Headphones,4,127.24,19.34,Credit Card,North,11
+1667,1089,12/05/2025,4050,Clothing,Sneakers,1,30.67,22.76,PayPal,South,9
+1668,1040,16/09/2024,5568,Home,Vacuum Cleaner,7,19.44,22.97,Gift Card,North,11
+1669,1091,15/02/2025,5981,Books,Novel,1,108.06,1.08,PayPal,West,1
+1670,1044,26/12/2024,8281,Electronics,Headphones,9,450.3,4.93,PayPal,South,9
+1671,1000,28/07/2024,2687,Toys,Puzzle,5,282.57,15.33,PayPal,South,13
+1672,1077,25/06/2024,6267,Home,Microwave,4,170.26,7.81,Credit Card,East,8
+1673,1003,15/11/2024,1570,Books,Textbook,4,100.57,1.25,Credit Card,South,4
+1674,1097,09/10/2024,2687,Toys,Puzzle,4,444.46,24.54,Debit Card,West,1
+1675,1082,11/01/2025,6978,Clothing,Jacket,4,260.44,9.3,PayPal,South,14
+1676,1042,21/09/2024,4050,Clothing,Sneakers,7,362.78,13.74,Gift Card,South,8
+1677,1061,31/01/2025,2687,Toys,Puzzle,4,48.06,3.22,Credit Card,North,10
+1678,1006,08/11/2024,8281,Electronics,Headphones,1,158.69,11.44,PayPal,North,1
+1679,1047,20/02/2025,1003,Clothing,Jeans,7,373.5,11.18,Debit Card,West,11
+1680,1002,02/09/2024,7322,Home,Toaster,2,158,7.88,PayPal,North,11
+1681,1095,21/11/2024,1605,Electronics,Camera,3,17.03,2.58,PayPal,West,14
+1682,1074,21/04/2025,2687,Toys,Puzzle,5,21.05,16.9,Credit Card,South,4
+1683,1008,22/09/2024,1570,Books,Textbook,1,28.21,12.97,Gift Card,West,3
+1684,1001,13/08/2024,4324,Toys,Action Figure,2,480.12,26.29,Debit Card,West,4
+1685,1034,24/10/2024,8281,Electronics,Headphones,4,125.06,13.44,Credit Card,North,14
+1686,1072,24/04/2025,1570,Books,Textbook,4,360.63,22.28,Debit Card,East,2
+1687,1076,01/12/2024,5568,Home,Vacuum Cleaner,8,276.85,11.2,Debit Card,South,6
+1688,1094,08/07/2024,5568,Home,Vacuum Cleaner,3,294.3,11.16,Debit Card,East,3
+1689,1086,28/08/2024,1570,Books,Textbook,6,481.08,2.59,Debit Card,South,6
+1690,1045,23/10/2024,1570,Books,Textbook,9,432.28,4.93,Credit Card,East,9
+1691,1080,05/01/2025,6978,Clothing,Jacket,9,320.02,22.34,PayPal,South,14
+1692,1088,14/10/2024,5981,Books,Novel,7,441.55,29.72,Credit Card,North,10
+1693,1000,06/01/2025,877,Home,Blender,4,345.17,23.63,Gift Card,North,6
+1694,1093,19/09/2024,5568,Home,Vacuum Cleaner,9,331.88,11.78,Debit Card,West,12
+1695,1096,23/02/2025,2181,Electronics,Laptop,8,86.29,20.82,PayPal,North,13
+1696,1064,19/09/2024,1605,Electronics,Camera,3,458.76,20.85,Debit Card,South,13
+1697,1051,05/06/2024,877,Home,Blender,9,322.74,28.55,PayPal,North,1
+1698,1003,15/04/2025,7322,Home,Toaster,4,101,23.28,Credit Card,North,5
+1699,1057,07/02/2025,1605,Electronics,Camera,6,334.18,0.32,Debit Card,East,7
+1700,1047,28/10/2024,6978,Clothing,Jacket,7,313.44,27.59,Credit Card,West,1
+1701,1063,11/09/2024,6267,Home,Microwave,1,135.33,14.21,Gift Card,North,7
+1702,1088,31/05/2024,2687,Toys,Puzzle,8,497.37,11.4,Gift Card,North,8
+1703,1032,02/01/2025,4324,Toys,Action Figure,2,130.24,24.92,Credit Card,West,7
+1704,1095,28/04/2025,877,Home,Blender,10,492.16,1.03,Debit Card,West,4
+1705,1078,18/02/2025,5981,Books,Novel,1,345.07,17.8,Credit Card,West,2
+1706,1064,26/03/2025,4050,Clothing,Sneakers,5,351.59,11.65,Credit Card,East,10
+1707,1015,13/03/2025,2779,Toys,Board Game,3,452.11,8.8,PayPal,North,5
+1708,1076,16/06/2024,5568,Home,Vacuum Cleaner,2,346.54,29.06,Credit Card,South,8
+1709,1062,16/05/2025,6702,Clothing,T-shirt,7,390.11,24.2,PayPal,West,1
+1710,1038,18/01/2025,1003,Clothing,Jeans,6,434.13,17.51,Gift Card,South,12
+1711,1056,13/03/2025,8079,Electronics,Smartphone,3,78.21,22.21,Credit Card,West,8
+1712,1046,06/12/2024,5981,Books,Novel,9,449.87,11.05,Credit Card,West,8
+1713,1004,16/04/2025,5568,Home,Vacuum Cleaner,9,354,2.01,Credit Card,East,11
+1714,1045,14/05/2025,1570,Books,Textbook,9,460.44,27.2,PayPal,North,1
+1715,1020,13/05/2025,2181,Electronics,Laptop,4,228.59,29.9,Debit Card,East,8
+1716,1008,16/09/2024,4050,Clothing,Sneakers,2,284.24,6.97,PayPal,East,3
+1717,1095,25/03/2025,5981,Books,Novel,6,39.4,23.64,Credit Card,East,10
+1718,1067,03/04/2025,8281,Electronics,Headphones,3,166.57,7.31,Gift Card,South,4
+1719,1084,25/08/2024,1570,Books,Textbook,8,114.92,5.17,Credit Card,South,11
+1720,1016,18/01/2025,1715,Toys,Doll,2,244.07,29.7,Credit Card,South,4
+1721,1080,04/04/2025,8406,Books,Comics,4,415.71,12.19,Gift Card,North,14
+1722,1041,11/10/2024,5981,Books,Novel,4,339.11,27.92,Gift Card,West,10
+1723,1028,21/08/2024,4050,Clothing,Sneakers,10,475.2,15.29,Gift Card,South,4
+1724,1076,30/01/2025,2687,Toys,Puzzle,8,388.82,12.98,Credit Card,West,2
+1725,1071,09/08/2024,2181,Electronics,Laptop,1,191.07,11.8,Gift Card,East,5
+1726,1068,24/01/2025,2687,Toys,Puzzle,5,429.14,14.1,Gift Card,West,13
+1727,1088,02/09/2024,1715,Toys,Doll,8,175.17,20.74,Debit Card,North,5
+1728,1080,15/02/2025,6267,Home,Microwave,5,301.27,6.84,Debit Card,South,10
+1729,1024,17/03/2025,6267,Home,Microwave,4,414.61,15.53,Gift Card,East,5
+1730,1076,03/03/2025,6930,Books,Biography,10,446.37,4.18,Debit Card,South,11
+1731,1087,22/03/2025,6267,Home,Microwave,4,401.04,17.45,PayPal,North,12
+1732,1092,08/02/2025,877,Home,Blender,4,303.08,19,Debit Card,South,11
+1733,1063,16/02/2025,877,Home,Blender,7,247.33,8.12,Gift Card,East,3
+1734,1032,18/04/2025,4324,Toys,Action Figure,5,70.97,11.3,Gift Card,North,2
+1735,1024,20/07/2024,5568,Home,Vacuum Cleaner,8,468.03,16.52,Debit Card,West,4
+1736,1034,26/01/2025,1605,Electronics,Camera,8,301.68,14.29,Gift Card,East,2
+1737,1017,04/07/2024,6702,Clothing,T-shirt,6,382.46,29.83,Credit Card,North,5
+1738,1013,13/05/2025,2687,Toys,Puzzle,3,394.1,27.77,Gift Card,South,1
+1739,1084,26/01/2025,4324,Toys,Action Figure,1,64.6,29.31,Debit Card,East,7
+1740,1030,03/02/2025,1003,Clothing,Jeans,10,305.79,22.55,Debit Card,South,3
+1741,1002,12/06/2024,2687,Toys,Puzzle,4,94.2,28.99,Gift Card,South,9
+1742,1078,24/09/2024,2181,Electronics,Laptop,2,289.91,18.42,Debit Card,West,2
+1743,1012,30/03/2025,4050,Clothing,Sneakers,4,128.59,18.29,PayPal,South,5
+1744,1013,15/11/2024,2181,Electronics,Laptop,5,223.24,25.83,Gift Card,West,4
+1745,1029,09/06/2024,8079,Electronics,Smartphone,7,359.09,13.28,Gift Card,West,1
+1746,1069,08/01/2025,877,Home,Blender,8,223.96,26.25,Debit Card,East,1
+1747,1063,16/10/2024,2779,Toys,Board Game,8,307.21,11.19,Credit Card,West,3
+1748,1100,08/03/2025,6930,Books,Biography,4,163.96,12.15,PayPal,East,4
+1749,1048,18/07/2024,2779,Toys,Board Game,1,346.38,16.9,Credit Card,West,12
+1750,1002,02/07/2024,8406,Books,Comics,6,196.68,14.73,Gift Card,West,2
+1751,1055,16/05/2025,6267,Home,Microwave,4,141.87,27.35,Debit Card,West,3
+1752,1021,19/09/2024,1003,Clothing,Jeans,1,489.79,10.94,PayPal,North,12
+1753,1020,01/10/2024,8079,Electronics,Smartphone,5,48.84,27.96,Gift Card,South,5
+1754,1018,14/03/2025,8406,Books,Comics,3,122.25,9.35,Credit Card,South,14
+1755,1011,05/11/2024,4324,Toys,Action Figure,10,330.76,23.53,PayPal,East,9
+1756,1060,04/08/2024,6930,Books,Biography,4,18.42,28.84,Credit Card,North,13
+1757,1012,13/08/2024,877,Home,Blender,9,70.83,13.88,Debit Card,South,3
+1758,1068,18/07/2024,1003,Clothing,Jeans,1,169.48,5.15,Debit Card,North,9
+1759,1064,29/03/2025,1605,Electronics,Camera,3,91.83,14.07,PayPal,South,14
+1760,1077,23/12/2024,6267,Home,Microwave,8,130.44,5.25,Credit Card,South,3
+1761,1081,03/05/2025,4324,Toys,Action Figure,2,491.6,4.08,Debit Card,West,9
+1762,1062,17/10/2024,1570,Books,Textbook,9,238.64,19.42,Debit Card,West,13
+1763,1032,20/12/2024,2779,Toys,Board Game,3,256.54,14.99,Credit Card,South,2
+1764,1076,08/12/2024,6267,Home,Microwave,2,306.15,12.37,Gift Card,East,6
+1765,1003,17/05/2025,5568,Home,Vacuum Cleaner,4,377.65,6.47,PayPal,West,14
+1766,1075,10/09/2024,6978,Clothing,Jacket,7,129.8,0.49,PayPal,West,5
+1767,1062,15/04/2025,1570,Books,Textbook,8,192.07,6.14,PayPal,West,1
+1768,1031,30/07/2024,6702,Clothing,T-shirt,5,193.28,10.52,Gift Card,West,2
+1769,1076,04/09/2024,6267,Home,Microwave,9,280.29,1.22,Gift Card,North,6
+1770,1042,17/05/2025,6978,Clothing,Jacket,9,91.31,29.76,PayPal,East,1
+1771,1003,13/04/2025,1715,Toys,Doll,9,191.92,13.45,Debit Card,West,6
+1772,1079,01/12/2024,6267,Home,Microwave,6,34.95,15.51,Credit Card,West,13
+1773,1062,06/04/2025,5981,Books,Novel,9,367.05,16.99,Credit Card,South,14
+1774,1048,19/09/2024,5568,Home,Vacuum Cleaner,5,80.54,22.86,PayPal,North,10
+1775,1049,13/03/2025,5568,Home,Vacuum Cleaner,4,30.53,9.09,PayPal,South,7
+1776,1072,01/05/2025,4050,Clothing,Sneakers,3,219.19,17.05,PayPal,North,2
+1777,1020,06/10/2024,8281,Electronics,Headphones,8,395.64,6.57,PayPal,West,2
+1778,1010,05/04/2025,8406,Books,Comics,10,366.68,11.16,Gift Card,East,10
+1779,1071,11/07/2024,2687,Toys,Puzzle,6,268.09,20.03,Debit Card,South,4
+1780,1002,25/11/2024,1570,Books,Textbook,5,170.8,15.27,Gift Card,West,1
+1781,1075,26/06/2024,6267,Home,Microwave,2,413.79,16.65,PayPal,South,8
+1782,1019,21/07/2024,8281,Electronics,Headphones,7,373.84,12.58,Debit Card,East,2
+1783,1031,16/03/2025,4050,Clothing,Sneakers,2,389.73,27.78,Credit Card,West,7
+1784,1055,23/08/2024,4050,Clothing,Sneakers,8,489.4,10.01,Debit Card,North,5
+1785,1030,27/04/2025,1570,Books,Textbook,7,298.33,12.16,PayPal,East,4
+1786,1078,14/02/2025,6978,Clothing,Jacket,3,303.01,17.8,Credit Card,North,2
+1787,1010,05/03/2025,2181,Electronics,Laptop,9,219.99,26.9,PayPal,North,1
+1788,1060,13/02/2025,6702,Clothing,T-shirt,3,152.8,25.31,Debit Card,North,1
+1789,1021,29/10/2024,6267,Home,Microwave,2,29.08,17.49,Credit Card,North,14
+1790,1024,21/04/2025,4050,Clothing,Sneakers,8,62.69,17.8,Credit Card,East,3
+1791,1008,05/04/2025,8406,Books,Comics,3,325.3,21,Credit Card,West,10
+1792,1028,30/12/2024,7322,Home,Toaster,7,427.56,19.95,Gift Card,West,6
+1793,1065,17/10/2024,6267,Home,Microwave,7,214.81,27.91,Debit Card,East,4
+1794,1030,02/07/2024,6930,Books,Biography,3,28.03,1.76,Credit Card,South,2
+1795,1057,31/03/2025,1003,Clothing,Jeans,2,148.41,9.98,Debit Card,South,12
+1796,1061,28/10/2024,1570,Books,Textbook,2,465.64,20.05,Debit Card,South,8
+1797,1083,02/06/2024,8281,Electronics,Headphones,3,201.49,10.35,Credit Card,North,14
+1798,1032,07/09/2024,6930,Books,Biography,8,237.12,29,Debit Card,West,3
+1799,1041,22/12/2024,8406,Books,Comics,10,435.39,5.52,PayPal,East,7
+1800,1011,14/07/2024,8406,Books,Comics,3,30.59,4.21,Gift Card,East,4
+1801,1092,20/11/2024,4050,Clothing,Sneakers,1,387.72,18.95,Debit Card,East,6
+1802,1000,18/10/2024,1605,Electronics,Camera,9,108.84,4.43,Debit Card,West,9
+1803,1075,13/02/2025,1715,Toys,Doll,7,387.16,21.94,Credit Card,West,12
+1804,1075,14/03/2025,2687,Toys,Puzzle,9,498.43,13.69,Debit Card,East,1
+1805,1052,13/02/2025,4324,Toys,Action Figure,8,416.48,12.52,Gift Card,South,6
+1806,1075,06/09/2024,4050,Clothing,Sneakers,5,157.14,19.56,Credit Card,South,11
+1807,1074,10/01/2025,5568,Home,Vacuum Cleaner,5,12.1,6.88,PayPal,West,4
+1808,1050,22/10/2024,1605,Electronics,Camera,1,479.73,24.07,Debit Card,West,1
+1809,1064,12/04/2025,7322,Home,Toaster,8,494.55,6.4,Debit Card,North,14
+1810,1030,30/01/2025,8406,Books,Comics,3,277.08,6.01,Gift Card,North,6
+1811,1082,28/05/2025,4050,Clothing,Sneakers,1,58.74,27.93,Debit Card,South,11
+1812,1037,19/10/2024,5568,Home,Vacuum Cleaner,3,453.92,6.12,PayPal,East,2
+1813,1097,09/07/2024,6267,Home,Microwave,9,348.86,19.17,Credit Card,South,14
+1814,1015,14/02/2025,2181,Electronics,Laptop,2,391.55,23.83,Debit Card,South,2
+1815,1097,26/08/2024,8406,Books,Comics,2,255.23,25.06,Gift Card,North,8
+1816,1085,27/11/2024,2687,Toys,Puzzle,2,184.57,2.76,PayPal,West,13
+1817,1024,06/06/2024,2687,Toys,Puzzle,1,456.35,18.61,Credit Card,North,3
+1818,1018,23/01/2025,877,Home,Blender,9,409.46,16.04,Gift Card,East,1
+1819,1043,06/05/2025,1570,Books,Textbook,2,405.56,23.28,Gift Card,South,3
+1820,1024,01/01/2025,2779,Toys,Board Game,10,376.39,2.01,PayPal,West,9
+1821,1098,02/10/2024,1570,Books,Textbook,6,324.84,5.97,Credit Card,North,8
+1822,1024,18/05/2025,8281,Electronics,Headphones,1,493.95,28.02,Debit Card,West,12
+1823,1000,19/01/2025,5568,Home,Vacuum Cleaner,2,75.7,2.88,Credit Card,South,8
+1824,1063,21/08/2024,2687,Toys,Puzzle,2,316.22,0.97,Debit Card,South,5
+1825,1068,03/02/2025,8406,Books,Comics,1,430.74,1.65,Debit Card,South,12
+1826,1033,21/06/2024,6930,Books,Biography,5,176.57,12.36,Credit Card,East,2
+1827,1063,29/01/2025,6267,Home,Microwave,7,21.14,29.44,Debit Card,South,12
+1828,1011,12/04/2025,6702,Clothing,T-shirt,6,65.55,29.24,Debit Card,East,2
+1829,1023,24/11/2024,1715,Toys,Doll,10,402.18,6.95,Debit Card,East,14
+1830,1097,16/05/2025,4324,Toys,Action Figure,9,468.25,26.11,Debit Card,East,2
+1831,1051,24/02/2025,8281,Electronics,Headphones,7,55.55,10,Credit Card,South,2
+1832,1012,22/09/2024,4324,Toys,Action Figure,2,446.79,1.28,Debit Card,West,9
+1833,1013,04/02/2025,877,Home,Blender,10,470.43,26.85,PayPal,North,6
+1834,1021,02/11/2024,6702,Clothing,T-shirt,1,240.45,21.86,PayPal,South,12
+1835,1087,12/07/2024,1715,Toys,Doll,7,12.59,15.69,Debit Card,South,8
+1836,1070,21/07/2024,6702,Clothing,T-shirt,7,113.39,20.01,PayPal,East,6
+1837,1017,14/06/2024,1570,Books,Textbook,10,150.95,7.47,Credit Card,West,5
+1838,1082,11/06/2024,2779,Toys,Board Game,1,489.13,12.17,PayPal,East,12
+1839,1016,23/09/2024,1715,Toys,Doll,10,68.79,20.13,PayPal,North,4
+1840,1031,05/12/2024,8079,Electronics,Smartphone,7,75.15,6.54,Credit Card,North,11
+1841,1026,12/07/2024,8079,Electronics,Smartphone,7,62.41,6.19,PayPal,South,12
+1842,1082,04/07/2024,8281,Electronics,Headphones,6,488.85,11.36,Debit Card,West,11
+1843,1025,27/08/2024,1003,Clothing,Jeans,7,183.06,26.1,PayPal,West,8
+1844,1035,07/05/2025,5981,Books,Novel,5,11.5,13.91,Credit Card,North,12
+1845,1058,22/12/2024,2687,Toys,Puzzle,4,212.57,26.44,PayPal,East,5
+1846,1022,19/07/2024,5981,Books,Novel,8,394.99,15.89,Gift Card,East,5
+1847,1082,25/10/2024,4050,Clothing,Sneakers,4,347.33,8.27,Gift Card,West,5
+1848,1020,20/11/2024,6930,Books,Biography,8,453.36,0.51,PayPal,West,7
+1849,1028,19/10/2024,1715,Toys,Doll,2,141.16,11.13,Debit Card,North,5
+1850,1084,12/02/2025,2687,Toys,Puzzle,7,19.95,17.01,Credit Card,South,5
+1851,1032,12/03/2025,1003,Clothing,Jeans,8,488.95,0.1,Credit Card,East,13
+1852,1088,22/02/2025,2779,Toys,Board Game,10,177.24,14.43,PayPal,North,12
+1853,1039,23/12/2024,8406,Books,Comics,5,297.23,18.87,Debit Card,North,7
+1854,1060,06/11/2024,1715,Toys,Doll,4,169.11,25.73,Debit Card,West,13
+1855,1030,11/01/2025,2687,Toys,Puzzle,8,121.51,28.73,Credit Card,North,2
+1856,1072,12/03/2025,1003,Clothing,Jeans,7,434.61,6.15,Gift Card,North,2
+1857,1087,06/03/2025,2779,Toys,Board Game,3,118.16,6.44,Debit Card,North,1
+1858,1032,27/07/2024,1605,Electronics,Camera,2,495.74,19.29,Gift Card,South,2
+1859,1043,06/05/2025,6702,Clothing,T-shirt,2,404.65,23.73,PayPal,North,8
+1860,1088,05/11/2024,877,Home,Blender,1,463.85,14.69,PayPal,West,6
+1861,1012,06/02/2025,2181,Electronics,Laptop,10,146.06,12.81,Debit Card,East,13
+1862,1057,05/07/2024,1715,Toys,Doll,1,372.06,29.42,Credit Card,East,4
+1863,1022,16/04/2025,1003,Clothing,Jeans,1,368.9,5.88,PayPal,South,3
+1864,1037,04/12/2024,5981,Books,Novel,8,120.56,4.04,Credit Card,South,6
+1865,1080,22/01/2025,5568,Home,Vacuum Cleaner,3,347.08,25.01,PayPal,West,7
+1866,1000,02/11/2024,6978,Clothing,Jacket,1,271.18,20.53,Gift Card,North,2
+1867,1097,27/05/2025,1003,Clothing,Jeans,2,85.33,3.25,PayPal,South,5
+1868,1091,13/09/2024,2687,Toys,Puzzle,8,87.12,29.92,PayPal,West,7
+1869,1022,09/06/2024,2779,Toys,Board Game,5,164.71,18.19,Credit Card,South,7
+1870,1037,20/02/2025,1570,Books,Textbook,2,438.62,3.46,PayPal,North,4
+1871,1094,18/10/2024,4324,Toys,Action Figure,9,244.87,27.28,PayPal,North,9
+1872,1023,20/08/2024,1715,Toys,Doll,3,127.84,1.52,Credit Card,South,9
+1873,1070,16/11/2024,8281,Electronics,Headphones,9,273.41,7.79,Debit Card,South,14
+1874,1022,16/11/2024,1605,Electronics,Camera,8,426.62,6.16,PayPal,North,9
+1875,1018,27/08/2024,2779,Toys,Board Game,2,216.84,19.02,Credit Card,East,8
+1876,1021,25/04/2025,6267,Home,Microwave,1,26.22,0.35,Credit Card,North,14
+1877,1092,15/10/2024,8079,Electronics,Smartphone,6,90.81,22.27,Credit Card,North,12
+1878,1024,05/07/2024,5981,Books,Novel,8,393.99,16.17,Debit Card,North,13
+1879,1080,18/02/2025,4324,Toys,Action Figure,3,494.32,9.39,Credit Card,East,13
+1880,1037,17/10/2024,877,Home,Blender,2,277.43,4.44,Gift Card,East,8
+1881,1066,25/12/2024,2181,Electronics,Laptop,3,413.93,8.67,Credit Card,East,7
+1882,1060,13/05/2025,1605,Electronics,Camera,8,22.86,17.98,Credit Card,East,4
+1883,1048,02/02/2025,6267,Home,Microwave,2,187.12,15.48,PayPal,West,7
+1884,1072,14/10/2024,2181,Electronics,Laptop,7,83.14,8.08,PayPal,East,6
+1885,1084,20/06/2024,8281,Electronics,Headphones,5,412.57,23.55,Gift Card,North,9
+1886,1091,29/10/2024,1605,Electronics,Camera,1,209.3,7.21,Gift Card,East,13
+1887,1002,12/09/2024,1715,Toys,Doll,3,41.61,8.03,Credit Card,North,14
+1888,1050,09/08/2024,7322,Home,Toaster,9,458.47,22.16,Debit Card,East,14
+1889,1082,14/07/2024,4050,Clothing,Sneakers,8,441.42,7.47,PayPal,West,12
+1890,1097,22/04/2025,6702,Clothing,T-shirt,7,141.22,4.65,Credit Card,South,12
+1891,1051,13/04/2025,2687,Toys,Puzzle,3,265.64,19.36,Debit Card,West,5
+1892,1020,20/11/2024,2181,Electronics,Laptop,7,380.67,3.92,Gift Card,South,2
+1893,1039,02/07/2024,7322,Home,Toaster,8,437.99,24.66,Debit Card,West,3
+1894,1045,09/02/2025,6267,Home,Microwave,1,101.43,23.66,Debit Card,East,9
+1895,1087,18/08/2024,6978,Clothing,Jacket,4,480.02,27.34,Credit Card,North,8
+1896,1048,01/02/2025,5568,Home,Vacuum Cleaner,5,432.91,15.39,Credit Card,South,12
+1897,1013,31/01/2025,877,Home,Blender,9,351.73,15.56,Debit Card,East,12
+1898,1017,14/01/2025,5981,Books,Novel,6,28.4,20.6,Credit Card,East,4
+1899,1026,05/06/2024,1003,Clothing,Jeans,6,105.22,15.79,Debit Card,North,7
+1900,1093,16/06/2024,1003,Clothing,Jeans,2,54.13,21.34,Gift Card,West,12
+1901,1100,29/03/2025,8079,Electronics,Smartphone,10,488.04,7.23,Credit Card,South,8
+1902,1027,04/10/2024,4050,Clothing,Sneakers,6,499.73,1.18,Gift Card,North,12
+1903,1009,30/08/2024,1605,Electronics,Camera,6,495.8,2.86,Gift Card,North,1
+1904,1023,15/07/2024,6702,Clothing,T-shirt,1,297.18,10.04,Gift Card,North,9
+1905,1016,29/03/2025,4324,Toys,Action Figure,4,347.31,10.02,Gift Card,East,12
+1906,1036,02/01/2025,4324,Toys,Action Figure,7,459.17,26.47,PayPal,West,6
+1907,1078,15/08/2024,877,Home,Blender,1,47.36,18.11,Credit Card,East,2
+1908,1069,23/06/2024,877,Home,Blender,4,204.53,14.32,Credit Card,South,13
+1909,1052,15/04/2025,1003,Clothing,Jeans,3,471.38,18.2,PayPal,North,4
+1910,1057,21/03/2025,6267,Home,Microwave,6,214.95,2.77,Credit Card,East,3
+1911,1066,29/12/2024,2779,Toys,Board Game,1,416.5,18.91,Debit Card,South,8
+1912,1050,16/08/2024,1570,Books,Textbook,1,264.48,2.88,PayPal,West,13
+1913,1002,10/01/2025,2181,Electronics,Laptop,1,264.93,6.1,Gift Card,West,10
+1914,1011,19/08/2024,1605,Electronics,Camera,3,345.6,2.18,PayPal,North,3
+1915,1098,08/04/2025,6978,Clothing,Jacket,6,184.34,24.52,PayPal,West,10
+1916,1013,30/04/2025,1570,Books,Textbook,7,383.9,19.32,PayPal,South,9
+1917,1033,26/08/2024,7322,Home,Toaster,2,128.63,26.89,Credit Card,West,13
+1918,1024,02/10/2024,6267,Home,Microwave,4,243.67,20.01,PayPal,West,1
+1919,1027,24/03/2025,6978,Clothing,Jacket,10,364.69,1.6,Debit Card,West,12
+1920,1088,24/07/2024,8079,Electronics,Smartphone,9,190.44,16.93,Credit Card,East,5
+1921,1073,30/03/2025,6702,Clothing,T-shirt,8,496.03,17.49,PayPal,West,13
+1922,1076,12/05/2025,2779,Toys,Board Game,10,290.63,11.28,Debit Card,West,2
+1923,1066,14/01/2025,877,Home,Blender,9,393.93,17.38,PayPal,South,6
+1924,1072,29/05/2024,8281,Electronics,Headphones,1,388.43,26.62,PayPal,South,4
+1925,1013,12/09/2024,1003,Clothing,Jeans,5,392.46,23.29,Gift Card,West,10
+1926,1071,26/04/2025,1605,Electronics,Camera,10,352.84,29.7,Gift Card,South,7
+1927,1081,23/07/2024,1605,Electronics,Camera,7,486.45,0.92,Gift Card,South,12
+1928,1027,17/07/2024,877,Home,Blender,9,307.3,9.77,Debit Card,South,9
+1929,1017,23/12/2024,4324,Toys,Action Figure,5,415.73,26.92,Gift Card,North,3
+1930,1088,02/09/2024,2779,Toys,Board Game,6,24.67,24.14,PayPal,West,10
+1931,1097,03/04/2025,877,Home,Blender,7,333.85,2.8,Gift Card,West,6
+1932,1052,03/08/2024,2181,Electronics,Laptop,1,285.28,24.26,Credit Card,South,13
+1933,1024,09/07/2024,2687,Toys,Puzzle,10,175.06,27.71,Credit Card,East,14
+1934,1024,08/02/2025,5568,Home,Vacuum Cleaner,9,82.99,17.63,Debit Card,East,11
+1935,1005,29/04/2025,2181,Electronics,Laptop,8,378.64,0.03,Gift Card,West,7
+1936,1008,07/06/2024,8079,Electronics,Smartphone,7,256.91,2.25,PayPal,East,14
+1937,1003,18/07/2024,8079,Electronics,Smartphone,7,268.63,18.36,Debit Card,North,5
+1938,1080,02/06/2024,4324,Toys,Action Figure,6,36.62,12.23,PayPal,South,14
+1939,1074,14/10/2024,1570,Books,Textbook,3,34.65,11.05,Debit Card,East,1
+1940,1063,30/03/2025,1570,Books,Textbook,10,147.94,4.87,Gift Card,South,12
+1941,1051,30/03/2025,6930,Books,Biography,10,77.22,0.58,Credit Card,West,12
+1942,1080,28/08/2024,1570,Books,Textbook,1,491.17,16.96,Credit Card,East,1
+1943,1050,11/01/2025,2687,Toys,Puzzle,2,485.45,5.95,Gift Card,South,2
+1944,1016,30/09/2024,6267,Home,Microwave,3,109.28,27.47,Gift Card,North,8
+1945,1069,03/06/2024,1605,Electronics,Camera,1,110.41,29.88,PayPal,North,2
+1946,1077,03/08/2024,6702,Clothing,T-shirt,7,65.18,22.51,PayPal,East,3
+1947,1059,08/09/2024,8406,Books,Comics,7,69.42,6.55,Credit Card,East,5
+1948,1033,17/06/2024,4324,Toys,Action Figure,3,433.63,9.69,PayPal,West,5
+1949,1065,16/07/2024,8079,Electronics,Smartphone,7,144.94,29.85,PayPal,West,4
+1950,1087,12/03/2025,7322,Home,Toaster,7,240.5,3.25,PayPal,West,12
+1951,1063,07/11/2024,1715,Toys,Doll,3,46.84,25.02,Credit Card,West,14
+1952,1075,18/12/2024,1715,Toys,Doll,2,317.85,7.83,Gift Card,South,10
+1953,1069,11/07/2024,5568,Home,Vacuum Cleaner,10,224.59,22.74,PayPal,South,2
+1954,1065,13/03/2025,6978,Clothing,Jacket,7,24.29,6.87,Gift Card,North,8
+1955,1100,21/06/2024,2779,Toys,Board Game,7,343.57,29.83,Gift Card,West,12
+1956,1007,28/11/2024,1570,Books,Textbook,4,451.15,15.55,PayPal,North,6
+1957,1097,18/11/2024,1605,Electronics,Camera,9,80.38,19.77,PayPal,South,4
+1958,1080,26/03/2025,6267,Home,Microwave,3,52.23,11.8,Debit Card,North,13
+1959,1042,15/10/2024,2779,Toys,Board Game,2,346.51,12.15,PayPal,North,9
+1960,1083,13/12/2024,6702,Clothing,T-shirt,10,77.98,17.04,Gift Card,North,9
+1961,1075,13/01/2025,2687,Toys,Puzzle,4,220.68,18.27,Debit Card,North,3
+1962,1016,09/07/2024,8281,Electronics,Headphones,1,476.19,20.75,PayPal,West,12
+1963,1076,19/11/2024,6267,Home,Microwave,3,156.09,18.17,Credit Card,North,5
+1964,1044,09/12/2024,1570,Books,Textbook,1,350.69,13.24,Debit Card,South,4
+1965,1069,22/08/2024,1570,Books,Textbook,7,244.02,16.18,PayPal,North,10
+1966,1057,21/01/2025,5568,Home,Vacuum Cleaner,2,482.13,1.9,Gift Card,West,10
+1967,1068,13/06/2024,1570,Books,Textbook,9,83.46,18.71,Gift Card,West,12
+1968,1019,06/03/2025,6978,Clothing,Jacket,9,292.63,14.82,Credit Card,East,11
+1969,1067,28/03/2025,1605,Electronics,Camera,3,344.35,23.77,Debit Card,North,12
+1970,1034,15/05/2025,8281,Electronics,Headphones,7,196.66,18.59,Gift Card,North,1
+1971,1086,29/04/2025,2181,Electronics,Laptop,5,450.89,5.28,Debit Card,East,5
+1972,1032,07/02/2025,4050,Clothing,Sneakers,8,300.86,5.88,Debit Card,East,3
+1973,1081,16/12/2024,1003,Clothing,Jeans,9,372.29,25.4,Gift Card,South,14
+1974,1024,22/09/2024,4324,Toys,Action Figure,6,208.4,7.82,Debit Card,South,9
+1975,1097,21/11/2024,5568,Home,Vacuum Cleaner,3,457.84,10.3,PayPal,South,7
+1976,1075,01/02/2025,1003,Clothing,Jeans,6,269.57,23.45,Debit Card,North,4
+1977,1064,09/06/2024,1605,Electronics,Camera,6,189.24,28.55,Gift Card,East,7
+1978,1071,20/06/2024,7322,Home,Toaster,10,167.02,14.63,Debit Card,East,4
+1979,1000,30/11/2024,6978,Clothing,Jacket,10,68.79,20.26,Credit Card,North,8
+1980,1076,22/04/2025,6930,Books,Biography,1,107.58,24.99,Debit Card,South,5
+1981,1004,30/10/2024,8281,Electronics,Headphones,4,203.32,2.65,Debit Card,West,2
+1982,1041,09/11/2024,877,Home,Blender,2,116.13,5.21,PayPal,West,8
+1983,1093,18/02/2025,4324,Toys,Action Figure,4,401.41,13.42,Debit Card,North,1
+1984,1079,08/07/2024,877,Home,Blender,2,148.9,23.09,Credit Card,North,13
+1985,1045,04/12/2024,4050,Clothing,Sneakers,7,311.7,28.44,Credit Card,West,9
+1986,1007,28/02/2025,1715,Toys,Doll,8,13.3,10.83,PayPal,East,7
+1987,1020,16/05/2025,6978,Clothing,Jacket,9,406.46,24.28,Gift Card,West,1
+1988,1041,16/11/2024,2779,Toys,Board Game,8,274.07,8.39,PayPal,South,8
+1989,1090,25/06/2024,6267,Home,Microwave,5,275.26,10.19,Gift Card,East,13
+1990,1040,12/05/2025,2687,Toys,Puzzle,3,256,9.14,Credit Card,North,13
+1991,1088,28/06/2024,8406,Books,Comics,1,76.7,25.53,Credit Card,North,3
+1992,1039,30/09/2024,877,Home,Blender,10,327.2,6.96,PayPal,South,11
+1993,1014,19/01/2025,6267,Home,Microwave,2,112.09,9.72,Gift Card,North,9
+1994,1026,24/07/2024,6930,Books,Biography,2,149.12,8.53,Gift Card,West,10
+1995,1079,22/06/2024,6930,Books,Biography,8,481.92,20.71,PayPal,West,8
+1996,1081,16/07/2024,8406,Books,Comics,7,83.36,0.19,Debit Card,South,6
+1997,1036,11/09/2024,6702,Clothing,T-shirt,9,117.03,24.41,Credit Card,South,4
+1998,1008,25/01/2025,1003,Clothing,Jeans,10,80.17,25.24,Credit Card,East,10
+1999,1011,28/01/2025,1605,Electronics,Camera,1,443.89,15.59,Gift Card,East,8
+2000,1020,10/01/2025,4050,Clothing,Sneakers,6,21.87,4.95,Gift Card,West,9
